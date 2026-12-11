@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Reports where texlive-nix stands in the yearly TeX Live cycle.
-# Prints one line per event that needs attention and exits 1 if any:
+# Prints one line per event that needs attention and exits 10 if any
+# (any other non-zero status is a failure of the script itself):
 #   upstream-caught-up  nixpkgs ships a TeX Live at least as recent as ours
 #   new-release         CTAN distributes a newer TeX Live year than ours
 #   frozen              our year was frozen upstream: run update-snapshot.sh --freeze
@@ -32,4 +33,4 @@ if ((ctan > ours)); then
     echo "frozen: TeX Live $ours is final now, run scripts/update-snapshot.sh --freeze"
   fi
 fi
-exit $status
+exit $((status ? 10 : 0))

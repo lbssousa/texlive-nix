@@ -44,12 +44,29 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if ! report=$(scripts/check-cycle.sh); then
-            title="TeX Live yearly cycle: action needed"
-            if ! gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number' | grep -q .; then
-              gh issue create --title "$title" --body "$(printf '%s\n\nSee the \"Yearly cycle\" section of the README.\n' "$report")"
-            fi
-          fi
+          title="TeX Live yearly cycle: action needed"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          status=0
+          report=$(scripts/check-cycle.sh) || status=$?
+          case $status in
+            0)
+              if [[ -n $number ]]; then
+                gh issue close "$number" --comment "The yearly cycle check no longer reports anything, closing."
+              fi
+              ;;
+            10)
+              body=$(printf '%s\n\nSee the "Yearly cycle" section of the README.\n' "$report")
+              if [[ -z $number ]]; then
+                gh issue create --title "$title" --body "$body"
+              else
+                gh issue edit "$number" --body "$body"
+              fi
+              ;;
+            *)
+              echo "::error::scripts/check-cycle.sh failed with status $status"
+              exit "$status"
+              ;;
+          esac
 
   flake-lock:
     runs-on: ubuntu-latest
