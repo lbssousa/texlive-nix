@@ -24,6 +24,15 @@
       # expose the vendored TeX Live
       latestFor = pkgs: pkgs.extend self.overlays.additive;
 
+      # the maintainer helpers hash every package, the unfree ones included
+      latestUnfreeFor =
+        pkgs:
+        (import pkgs.path {
+          inherit (pkgs.stdenv.hostPlatform) system;
+          config.allowUnfree = true;
+        }).extend
+          self.overlays.additive;
+
       # texliveLatestFoo -> texliveFoo
       unprefix = lib.mapAttrs' (
         name: lib.nameValuePair ("texlive" + lib.removePrefix "texliveLatest" name)
@@ -70,7 +79,10 @@
           texlive = latest.texliveLatest;
           texlivePackages = latest.texliveLatestPackages;
           texliveFullUnfree = latest.texliveLatestFullUnfree;
-          maintainers = import ./lib/maintainers.nix { inherit pkgs latest; };
+          maintainers = import ./lib/maintainers.nix {
+            inherit pkgs;
+            latest = latestUnfreeFor pkgs;
+          };
         }
       );
 
