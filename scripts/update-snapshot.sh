@@ -66,6 +66,13 @@ set_tlpdb_hash "$hash"
 
 log "Regenerating tlpdb.nix"
 out=$(nix build --no-link --print-out-paths ".#texlive.tlpdb.nix")
+# Since 2026-12-19 the tlnet texlive.tlpdb has been seen without its
+# shortdesc/longdesc/catalogue-* fields: every package would lose its license
+# and its version (hence its store path). Refuse such a snapshot.
+if ! grep -q '^    license = ' "$out"; then
+  log "texlive.tlpdb for ${date} has no catalogue data (no licenses, no versions): pick another day"
+  exit 1
+fi
 install -m 644 "$out" pkgs/texlive/tlpdb.nix
 
 log "Matching LuaMetaTeX to the ConTeXt sources of the snapshot"
