@@ -37805,7 +37805,8 @@
     sha512.doc = "32ca2a04e08f933daa08de8fe55a0195d27014ce40f0838a8c4e8ceeb7d27037234391976ada11d0e1f1293190122efb9195e8e380707d9faf60a32bd5b7c074";
     license = [
       "lppl13c"
-      "gpl3+fe"
+      "gpl3Plus"
+      "fontException"
     ];
     version = "8.1.1";
     sha512.run = "b3594892aa560e21be5610f723c85e8d7d83a8ddc5477c9f8dfbe49f7e8c05a5de282aeafd0678c4d61ddedeb768e1d867be1182cf4f6ea46addad3b769a2f99";

@@ -75,6 +75,7 @@ $a}
       s/"gpl([1-3])"/"gpl\1Only"/g
       s/"gpl2\+"/"gpl2Plus"/g
       s/"gpl3\+"/"gpl3Plus"/g
+      s/"gpl3\+fe"/"gpl3Plus" "fontException"/g # GPL3 with font exception clause
       s/"lgpl"/"lgpl2"/g
       s/"lgpl2\.1"/"lgpl21"/g
       s/"lppl"/"lppl13c"/g      # not used consistently, sometimes "lppl" refers to an older version of the license
