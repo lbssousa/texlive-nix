@@ -68,11 +68,6 @@ lib.recursiveUpdate orig rec {
   utbmciad-report.license = (lib.remove "unfree" orig.utbmciad-report.license) ++ [
     "unfreeRedistributable"
   ];
-  # GPL3 with font exception clause
-  newcomputermodern.license = (lib.remove "gpl3+fe" orig.newcomputermodern.license) ++ [
-    "gpl3Plus"
-    "fontException"
-  ];
 
   #### nonstandard script folders
   context-legacy.scriptsFolder = "context/ruby";
