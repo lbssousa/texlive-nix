@@ -140,8 +140,8 @@ let
   version = {
     # day of the snapshot being taken
     year = "2026";
-    month = "10";
-    day = "15";
+    month = "12";
+    day = "18";
     # TeX Live version
     texliveYear = 2026;
     # final (historic) release or snapshot
@@ -182,7 +182,7 @@ let
         # use last mirror for daily snapshots as texlive.tlpdb.xz changes every day
         # TODO make this less hacky
         (if version.final then mirrors else [ (lib.last mirrors) ]);
-    hash = "sha256-xklQKWqH521+0fPAUu28lQw+PmypA5G6qtnK5UsuF7A=";
+    hash = "sha256-Fe4MFlzFJu9jTtSJ4Hp1H96vNQzGCNHwgY0J0U7F2Ps=";
   };
 
   tlpdbNix =
