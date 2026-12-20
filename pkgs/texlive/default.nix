@@ -49,6 +49,7 @@
   texlive,
   # for bin.nix
   gnum4,
+  rustPlatform,
   jdk_headless,
   perlPackages,
   python3Packages,

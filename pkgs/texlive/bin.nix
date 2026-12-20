@@ -54,6 +54,7 @@
   biber-ms,
   tlpdb,
   luajit,
+  rustPlatform,
   ...
 }@args:
 
@@ -815,6 +816,55 @@ rec {
       install -D -t "$tex"/tex4ht/bin tex4ht.dir/texmf/tex4ht/bin/tex4ht.jar
     '';
   };
+
+  # tenkana: resumes TeX from snapshots of the engine. TeX Live ships a prebuilt
+  # binary; we build it from the sources of the package. The LD_PRELOAD
+  # libraries are compiled from preload/*.rs, which TeX Live puts in the doc
+  # container, and installed in the store (TENKANA_LIBDIR) instead of being
+  # embedded in the binary and extracted to the user's cache at run time.
+  tenkana = rustPlatform.buildRustPackage (finalAttrs: {
+    pname = "tenkana";
+    version = tlpdb.tenkana.version or (toString tlpdb.tenkana.revision);
+
+    src = texlive.pkgs.tenkana.texsource + "/source/support/tenkana";
+
+    postUnpack = ''
+      cp -r ${texlive.pkgs.tenkana.texdoc}/doc/support/tenkana/preload "$sourceRoot"/
+      chmod -R u+w "$sourceRoot"/preload
+    '';
+
+    # The Cargo.lock of the package is pruned for upstream's own vendor/ folder
+    # (windows-sys without its windows-link dependency); this copy is the same
+    # lock completed by `cargo update --workspace`, which only adds windows-link.
+    # Refresh it when TeX Live updates tenkana.
+    cargoLock.lockFile = ./tenkana-Cargo.lock;
+    postPatch = ''
+      cp ${./tenkana-Cargo.lock} Cargo.lock
+    '';
+
+    # build.rs puts the libraries next to the binary, and cargoInstallHook
+    # installs them in $out/lib
+    env.TENKANA_LIBDIR = "${placeholder "out"}/lib";
+
+    postInstall = ''
+      test -f "$out"/lib/libtenkanawatch.so
+    '';
+
+    # tests/run.sh needs a TeX installation
+    doCheck = false;
+
+    meta = {
+      description = "Faster repeated LaTeX builds by resuming from engine snapshots";
+      homepage = "https://sij.ai/niru/tenkana";
+      license = lib.licenses.gpl3Plus;
+      mainProgram = "tenkana";
+      # 64-bit GNU/Linux only (see Cargo.toml)
+      platforms = [
+        "x86_64-linux"
+        "aarch64-linux"
+      ];
+    };
+  });
 
 } # un-indented
 
