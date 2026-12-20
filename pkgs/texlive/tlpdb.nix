@@ -3,7 +3,7 @@
   "00texlive.config" = {
     frozen = false;
     year = 2026;
-    revision = 80638;
+    revision = 81612;
   };
   "12many" = {
     revision = 79618;
@@ -130,13 +130,13 @@
     sha512.run = "d64d47cfd6720907f916deec6420ff55d027228c08f3965b5d98f80c867909d61dc7ab98a4a3405f06a4b97d7b93c2480144d11f7dea30dcb9f2ad700743f486";
   };
   abntex2-ufv = {
-    revision = 80636;
+    revision = 80955;
     shortdesc = "Undergraduate thesis class for UFV (Brazil), based on abnTeX2";
     stripPrefix = 0;
-    sha512.doc = "a331c95284f83136e357a4233c1773899739822e0de5cb8ad490143aff1891d76bc97fe261682638b461fa9928a30356b75d8866fcb3cb0ce57e78478dbb2d95";
+    sha512.doc = "4e20e26daaa1d4c77e69aaada279db4d7af364bc2c7f4848bf5d1b776d01c5dc5000f7b5028b3a520bd5d3388d44565aa60fd0f0752b5f769860d8594344fee7";
     license = [ "lppl13c" ];
-    version = "1.6";
-    sha512.run = "d113a005c7460058a3aba684120f30f4a918381aa396d996aee098a17752ad9010672d8a7ef259790f485466fdfdebcf6e18a947c94ad1a11b06683de691303d";
+    version = "1.8";
+    sha512.run = "0087ea862d7d4a47561b2983ac90c3ae278004c935e4f46b509c7281acd2d023bec1cad24d0bdd3058f6d3e3cc348fecc18c155ef83b98ff07b027146de76781";
   };
   abntexto = {
     revision = 78949;
@@ -157,13 +157,13 @@
     sha512.run = "e04074504224c4840cf547c1609795703a0f1271d57ebe37c5cabb05c386fa8e1ed59f097584d3a327f8cca5c5eeca2e4974dc9849e7f12c3476a64dc8c6e9d1";
   };
   abntexto-ufc = {
-    revision = 80337;
+    revision = 80690;
     shortdesc = "Unofficial LaTeX class for academic works following UFC-oriented formatting";
     stripPrefix = 0;
-    sha512.doc = "348c8eb2836db980c8123e5a26157903ca7d0d464893790a9a3704283323b95cb28c6c4512911ab2f25616a9b6aafa56f38eb0db3c5d2bfe03fbf0c940299a68";
+    sha512.doc = "8e01267a6862d2dfff488ff033a4364d0776f678b1f889de0b8106133c555faa64ecbdd727f7110225d8597705dc40b434a4dc32743a4ba1b81de0e3a018f9c6";
     license = [ "lppl13c" ];
-    version = "3.0.4";
-    sha512.run = "87498b9cff847eddb1741e51c40ac43afb5ac1692c2890112c9e4deb8d2825bb8f376c02d98b179d8830804754c172cb1aa61a2e79f306b96a4a35e987c453e7";
+    version = "3.0.5";
+    sha512.run = "a0739dfb7f1f30138e9c8caff61e47690995cf81ec7936f511df87384732ea9fad045928de7be43ab41d67900a8452ed77368e1a637ef9b85436a9b652459b7b";
   };
   aboensis = {
     revision = 77682;
@@ -198,14 +198,14 @@
     sha512.run = "46185984b766c859533dbe0097fed1af6a28de97e98003381630aa4341afee07e0b4a7abab6f576e6d1056fcb4328524ee016800019b2c4fb8d51e76cc83c6a4";
   };
   abstract = {
-    revision = 79618;
+    revision = 81076;
     shortdesc = "Control the typesetting of the abstract environment";
     stripPrefix = 0;
-    sha512.doc = "b34d9903f9fb164de3661f24df54c4faa281d6999184f24b3579dea231357bab8337bd0986cbfbf03b0834866f89c8377db91ac4f12390db104ca3b80dbb807c";
-    sha512.source = "fbe65f0e05bf584a7da13437a68dc443f14ab785eeb5ac7ade240a0b06efe115a0e266052c37f1b8cd6adac04b81d0af3be799deca35ef2108b5dfcc7652607a";
+    sha512.doc = "a6b61f69e65d647287c7a50395142d5ab92668987e83ac7ea8a500781c8636b4bae6ef8531c8fd292f2dfe459f7678be92be75553b5c94b03285c638dc308471";
+    sha512.source = "fded907b155c09d1c5c69d05061cc8f779eca5f1786fcfa8a8bc7f41fc31a25b7ded909de692b2b4786ac55c7452fe1c961c9c523f22e9145121d5d2c76eb547";
     license = [ "lppl13c" ];
-    version = "1.2a";
-    sha512.run = "ce0204c9ca71347f6b495b929adfb250d561336effef5069ee991a91c17e33012eabbac1924c466038097820c885fc89134124300cdf2b0bf3b63df4e9a71254";
+    version = "1.2b";
+    sha512.run = "185575a30e301b95fdd81ff6a3d503ed53db846a3f0e50d94244a91758273eb28b78e1e16ac69a92cbc330043834806dfc66bb1025c0ae2e24f53156a878d400";
   };
   abstyles = {
     revision = 76790;
@@ -215,6 +215,15 @@
     sha512.doc = "bee9170955091cc23211731e5d0f67d93e80435279198334c1c501bfb0b24d8664bf33406644e0af177b0485a7738b1634f6c61313de0910f59600ecbe0fa99d";
     license = [ "free" ];
     sha512.run = "438c0e0d52eecfd67b80b85c9d6d43ead0d497e50c3e4b2dd709a3be92a0654ed181eb169818519dc1502d99b9c64985a57e0f12e65649e7658863857af2b0f4";
+  };
+  academic-paper-abnt = {
+    revision = 80983;
+    shortdesc = "Adjustments to abntex2 and abntexto for Brazilian academic papers";
+    stripPrefix = 0;
+    sha512.doc = "6a2ba9ad202c4dff319c093daa7dba92609db83c47fce57443fcdd46b26c704eaa2ee173cb724da7a94cd6f7e1e986664f66d5a294fcfbd9800ce9a3eab70c35";
+    license = [ "lppl13c" ];
+    version = "2026-11-05";
+    sha512.run = "442d9ac5198a1c54f880e3ad62422d38c066af4d4b1e8d628dd5dda02cef468171daafd8f18b25936537ae2cb1b69b397fa1a65e38f90f361f562ea82a7ce101";
   };
   academicons = {
     revision = 80218;
@@ -291,14 +300,14 @@
     sha512.run = "0983ba3c4e72b4727e5b76ed3b275cda3df368a2df834a7d4abf0b897574382b88888bcf8dbd1b516b72727c1981e503278242a63b20d292eef5966422d2cba1";
   };
   acmart = {
-    revision = 80008;
+    revision = 81302;
     shortdesc = "Class for typesetting publications of ACM";
     stripPrefix = 0;
-    sha512.doc = "5ac95e07abfe90abbb26eaffd9d6ecad5eb8a5b6ac7be852e0d788ce606b90b2f2f0bdef04fb8d3fd67f376b1ecf25219f0f134e915ef24ccd79b9a1001689ee";
-    sha512.source = "ac0fb14c3344d110d4a59afb14cb2a04019f7a9161219eb613f5520dee401e8578313fc8c25417c65733eee15ba0800f76ed006fdcde78fa61b6c2070f25ff74";
+    sha512.doc = "659efb6138c15946dc76adfc12096c231e285e5545d741061c4d4f1e82c435148488ceba9dc6daaed8dfa784a7151c039f66a27ee7bc4ced29dd2f70ec0a3426";
+    sha512.source = "a7f45f68e6741e40cc02082d6d31d5c580f130e80afeaeaa8330e89f27b4d2a0c7f4262790430a6b8cf7ae96bd57eb917c93b49bb80177a9ae6cff361f89356f";
     license = [ "lppl13c" ];
-    version = "2.20";
-    sha512.run = "132406c6ce0fd59456cb8790d751f9df7f40eb6a2c519429a6591ee38406d31867d2c94f8775a499f57d85b58ff49fb6ccd9eafc0933a91984ea779403c1161f";
+    version = "2.22";
+    sha512.run = "2d018d4b0584266a762e32a59449c9f7ff55eaa5f101de8e247286b3fd58aa4b77285aff70cffdf1693f2c84cd2b981c52a759ef24df3e40b4f1c2b2676b7497";
   };
   acmconf = {
     revision = 79618;
@@ -309,6 +318,15 @@
     license = [ "lppl1" ];
     version = "1.3";
     sha512.run = "372e108c232c5cffb48a931bc6b88a75bbff0e65e46e01058ef69ef72ea4bce9b25a23a72443da653363f067c45da59829037ee3ed1d9d9edc60f8d24a681098";
+  };
+  acousticintervals = {
+    revision = 81114;
+    shortdesc = "Duration-weighted acoustic interval tables and energy means";
+    stripPrefix = 0;
+    sha512.doc = "1559e30e22c1c4088bbc8bd7ca4a065dcb49f16ca79c29a0a8ace37465feaa1beb020dde65267ed027d86304d9185f27ceccac46f7483c560f9e2bd5e3b0b9e9";
+    license = [ "lppl13c" ];
+    version = "0.1";
+    sha512.run = "afa02f9f8820006f98a3f9e39b0ad4c1cb3174fc093c6377c698335504320e2310714bd447fa8f786a0d404a89192436508dcde733a50096b36d152d8cdca447";
   };
   acro = {
     revision = 77682;
@@ -609,16 +627,16 @@
     "afm2pl"
   ];
   afperpack = {
-    revision = 77050;
-    shortdesc = "A parametric questions' repositories framework";
+    revision = 81438;
+    shortdesc = "A personal preferences package";
     stripPrefix = 0;
-    sha512.doc = "d94942c56bc6dfbde0b6cfed5b57a110db199a58d8ce3607553cfbe9952fb8da971e37acb44ea7f58e4645844ee3f1dd4450fc7d21e1cbd21042bcb07e78dbf6";
+    sha512.doc = "c467b14ddd9debca3a1a661da8b67acc10888631c0b7ff8c8ba83ddf6c2367bef0c3d682512f077eace72637e5e73b9dc91ad8931ea944c92b19d487331b6fde";
     license = [
       "lppl13c"
       "agpl3Only"
     ];
-    version = "1.0b";
-    sha512.run = "1be1324868f779a7b9141d801759bfebc9d44dd489c8843eeb241fea78d0fbd7ba00d3ef2e183121914422c2cbf4eacaf8796eecab1db6ca9b9178b8d297c82f";
+    version = "1.1a";
+    sha512.run = "aa80e2790ae02b33db6d5252ed8dd8200b9ad7f35ebe17efd86479106fe5f6c58bb4f3c2ebd6bc222ad943e5e9378cac13843aa65b1ece0c4b140daea83aed35";
   };
   afthesis = {
     revision = 15878;
@@ -628,15 +646,6 @@
     license = [ "publicDomain" ];
     version = "2.7";
     sha512.run = "0ed83c0a98bdade60c49b3408053e020c6deba1b96d74b47aa2404c778a96ce2898af1d76892704524c0c069128e59c0bee5af73de6ff9237624600b991ed6b5";
-  };
-  aguplus = {
-    revision = 79618;
-    shortdesc = "Styles for American Geophysical Union";
-    stripPrefix = 0;
-    sha512.doc = "379b90b53f7ec14932d8c93e3c80a2d12042736cf0755e2ef69dac3af6ee8a0dcf266866cddb28c04c9482a46c27e15786ef3f2d9d741bae564131ad809821ee";
-    license = [ "lppl1" ];
-    version = "1.6b";
-    sha512.run = "60b7a49de1e87a067070ef2ae09da3ba9b432ca78a4ebe315bf472d7c074392774d2bf293bbe4ed4fb0bcefce8a39dc065090605396691a7250db6c93de9a436";
   };
   aiaa = {
     revision = 15878;
@@ -855,6 +864,15 @@
     license = [ "lppl13c" ];
     sha512.run = "f3f66dcbc7d8e361cb1c1fc6dff51c1174e6dc369323915b62bdff75f73264737aed5374f90abb149973d67b8c6fb21c07ce39ec9e5c9e60e0001035098d3d8e";
   };
+  algorithmlite = {
+    revision = 80842;
+    shortdesc = "A lightweight algorithm float without the float package";
+    stripPrefix = 0;
+    sha512.doc = "beb228f81b020ff1b592b6564f54309105e3fe7708353c83f86c9aa49e5a8ffab38700ce2b45452df3a75e0a89c8803fecb2c69060015cd5dd0b9e878a0cdd1b";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "b21513f7cebf1de79b63d58962503637288bd4317c701b53a29a014b0566e6a3d77c99bec1c98223cf9abaff9a3d876564bc3e3aea8b5efe2ce43bca2717c5d2";
+  };
   algorithms = {
     revision = 78101;
     shortdesc = "A suite of tools for typesetting algorithms in pseudo-code";
@@ -923,17 +941,17 @@
     sha512.run = "9dfbc24b336fd995a0e6b4e05b390c4f0adb5265f3e0cb7c71b0339944b1a8b4b536993f3c5bd7d740cc1884618b54ae4b3807ee773f1ed4549da1b74ee8efa8";
   };
   allrunes = {
-    revision = 79618;
+    revision = 81107;
     shortdesc = "Fonts and LaTeX package for almost all runes";
     stripPrefix = 0;
     fontMaps = [
       "MixedMap allrunes.map"
     ];
-    sha512.doc = "eb23579ea6c4962f1f7a1f82d306b324e9f7d4b481ee093008081738da108a6fb0ed939d371118e5d764bea6d359b1e5ce8ac61f841b2512f62dd71424420292";
-    sha512.source = "123a10b892e46a5a41c57f8ff3dc7b72e991959745c24f9c173255f95511bc8095045dcc9e2f192169bb418af76f6a06c11ae93c14dd698a1dff6ed1ebf71d08";
+    sha512.doc = "f1f2c7aedb1123c32b2326f76ac7f51caca5319a23604f44b89186ac0144a9ed089afe19f2a38917011ff384c7a57aca4aef7b4ac8a83593fbd2206291f4d40c";
+    sha512.source = "6447fae88f667df9deb0a696f6c307f79a37d3d3b0bf27bab60bdacc6b6e1bad6b08afebda588a97abda77ce52933cceb88ce15e41e1388d20d9c906ec64dda6";
     license = [ "lppl1" ];
-    version = "2.1.1";
-    sha512.run = "501efd783848e720225fa09fd3138597d37df3645cebcff235ca584b415e2f90c3a0139a0e49cc05774899725d3e7db62ea3d5c48c85ee36740b8f84b1589bb7";
+    version = "2.1.2";
+    sha512.run = "b589a8d86730f80ab39b5321a35355d5fccbe03a0d7e7b518f44bc98b296b7ae16623d88859e59b3afc6e6e777c9dce15501bc246a4c34b9cdb518a945e96c8e";
   };
   almendra = {
     revision = 77682;
@@ -988,13 +1006,13 @@
     sha512.run = "0b3f1b6efb00c1120326b9b8313d1bc55eb232e7f7d10acaab9425bd164ffa0552c6b63c6282983bdb9845d8a59553bd577b2ce7c377bd2e31c79baa4fde0534";
   };
   alterqcm = {
-    revision = 59265;
+    revision = 80831;
     shortdesc = "Multiple choice questionnaires in two column tables";
     stripPrefix = 0;
-    sha512.doc = "f16c2591c79aa8d9f98f36c613617b3068495f814db73bc330d11f6a52b4a6b394a663040de328e6251f16d21acf683adb6cc80a5ce6524c09fac8397439f8b9";
+    sha512.doc = "c64c1d8343f5f547bdb7a3624e915cae43969558429a7d7b45a1eb988412d52017aee313e5bd6e938dcba3d013708dddee857a99e431add005dd0fe156e51762";
     license = [ "lppl13c" ];
-    version = "4.42c";
-    sha512.run = "6af82517cdbc64453b7e546afe4886ba6816d44492ca4fce9cec98035166b45bc432503db0c09c44e2e41f3bf8cf18c33a37199025a6f09dce6fdd2849973fcd";
+    version = "5.00c";
+    sha512.run = "67ce94e37bbe2e4f855511f935cc7df4cf3844a547d7589ac407dc9f21f83744849cedc69f749155a90c9a0eba985a07e183bf7ede8d8e6ad985b3e67412fae7";
   };
   altfont = {
     revision = 15878;
@@ -1007,14 +1025,14 @@
     sha512.run = "18212e7107ed2bb6718a7c763d881dff7859e55e5bb33c42e1acfb5ea21228d1ebbdc6e13cb95f041bac99f871306bd3227326953229e69ac6b8ea774434cbd6";
   };
   altsubsup = {
-    revision = 62738;
+    revision = 81348;
     shortdesc = "Subscripts and superscripts with square brackets";
     stripPrefix = 0;
-    sha512.doc = "e96020ae0cf52a851885326068d10210bc18d68df8047ecb84e40659015734c352c08a8d4f202aa3970b699131c032e36350a9c2ec4254e0f000e49b0029f3d4";
-    sha512.source = "eb79caa298cd000f6cb9e1c272b2abf788d7e5469bbcbba22bcb48e8b7e7c1f7774ceb9478aeb3588ec69280c5069f1b0c8c207918d44c772f32b558abcae35e";
+    sha512.doc = "34c3aac78048779c031c2a091fe308209cfdae7fb658957b1d75ee74b071d3718c650290255d4dab3e9358fabed1504315030bdd8a7d1ea9d0941b4d182605ea";
+    sha512.source = "945edc08e449a1971aa0a1e1bfd61167a394fd55fa0be414051a0e46cb5fe610145b67d924c38180fcfe9538eab2311410e6b52a19b403c6eb9dadbada915b2b";
     license = [ "lppl13c" ];
-    version = "1.1";
-    sha512.run = "a3e168d93d3d7c2343a539329f8c7ace39f376e0008726affc77630e3d4032cdadc5c301cc15f94d92be4b98cf00bc2c95f29225fcd1def7bb66fd91c0db9c65";
+    version = "2.0";
+    sha512.run = "2bef0dd2ce1fd0a7f461189ab3b01948502a69cf57733a74994c42bc43cedcf74f30282998bf560edf8d3029a43e9ebd1b0f097d5ade16aacd38664dbbd9872a";
   };
   amiri = {
     revision = 79618;
@@ -1123,14 +1141,14 @@
     version = "2.0";
   };
   amsmath = {
-    revision = 79234;
+    revision = 80868;
     catalogue = "latex-amsmath";
     shortdesc = "AMS mathematical facilities for LaTeX";
     stripPrefix = 0;
-    sha512.doc = "99e5f424bb7c657f08df7e512dc720143005c05a23c75dbce009fa75c8c235791afd8b799b1277e434bf5a22e30282ac5b75e11fdb61ba94f1381970cee433c2";
-    sha512.source = "26b09000b9e073b0dad7fd4936bf2bc98613420e3ec40484eaa8bfc65dbeaf3e5d351cd6d060ceb4991e40b9e12f20a6decdf78bfc421d4e7b4bce2c1d05c266";
+    sha512.doc = "7682b7cdb2eb5d9855375ba50df13fee868e2acbec12caf91305c12b3860c79166c2ece4fc7eef42bec07b600af10f968841834c66f2ce61511eed2cca74dbbd";
+    sha512.source = "7c33cc06e481aeea654bc02c160bb766671621cd04a9c74df8612192a06bc3e7f1838988cac554a29558fe52bf29424e18df05dd57c5cc023ea749456a8b5408";
     license = [ "lppl13c" ];
-    sha512.run = "5d6768eea6404bcde83f6fdd7025f6f63dfafc633c689a308f1465ffbeb74385daddc4cd2cf4eb6f0152e8a2c9f8ee1cdc94aa8ad796051155a299d355503c4c";
+    sha512.run = "e86ea09fbde28557ee62aa7efe9153850591bda991f94b2eb8544e15a61d1bc6f995323f621cc35a80eb300bc03c6b265fba0b76844c932a7d96109c8d7a7ae4";
   };
   amsmath-it = {
     revision = 22930;
@@ -1261,13 +1279,13 @@
     sha512.run = "4d4f64f6346eaee14dfe509857d2a592da825eed9ccaaa1a9c2cbf3a4d4f750441392d703c9c9665c88316125bc37192c0d6869f3e2f5274e7f80699f8c553c6";
   };
   anonchap = {
-    revision = 80462;
-    shortdesc = "Make chapters be typeset like sections";
+    revision = 81075;
+    shortdesc = "Provides commands to make \\chapter typeset like \\section";
     stripPrefix = 0;
-    sha512.doc = "ceab35d67a2f4a48d8e28ff49b18a84ca6b02d12e9badf98ad4ce5b65dab0faf0a279efcef739befd98f4ab06ff9d28e61bac709fb18d8db2a9e6c17b13c0790";
+    sha512.doc = "11425b23918d651df5bc322fb48c66cc9ebcb31861d2d3b3592f17826e30cc34a8666c2e779c6694e2ebb6bd325cacf873125dd9f75c597d73d10f2ad4c68039";
     license = [ "lppl13c" ];
-    version = "1.2b";
-    sha512.run = "a25b77c0cb0c0db9ae9854cd1258e6db4f9a89cbf7fceec6562187740da3ff2969d63220592dd8727f37d6a0a44ee13065d9e89305a2e76a3b93782a6dcff4e1";
+    version = "1.2c";
+    sha512.run = "f5e4ebd784fc5adf8d0f2cda23864c215597efbaa53653322790fc9c70e97da907be519d35ee058be083d28494a172e26753c09354039e8697d7438169ed40fc";
   };
   anonymous-acm = {
     revision = 55121;
@@ -1391,14 +1409,14 @@
     sha512.run = "3b8865136cac0af006f8b02b527f7dcdb609a97101a6d5e51ece579a04c53ebc9b912dece8ea541d3014080a39554edb0cfd6f67529087a1ea57b93ae24a2684";
   };
   aomart = {
-    revision = 79963;
+    revision = 80865;
     shortdesc = "Typeset articles for the Annals of Mathematics";
-    sha512.doc = "f3b3918ee966b813d56b032e25b9072ea6efb25b47c4dcf8b046083115925f9f702dc3cd8bf277b08711a206a5ecd8a06c1cda0c8432b1b3c2c63e3ede7740be";
+    sha512.doc = "c4f4750027dd00d7b2478831cbfd15f5714b067d2f032cb78e637ed95f69dd6557e4089f3b447d8404977988da5dbd7e5b9ec5ed7a5e14d7c569690d82ea6102";
     hasManpages = true;
-    sha512.source = "e6c75400e4f6a47ae11e6b03f2e7a082818fb92e1ee87334166c74cc002a856b2c55017dd824d3bef6418f2681907fcb898e8b821e01dbe2acd4b1ad218e10ef";
+    sha512.source = "fcece153bac61cd831516398f6786404c25c28892d30d6c9d37cfe02f25d08708b398452b59c4da7fcecb570ce84c37e54d425117b4d94d43c960d2fb4244e23";
     license = [ "lppl13c" ];
-    version = "1.38";
-    sha512.run = "f396e11060b75311da5ffe6692139f0653ebd3403e5c761cc1fe7cbe76f190e42cc053e27cf0c1bedeb7d10a4c69635efbce930c7b3d47b470efc4fe4078beea";
+    version = "1.41";
+    sha512.run = "d727654a7e8919a72f0522306511f76157fad04483730b3761d1034e747ebd9be5e982d54e1e8918deba39db5d961fd962d3cd516a1db802b62e924126f2bfef";
   };
   aomart.binfiles = [
     "aom-fullref"
@@ -1486,14 +1504,14 @@
     sha512.run = "2e155193dfdd3c88cf336cece23bc6b393a81529c31ac2535840a7c4f4a97530d35d0f4ae964e8f92856eea0d54c356e8bc15427918ba0891730827a3ba561c6";
   };
   appendix = {
-    revision = 79461;
+    revision = 81607;
     shortdesc = "Extra control of appendices";
     stripPrefix = 0;
-    sha512.doc = "32accc6919ad3c56157307efa5fb16b4d81d318796b69cda7eee2bb13579df1308630f973065929404f9ae235b515b216b73b4e261517874c0710bf176ec2810";
-    sha512.source = "aa125462d3a01fe3998f427d25c69a94033890f33d8c196750a5483e3335563a33512d593856c25055af8c28fb3f11a5faec23e48848df35a0f391f5c3d3a730";
+    sha512.doc = "5925932b61f3ce9a61efc261180a4d14c0e61f90b77e6698c7ff270db1c0f8bf2061fba270f6bb2333ad8958eca359dabf20f831f93babc75aaf66d61e8685ad";
+    sha512.source = "96234e02a436130a802697bbf56de6ef34db5c9369e5d84bd96a34c9fc42fb1143169eb89884c1ee643896a92113072a4df591715729f6afef6a9027a84caf0d";
     license = [ "lppl13c" ];
-    version = "1.2c";
-    sha512.run = "65e13258e2c37749dc24a8c81c9bef2e6498be67b4595b0f8af897fa6b0308dfb46d8bca2209fecfa232057e5147cfe45617ac9c5803d17d6565405de4287ac5";
+    version = "1.2d";
+    sha512.run = "e932320c832c7fd277e07f890c6601ca17825cb71dab45f591392248d9b235081dbdae99ea2b6f6dc0c04137edeed6bd963d3743a54c406ff407c925ea66007e";
   };
   appendixnumberbeamer = {
     revision = 79061;
@@ -1530,14 +1548,14 @@
     sha512.run = "2e990ca397962f4c300d9aeef992b20460157e38201a8de1fde9bca32c4a6908d0247f7117a93f58a0f7a00f80877d29224887e2b180af6817adbd2070feddd3";
   };
   apxproof = {
-    revision = 80104;
+    revision = 80915;
     shortdesc = "Proofs in appendix";
     stripPrefix = 0;
-    sha512.doc = "d9ca27b36d87d7751701208ec8d1f3a3c24aba1ac216731e86a52e24739f3e75e9e5ce2d0259f276e07afd94da19fe5c53f6face0d6a734785d9a2280876fc9a";
-    sha512.source = "e4e3756c108f8e8fc507109592eddaf377b20f60c681ab9581aad2619f9a2d2dd5465e6dd3bd5831a4479e869f7712a94d7e65ee71abb1c9059d90e4aa8e93b5";
+    sha512.doc = "9c6094544e52e7d52f57b06d641a338380281ca9f0f00f1a6328a96d3fb3ec852e3b944fe65576b84345b77c84bb77d1cc9aae4ffd9d8a833118adc5bb136772";
+    sha512.source = "179d84b6fc1a4c1722433574aff738d1638e26c7074f904e74f3dfa97b531cfd4451704e85970040e4b0ce5551aecfb80a8f5418530245fc53a32a6d1ccd8a08";
     license = [ "lppl13c" ];
-    version = "1.5.0";
-    sha512.run = "3bfd08c24d2b2d40f37c94143f8c2ba5d79c8d0069bbcff069b61eebfe18493ce50d625ff901701ab7f566fbe586640735f17b9a9f248dc73b0a28e0cfa7bf4b";
+    version = "1.5.1";
+    sha512.run = "14e8a2a476d52c6aeb9263b82e3568d3d9c6f2ff409d08d04eb7701f4bcd1923e7c0cbf8bff216fe1f389d14b1bf9ff3705f539c226ff765221910a866d10521";
   };
   arabdoc = {
     revision = 79884;
@@ -1996,22 +2014,22 @@
     sha512.run = "0f4d91a15053d40d329744c429540075c33e2098f6d9d07eccc5ad16c5696233dd01de89c61a7090dc127c3730ef04e24f8d56845919cd268ec8c0bc68d9c09f";
   };
   asmeconf = {
-    revision = 77682;
+    revision = 81474;
     shortdesc = "A LaTeX template for ASME conference papers";
     stripPrefix = 0;
-    sha512.doc = "975a57b84048d47e2b3acd8c7b2d2a5f78b2ca47f233dc990fe5714d5328c541dbe99fcbf3e00d493d4b06223aeffaf3210b303f98ea9f6f952a9a55b66eb548";
+    sha512.doc = "0d671c59eb9d87a0dd37b091a2d67e334a50b0c3c88df864e387340a54d9e029dcfb550654bacf58413672888e5fe11eefd091282b7d7c8a8ae2b115518081c0";
     license = [ "mit" ];
-    version = "1.46";
-    sha512.run = "7d58074013c253f54dff165f2933ccd4b9048f578ebb6a4903e86afa7f51b5703620678d227cc76c19a76dd2759b833f4149742de59e0fe993782c087917c800";
+    version = "1.48";
+    sha512.run = "920c3a5a456b76969b78186051fda75337d7f442bf8a07d5075277c16793885faccc5c56c43c71310c2923661b6419460b414e1f146df2cc7714c3210768925e";
   };
   asmejour = {
-    revision = 77682;
+    revision = 81288;
     shortdesc = "A template for ASME journal papers";
     stripPrefix = 0;
-    sha512.doc = "fe4e96d413daa871654aa70cf4211587f2136923ebc3dbe7ef10430ff37a22a25925ddbbf7527bec948f3ce3f948f247e285540bbacab8953bcccbc3208bbc17";
+    sha512.doc = "829e5b6d2a9f3d96fbc8f53e840045984104ac8f354587794bfd71942729cefb7602879265d8dd0d0bb9319ce51246b43015713a5873ebb5580f58fb109295b6";
     license = [ "mit" ];
-    version = "1.27";
-    sha512.run = "da2cbc798dd41140f1cd7928b2c3591c6d609a079fc44b5dfdbcdb22d95c60d909649238eec8c954d8b6a5f93041a55299ed86c92b6785ae49d987620adc08bb";
+    version = "1.29";
+    sha512.run = "3515015e0f33dbd2b8867b2240de4b661ad8f869ad1bb45871ea1e2c94229853c18b7a2b57c9db4040069ac80024193c19303d78b84a03bb53d4f1003d9a9074";
   };
   aspectratio = {
     revision = 79461;
@@ -2208,6 +2226,15 @@
     license = [ "lppl13c" ];
     version = "1.0.1";
     sha512.run = "d5c25469956ef40ca1c82945d6df1165c8f2fef9027f88edbd39905d69af151be5f3a3c9f7afb39bd3030514b078378c3f4a6882eed383088174d3eab2bb19e3";
+  };
+  atsresume = {
+    revision = 80734;
+    shortdesc = "A one-column resume class with PDF text that applicant tracking systems can";
+    stripPrefix = 0;
+    sha512.doc = "f97453758c45bbe4593113007c796aa4660cef8dd4c3d5df73a03ad8a49f4353e4ffa37abd6ce41c11ad4a507685e6e52f01fa9cde44181e2b45d3f8207742fe";
+    license = [ "lppl13c" ];
+    version = "1.0.0";
+    sha512.run = "73679301eec1f407efac8633590b902890a7c3471d9b7b72f6e7a188a6135bd0e8bdaf361f9b22f3be2bc77a1b6b58e1c48a5bafe83758dbc20db6506871ef2f";
   };
   attachfile = {
     revision = 77682;
@@ -2561,14 +2588,14 @@
     sha512.run = "b33280f64e37f300c92f9bad4372c13dd34e3dbe5fe47f2dc9fe0e270f33eaf5bedf9485293a74a6e0eb87b65f44fb66a286fb279a3d2c390c463e6aecfacb57";
   };
   babel = {
-    revision = 80401;
+    revision = 81049;
     shortdesc = "Multilingual support for LaTeX, LuaLaTeX, XeLaTeX, and Plain TeX";
     stripPrefix = 0;
-    sha512.doc = "d043f57c7549000e22c7ff7d7f6434785bf28d76a83cf144facad221f91196bf578e47f938f6f264cd6863dce991e4c5ccf25e015393e0a6184f3183aca267db";
-    sha512.source = "316a5dc679ae4827bb47c3fab209af901a28206f94e7446ae4790b4d8a8a5d946c2870e3a69191571baeec5dd4fd53e83a3b1bf16a3ed59748432e6cadde5194";
+    sha512.doc = "95fe4299c99408c4c794ad3f11918ab8684611fcee76d2d9dee350f7f4dc37ab4433b856164b49d66e3b853047ed5115301d4e08d7c80e1baf856179556e4c92";
+    sha512.source = "c643b58ecb6125a75939d0b379fb5713243326591b213178634c7bd57edc55885342ff50e19b3af43d1dd301a189e858d0c132ccd9bdbdd27c0d2a9e0ca27977";
     license = [ "lppl13c" ];
-    version = "26.13";
-    sha512.run = "85f2850ff487e4c786ea2442b0a1b1fce914e0dbdccf7740a9cf14395b67a5e68e815df6c60fd36f45b823d7ea76e110605a1dd84651a53c4d1f202eb29b503f";
+    version = "26.16";
+    sha512.run = "46c00c19ba9118bfbc0a50a27d1e84976ff5c397c8d902c37ce2dd60a92cbee09740a40dedd03cebc008095fb531606b1acbb1b5cb81aa397292d11e4e5265a0";
   };
   babel-albanian = {
     revision = 77682;
@@ -2734,16 +2761,16 @@
     sha512.run = "8bbefe78d6a9aad3d8d7fda63144d245cbe52381f30e58de9425d9e147fd1213ae47203a22b4e9d552ecc713485f1d174f7bf46ae7b43f8c9247921a7d2e8ed3";
   };
   babel-french = {
-    revision = 79302;
+    revision = 81040;
     shortdesc = "Babel contributed support for French";
     stripPrefix = 0;
     deps = [
       "carlisle"
     ];
-    sha512.doc = "29b21fa2f94095df3ac6d15fefd492d9c57151e4514659c92d70e7f0b811404df9b8ee09290edced56acdcbf754f964f530bac07bc584228970fdaddaa1f3fb4";
-    sha512.source = "587b01625e3b4d21b4c14a2242c182392f390b162fa43a2e97d6aa1d064c0cec44e828212d962e712c1e2dd045c479dba7689757532b51ce89a874a3c665553a";
+    sha512.doc = "ee3e286e39bc4e732ed095c6847dcc06458739f82cd9902c7e98cc22134fcfe5d18752c529b9281e4ca49f2d3cc6c1e54375c2b97f08aa95a4b5fcc2ecbd10eb";
+    sha512.source = "f5ab8082da08b1996245ca57ad14da523324f84f2012478d48cf8ba044bc78eb56b5cf099f20a19d92288ab6aca7657c4c65124bdabd574087144eee36621060";
     license = [ "lppl13c" ];
-    sha512.run = "dcce2c321abffedbb2f868d57557ccb75920cfe45ab0433bb6dae94f71f957330c5bd74a221c6198e4619fc676d0eb338eeb379bdd976e853b2f41bf9e9b6c21";
+    sha512.run = "fc0a414f39d8949b24869f482ecd4d6ac06514d3625bf889b8640956dc36b0688ebb5115542d68996c74c4ca3ae1ca8e2e1bd1b1f5e3c7c60994bb77c93c3bc3";
   };
   babel-friulan = {
     revision = 77682;
@@ -2805,13 +2832,13 @@
     sha512.run = "acedab649ecf14a4ff1daf79dc7b35378fd0be4f1c6cf89d38ce8a7eb9adfbe7778c02a00f62e0a67d7ffc6cce4a25508a3e7d0a8fa57ec26b555185b233b879";
   };
   babel-hungarian = {
-    revision = 80546;
+    revision = 81130;
     shortdesc = "Babel support for Hungarian";
     stripPrefix = 0;
-    sha512.doc = "9088dce40c8713a088f0322eaea2f942cf3696881bb8c3ef1fa72d1fefa9c5ed760b6740122120dba0b8889a5a6eaa6264cc98c2257b451922f4fe0c7c18b26f";
+    sha512.doc = "28ba987cc31ced82f0e2eed0302d0bca470696ca5feea1facf28bdc89ce1a9fd89b1cdc20d85545e801de9904591250bce6d4f8f8342764713da71210e60cb6b";
     license = [ "lppl13c" ];
-    version = "1.6e";
-    sha512.run = "a3b5217ef4e8e8d9fd819fa48e0133c53ce46766ca568bd5b9567d042528091a606ec7e8bbd4a6240ff24ebdbb546fb0fadc01b212518cc5132d4d003a432f2b";
+    version = "1.6f";
+    sha512.run = "003b4c7d2176adf80a33c8a621e5146dd4f0ebfeec0d9cec05576b0c307a92c9e022c01d746d2fa24536d627a29368c3127a6e3904f46641f1057afa304eb2f6";
   };
   babel-icelandic = {
     revision = 51551;
@@ -2873,13 +2900,12 @@
     sha512.run = "dae227c586eea1b56fc88937f8a99803994622c07cf54290ca1b5ef6cbfe53ade8aec7064820044284cfd70fb6ee2ba908bbb74dedb54bf3c2f0085815c7eb43";
   };
   babel-kazakh = {
-    revision = 78969;
+    revision = 81240;
     shortdesc = "Kazakh language support for pdf/Xe/LuaLaTeX with babel and polyglossia";
     stripPrefix = 0;
-    sha512.doc = "240617ed87138289ce0ad68f498ec0b452d607a9398bac400fc40b8f7e106ecd3de359bf3d15315205bb67e8eae9c05a5253642e0340ad09839b18b1cfecb092";
+    sha512.doc = "7e4a3b549ec8f22052a0469ac64242ae0f537b0d6b46668b9a3f559c592c5b13f720f530a229d00867319af01303d9436348c6a4a49cc7b5790dbafd5ce06490";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "0e6cff5ea5d56f10f6af4976901fab54877ab3134b8ed1ba78ae8ebce8d12cbf98d2eaf6cf07ee538be16a2e70e662854008c7adc582e35dfd84c83294d70be9";
+    sha512.run = "579826b1a485de2fec8b866dda9c83c06dfe12565aa0835a24b2bbe0db9b5cd80ad9dddb94b549e4868e6ecb27cc951a1d224b78a11c1289e66a65f7d80cc2f0";
   };
   babel-kurmanji = {
     revision = 30279;
@@ -3179,12 +3205,13 @@
     sha512.run = "78a76d174eade2a6baae13dd52cf7a25c824f832e7925804abf9e35846655f9eadf5430531e7e2f512e8b8b902dabac7b3a66e3f8dd58ece8bc544421412fbc7";
   };
   babelbidi = {
-    revision = 80635;
+    revision = 81526;
     shortdesc = "An extension to babel's bidirectional support";
     stripPrefix = 0;
-    sha512.doc = "0ed8840e5462d94a513d990e84a688e5d99b48bdd464c5809bc4c154681a316264682370643615ad56f367f892a240d774957b81829f7955c0c68c4a3719053e";
+    sha512.doc = "07610b2ebee64b5f2fa361b60e138454fe1053cadbcdba9cb9b04860f9ce6268a5b15cf0bea721d5321a689eda89589d2276cc21d2d7ec9951b2ca94438bc380";
     license = [ "lppl13c" ];
-    sha512.run = "12354be907f731001bfbc8f9217ac7645e324b9a46ce393b795d23e0719d7d445a18021d2051e3957f07d4f38b5f4540f526a9596db87407c05a4daa914c428b";
+    version = "1.3.3";
+    sha512.run = "90452b69a33c4b936ce1d40a907d1332993b55ec4190019893b0f9c861566cb852732c2fa43f3742cddff14a045f6edf5fe54a669a30cc8c40fbaf93eaf818ce";
   };
   background = {
     revision = 79618;
@@ -3205,6 +3232,16 @@
     license = [ "lppl13c" ];
     version = "3.1";
     sha512.run = "adf008822e18c19a7e9e0ef4eb54230ff267ba287e3ef6c0686552ce6b51c8b13fce10cc4533a733f2f6ac09739fec4c2a5878423db1c65a993c5bc16cafc643";
+  };
+  backref = {
+    revision = 80953;
+    shortdesc = "Make hyper-references back from bibliography to citation";
+    stripPrefix = 0;
+    sha512.doc = "8115294915144e0f3fcb0813167a0532f110ece674081bb6b8ee7df1e81740176131e7cf2980b7d8e6579373b01d810d436cfdfb5c9ed9476416067f878263f7";
+    sha512.source = "ba845571807844133076271fcfd5853db9ffdb6fee26297a013691cc7fbc924164b4dfebac041a8ccd62c6209d1fff3f946ce10e9b497c4974bd6c031f4633d9";
+    license = [ "lppl13c" ];
+    version = "1.46";
+    sha512.run = "5d00f13d8a1360bf60c3080a9c3c330f474c6029938953ecb261d58fdab0b800f30e83c56cf5949129eb6a7615a469590cc0739b9ba22eff05351c4e66097668";
   };
   baekmuk = {
     revision = 56915;
@@ -3350,20 +3387,20 @@
     sha512.run = "346edf1704ed621a326e4f945b8f5341dfbd2d46af095691c7b853a9683dfb2254d443ae04bf235f192a57dd55336dd50249b0963bde041120468499e61012b7";
   };
   baskervaldadf = {
-    revision = 79618;
+    revision = 81011;
     shortdesc = "Baskervald ADF fonts collection with TeX/LaTeX support";
     stripPrefix = 0;
     fontMaps = [
       "Map ybv.map"
     ];
-    sha512.doc = "625fdc78aa80278aa9119754b1eb69996ff38838adaf0c683366194fded0e78f59bfa089ffb0242c68f73abaac3ece0c8165faccd3f19fd3c99bc7f4d1161e5b";
-    sha512.source = "4f1393b669526c90f619f522b832bf9f018ec0e863bad71424dc09dd1b4c6fb844452c15ea38738b388446c0cc61798dfac744913508e4c1880c820b1c0552d9";
+    sha512.doc = "b163dd1862207c304652b33ccbada24620bc294528bb7d69cf4b2f8409e87d9e38ac22f36fae5446b419293ffda561cb3d8084a0b776cf66dbd7e969be0ebd11";
+    sha512.source = "4dc0a52c1d7699d4a627fc3d42fdf4330a14bf3f42a0123c032b698ab4729a0c263bdb37bc6cd2cb757e7b3df79d61ad3c452dfb2b143fb4a41502b843ec519c";
     license = [
       "lppl13c"
       "gpl2Only"
     ];
     version = "1.1";
-    sha512.run = "07c5f77958aaff073fa21db59d3ee2c6033cd2cb0b9529c6f32dd2eab1574f5a24c3544b1c1ee5dd09183bb284ae2538dfd161fdbb527717aa05692ff8a9df0a";
+    sha512.run = "4439e4ef1f3bbb2f78f4809b4fc8383b1ad8706f63aaa868716ff41e6ceb9c489572ade9ec16691c2ace93e3497dba561a24f9e067e74973794e2a4cc79dc4a5";
   };
   baskervaldx = {
     revision = 78931;
@@ -3381,19 +3418,19 @@
     sha512.run = "835c85f4e2c514cb8bc1fa2465c0863301a7ed604802f9c1dd3394becb4be1ae2d8219174a1aa05db9e081cf382708b5b3465523358f1a9efe5147e0373f46d8";
   };
   baskervillef = {
-    revision = 77682;
+    revision = 81249;
     shortdesc = "Fry's Baskerville look-alike, with math support";
     stripPrefix = 0;
     fontMaps = [
       "Map BaskervilleF.map"
     ];
-    sha512.doc = "6caf06eec53eb5e73b04f4903ecb0ac58c1ee2fa7306486f8118edcbc5231854711f12020e11181d293a9bb5b61d00a17ea5edb660bffe95c9412e279381c8a3";
+    sha512.doc = "c2c8518b9740b2d3cafc614d87e27d5fb171245ea76b8596fb62f83b398178da7d3811b43fb33aa56432277963ccb092b535dcee0f1fb6ec32e0900d409629f8";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "1.052";
-    sha512.run = "0f55c938dad093baf81e7fd9d1ba29d293a172aa1b36acfca8d99dbc7172785e8d6e190cae518e9f9f278986c7c002d103bb9f479874e2f7898b74ea240a92ff";
+    version = "1.053";
+    sha512.run = "401d29bf6ef3a673728f9f48def39e60ddc3c42d6f2be34d3ca5413e3a2cc11c3a3270db5f851fd1c85121aec44bc0e8f71c81941a65bbde6492a07ffc6bb5c2";
   };
   basque-book = {
     revision = 32924;
@@ -3546,6 +3583,15 @@
     version = "0.02b";
     sha512.run = "85b4b5873316f90b7b151fe33fbe4739529fb24bfebebf3c4560b11fc3efb37838fe1c774ffbda495e3ccb84d0066bc3e4af61f4c9c1885735fa0d9ef6212cb5";
   };
+  beamer-lzu = {
+    revision = 81336;
+    shortdesc = "A Beamer theme for Lanzhou University presentations";
+    stripPrefix = 0;
+    sha512.doc = "1444e3b9834d7c61de6ad336a055dc704fb609ed00ef52a469edb3d42283d0e564cfc67ea7bcd8642517ba7a823efe2c1e6f4d98b221ad5a3887c5c9d4bff82e";
+    license = [ "lppl13c" ];
+    version = "0.2.1";
+    sha512.run = "a83cb13ccb74a6485c44244953d852af3c1d99bf9d85e8ee95195d68f2b1e79a3bd968a2b22ddb0cde3d99b314d6d221a3f1c1826191ca78a633b0553aa31046";
+  };
   beamer-reveal = {
     revision = 78638;
     shortdesc = "Convert beamer slides to reveal.js HTML presentations";
@@ -3557,22 +3603,32 @@
     sha512.run = "24d3514d1eadbe419b985e802924d5f6ec20bf347080b83be2d727c97dc3431c6313f38e623250c61acfb9da598a9210a182cf7a7fca8a90fe0c2f2a0fef03bc";
   };
   beamer-rl = {
-    revision = 79762;
+    revision = 81124;
     shortdesc = "Right to left presentation with beamer and babel";
     stripPrefix = 0;
-    sha512.doc = "318b7c8032ae3e031a860dbe42625463cfee937a7aaa206bee7aa0f74575cfc1343097ba5be94b4fb20d98de084aff2370e478f1e1da0b24dcf05ab65f7b04d1";
+    sha512.doc = "beb5174927c4474bd081ed21d0358aebf06b9280bf995f898966e567d0c66f8f5997eb1131cc2d360e0b2fd53eac5e6f2e69d9eb38ce08ca5b81804a31bfc430";
     license = [ "lppl13c" ];
-    version = "2.1";
-    sha512.run = "711c59dfb2c03bee773175c9da0c5f3e9c47084b9322b8f9c9b0af8a91e94a868de946fbecc806452c09865a0f9bb4641df4d6d153fbf7ebac1c0247689a9487";
+    version = "2.2";
+    sha512.run = "d6a49feeeca7264a26cc783e2cb6b8687450e890c54b3f571c6ab8db62d53a2b6b21537f8ab286474f0860136e6249bb509ac0578540343d7041a2bedec9df4c";
+  };
+  beamer-textbox-emph = {
+    revision = 81144;
+    shortdesc = "Simple textbox environments for Beamer";
+    stripPrefix = 0;
+    sha512.doc = "935ebd4f343610b451ad4beff3306b97226be54c152a1ad17e287b2466ef0cb80efb18b185ebf0e720043e426bd4873abd6cf4569eaeafdf3d48e3ac5dec9ddc";
+    license = [ "cc-by-sa-40" ];
+    version = "1.0";
+    sha512.run = "90a4f863dac2ab39f166cba48c66e82c328552a52a3d3f928b07362a595ae182a45c2e2aef6b3ca4560c05c085889d890cda0bb52d41736207bdfc75e77cd8b7";
   };
   beamer-theme-albi = {
-    revision = 74899;
+    revision = 81452;
     shortdesc = "The Albi beamer theme";
     stripPrefix = 0;
-    sha512.doc = "13d94589907d3434593f7ba4f1b1007805963467b57a9952cc431b78545c5c070a04b4a98a5cf74f1bd09e811fe27b7e18069e933e59d979efc41d8e866bcf45";
+    sha512.doc = "0907418bfd3d1d54c9c902357d9713da2ed556f320c6bbd2cab2265bfdfd05a8e2715e35f27ce792a4918ecc379338b12cdb4ef62cd3879b154bab9bca150e63";
+    sha512.source = "0a92fc892e858fb5a7cdf5f214d7cd0b2974f02c8c31df76e362d74cb50721967c8e213e6d2eab565ce7bd2cb7d46ac70fd2acdf106590c23b4f856317245ebb";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "8e46981c004f972c75681f625745834750ba77711d75a13e75a326a6f59ba895d5ba70ee51046845aeea19f9c1e01b64d1308b904297fab594816417c31a4669";
+    version = "2.0";
+    sha512.run = "0096d628aa7e0b2310f976b2a0ae59e7d077877e51f13f7de26e82551dd970522459cbee3b15323b96cc95d9d498d77ef7d6b553d87bc39d2bed8b0473cde842";
   };
   beamer-tut-pt = {
     revision = 15878;
@@ -3638,6 +3694,15 @@
     license = [ "lppl13c" ];
     version = "1.02a";
     sha512.run = "8fbe5425396d8e5fea8ce618091948b84bb9e3998b9f34730686d9275398d7a149c912cf80d9f7da083af583ee37fb191435c68d8ea6741776ec2fcaabe9194f";
+  };
+  beamercolortheme-chalkboard = {
+    revision = 80666;
+    shortdesc = "A chalkboard-inspired dark green color theme for Beamer";
+    stripPrefix = 0;
+    sha512.doc = "57dd11ab3d89034ff98ed2459116f617f55e5770e88476eeb349814e0ada4d7a45314ec0bc9b27f08fdc44f15170a5d195c218d9c46470e0775b30c3b61cc63a";
+    license = [ "lppl13c" ];
+    version = "0.1.0";
+    sha512.run = "41adea4839c48dece2070b1088d8c00a747595e4479e8496ce7df411d12cd64e2847779a6fefe0333cd1d022871beb0ba949f431e98f42aad99e21c633210f5b";
   };
   beamercolorthemeowl = {
     revision = 40105;
@@ -3710,6 +3775,15 @@
     license = [ "lppl13c" ];
     version = "0.1";
     sha512.run = "1ee1686ca46cf962befef0aa922c167d1104caab595690fb6f3369ec65525c3b583918777ace358490e0825f0024caff8917ee5a06762793cb6a4e674623bcf8";
+  };
+  beamertheme-cityscape = {
+    revision = 81464;
+    shortdesc = "Theme for academic presentations with aesthetics from European cities";
+    stripPrefix = 0;
+    sha512.doc = "6d9f8a3b0ddbd418cfe17f2991ea4c5a7bb3a7b72b5455f4d0e1d8fc336f5aa5ce7934fad8d8dd72e111bb05a9b55ad4d595545983945132d8ca79b1d1955709";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "2c18cfd46eb68fff6dba13e34e9c0db73f307711232651fd54e92d5492bfcd6573571b862ef166368f8d6826e07143ce40d7ec3bafc5c4940001899150697de6";
   };
   beamertheme-cleaneasy = {
     revision = 74971;
@@ -3827,6 +3901,15 @@
     version = "1.2";
     sha512.run = "955d22ae4e1b73cc0f7d33e7790dd231a2a7dbd4eae78bb78ab0f4b094c6a5442fc36c1fc35b14588f30f438e35fc6462ef32a8e0bfecd5b685acbbb7ea9df1e";
   };
+  beamertheme-niederrhein = {
+    revision = 81196;
+    shortdesc = "Generic beamer theme in the style of Hochschule Niederrhein";
+    stripPrefix = 0;
+    sha512.doc = "da66af0fd7033e77a48bf804ade9314f6803fdae01065be6a5a1f7b437704a5aa762f9e4ad52cb4e0a84a6ba5302548d31b610af96cb52d7c9cc34f6d304f2bc";
+    license = [ "lppl13c" ];
+    version = "1.6";
+    sha512.run = "66db11227040f21e383b0524dc0a3015357dc8a20f3ad73faf8c03879c30741974bbc5c898b4a43d8ba560b16843e7d897fecd0f336349237e2fc887bf8fe126";
+  };
   beamertheme-npbt = {
     revision = 54512;
     shortdesc = "A collection of LaTeX beamer themes";
@@ -3912,8 +3995,8 @@
     sha512.run = "9d4a384eb7188ead2a4becf154f64efc12a9cfc0e0a39fbed5ac3afca041ce89dac2a3f4fd492f427e2ac469565056521819bbd6a1c20d751b20391d91403318";
   };
   beamertheme-tcolorbox = {
-    revision = 80351;
-    shortdesc = "A beamer/ltx-talk inner theme to reproduce standard beamer blocks using tcolorboxes";
+    revision = 80968;
+    shortdesc = "A beamer/ltx-talk inner theme which reproduces standard beamer blocks using tcolorboxes";
     stripPrefix = 0;
     deps = [
       "beamer"
@@ -3921,10 +4004,10 @@
       "tikzfill"
       "tools"
     ];
-    sha512.doc = "3ab2615735ebde856e5d3f719b884244ee760b279665f6d18aad0e46fd36411597a6bbd65118b7e473daf32a49daaf65c9d7f293a4a17de5ba4357a8a7f78f81";
+    sha512.doc = "c1bba7966c32ee1da1e1ea35d5c397c8f0fd0ad68e9a045e070de53f4dc2a46b243799e7e07d1305fc004589e455d5a175cd865261d65fb2a3f90ff239c9d3db";
     license = [ "lppl13c" ];
-    version = "1.6";
-    sha512.run = "f31f3c950b56f462d8c9cbcbeba94fe783d51312a6702592c1303c2ca17d44164537469b81181267a7bc56c82126259f0016d0614c39b80c5846225966dc11ef";
+    version = "1.8";
+    sha512.run = "d4b28a5035bc4cf16be111e80d2527d5cb4d1f2aae1749ad97800a43f3eb479e39a5eb6905ae25a70a5f79e6726e57cb5ceaee767e64ee3a20688dc069c3dca5";
   };
   beamertheme-trigon = {
     revision = 79618;
@@ -3946,14 +4029,14 @@
     sha512.run = "bd9baad487616a9913009bd566fd432163904c5141fdd07578800de5b38aa1703abbb55f519573b2eb2749590f2b29d57ea7f7c82bd1e11595a76fbfc7d987fe";
   };
   beamertheme-westlake = {
-    revision = 79618;
+    revision = 81505;
     shortdesc = "A beamer theme inspired by West Lake and Westlake University";
     stripPrefix = 0;
-    sha512.doc = "2de72fab6867dc86c4d9c9353c688aa145ea41c9b96705a1bef1eb7bfdcc50a102c6c5217a3c199a08ad0e8fe8925cd452100a2ade8692752deb73253f3c965d";
-    sha512.source = "78199e57c7237aadf6cc029677fee8a0b3ce16b5334f52b9611ebdcf315acdb2b622babc03dbe3e632fe2e4519c0e90caecccba95dc7815e893402563f5bf25a";
+    sha512.doc = "9276d0dda0377a35d12e999bd25f5f48881d307aa28bcbff58a247721fcad79c8a365a3d09f89726f6817b9b83153f84084fba9c85e02593a7fdbe44ad45cf58";
+    sha512.source = "93bc3362e14fe346b00baa1ee49454d514b03a9a3c0609df93071f75b4351721b4b109f02ade421db8970258fd711247128fe69b4911eac63945f87b18001752";
     license = [ "lppl13c" ];
-    version = "0.2A";
-    sha512.run = "e9a661c042f3a5ccc54b702536fea5f228c7fb7da06fac5c6afdbc0e8cf62c9b2f1e835446421d763187f38e07e9234c157af6c9a140be9a45225ef372803360";
+    version = "0.2B";
+    sha512.run = "008c510ff417f06ab9e5be937ec4feb4a57a7b94d898f77e4ce99530b1c321e48f1f307067b1a7819d033ca80d353e3ad94ac1da7b37eeecf2dece8395e25f13";
   };
   beamerthemeamurmaple = {
     revision = 79618;
@@ -3965,13 +4048,13 @@
     sha512.run = "e4bbeae8a13d54732c41c73d52b22eb5fa7d5619fa72cde051992df66ff7d4b8bafe4c6d7dfbfc6cc11112f7ef8226abf87986e1c26af743e7e71169f172d6ad";
   };
   beamerthemecelestia = {
-    revision = 80530;
+    revision = 80829;
     shortdesc = "A modern and elegant Beamer theme";
     stripPrefix = 0;
-    sha512.doc = "4e4d9da0f8d0ba2b33a49aadfeeb5c149d94d98940cc2c7d0205527d8a94794aee565854e7efd673ed156f54097baffea7abb4fd77cf8a044c4a06d7093a7b71";
+    sha512.doc = "534bf960afc438ec3185eb4524a2032cad767f4300ec615ce90a9801a0cd2bf6acc26c2d09cc8b9915177077d348c20e5e55574e1c0d7b254fa686be6506abcd";
     license = [ "lppl13c" ];
-    version = "2.3.0";
-    sha512.run = "7cec664ce0e03505303d3530c388e752721c722b17689d409d63f5dd5b069c5ee6d2abcab3dc01422e1e892ebe33f32e80a7b9a794569d23b7f560cc8cb9001e";
+    version = "2.4.1";
+    sha512.run = "d6120880267ebfb2d2b8888bd1fb4b13622bac871022f876138973709900b927e731ccb1b9838105f46e8c613f243c2318303d6a7977a857c171f28355823a55";
   };
   beamerthemeconcrete = {
     revision = 69528;
@@ -4113,6 +4196,15 @@
     license = [ "publicDomain" ];
     sha512.run = "4ae91c01e67fcefd46da99d6bc8379b3829e4e0e88f512f36bfc9743d075090d0c26d0eef11dde5125b344e85ccc3c5a31569f3a1078d00d364ea80120bec30d";
   };
+  beltmap = {
+    revision = 81270;
+    shortdesc = "Schematic pictures of Factorio belt layouts in LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "7c12760544d2164c966d4421bacadb22c3f184e550c5cdd13c03b9fcb03421e46f35b91120cca8660c869b2a59f51e5ee3f65edb984d4d06a8c5ad7d2d2cecf6";
+    license = [ "lppl13c" ];
+    version = "0.6";
+    sha512.run = "5a1c25ef4b7649c29fc9677b6f65fd3ec98119cf0204d04cb144fadb29f2e3f0df35c8092222e761438938321f39787a47959fb35d41ced9cf900b83cedcc571";
+  };
   bengali = {
     revision = 79618;
     catalogue = "bengali-pandey";
@@ -4209,14 +4301,14 @@
     sha512.run = "1a5f652ce8e7ad60f22b7c3c5cc46c3963e5511965445fdacef01aecb157ecc4fbd3eed07140d64716b90a11db96f1b7dab8b4568aa41f7049f8a3a1ed0e290c";
   };
   bez123 = {
-    revision = 79461;
+    revision = 81074;
     shortdesc = "Support for Bezier curves";
     stripPrefix = 0;
-    sha512.doc = "90c80cb335a7fe56087e16247763928b8a29c5d3a34ec67062a6804b3874a1b16add197527069b4bd65157e9d8d4546fe993201b3af314ca64b3cadab75bc598";
-    sha512.source = "3e7dfacd55dcba79c25649e3fda392eb0814a8576555a2e44d91c6812a3a2a8f23fb4cc095393ae67086f8c8afdbe8b0090e89e5495513cc36e1b9388bd3ec51";
+    sha512.doc = "199befee1d99146064525b2bad785f2580e51dacfe9a85928cf947ec231bafa95b9df9561a0548d00de214efadc6f4f1eea93016e4fc65d582df137e82ba7997";
+    sha512.source = "3c4eb01e2bbccf35b6af3296e66476294099f49f024d1b7875fe13e56a9aab4e73d704118cc9aecdfd71644a51c1f3fc40caaf8bb16c6d2a50e0bb7dc992d51d";
     license = [ "lppl13c" ];
-    version = "1.1b";
-    sha512.run = "9499a1f6a2a216a2ab3fa9be44e4bcfe08828333803470822ee411803f6b8be46d3662d53edc5e15bd004ea758cf64ac1ede373240f5e7874106a6a44b5f2677";
+    version = "1.1c";
+    sha512.run = "4c7c0c63b91c17e0eea8a2eaff7d5602d181546b3efb1b4d7f17e0e5cc838b32f1a4e0e9da2ae81538ddb76cacec9a76d8429ac0a1e769f8cdeb64207cd6b6d7";
   };
   bezierplot = {
     revision = 72750;
@@ -4357,29 +4449,29 @@
     sha512.run = "cdb707864d0c3d4699fdba61d120b376aefa5dd4d8bb26fcbc38ee9a53885e740ed2530ef00f7467b9dbea892e6d88f4313b37cc05301bd6d05ff39d38973fa9";
   };
   bibcop = {
-    revision = 80258;
+    revision = 80744;
     shortdesc = "Style checker for .bib files";
     deps = [
       "iexec"
       "pgfopts"
     ];
-    sha512.doc = "4d61a013919545602eb38292b759912474036f83ecccb28a1862272634716ea6fa7543318841372e8ebc5b4d87da8f6b9026d0022c8b7853f78a85abf14dd969";
+    sha512.doc = "3f0ab31c84809c5848a5b479597944d3b754425caf5de0cf02e47999f563c2bd2e5a100925decf60614439c38ea27dc74dc327d388a9d80f5da7c4b1c1a8e618";
     hasManpages = true;
-    sha512.source = "0a19bb3e56b2fb3e2bd03a1a31d1fcafbbe61d24d2f8424028b56eb23d4ac397dd2ec2ea5d7e303e76bcbc1ec67016bc0506835ff561859d0763b0a63302d722";
+    sha512.source = "f807c7c166b23f822a042e30ea83855d55ef3bd84b678631667b4dc6b7e2e37557b5862fdec350733d615a6a451969366f84982713aa1da0fab1c354fbececfb";
     license = [ "mit" ];
-    version = "0.0.36";
-    sha512.run = "a8fddc380aee823146dff013c288b982f5d8364dadcab4817abc69ed6df6137fe0c6d7b58e2c1c1e9fc2c424710f4f543623cfe5fc5226c3c16b645bccf73616";
+    version = "0.0.37";
+    sha512.run = "435aae10a5eff82fe67f154d9a3556fc9cc0a936ab4969a67a1f4eacd39c46511d3339aa057df097660ba41e3b2107f6596e118e826fe96a6382e4dfca92dd22";
   };
   bibcop.binfiles = [
     "bibcop"
   ];
   biber = {
-    revision = 79977;
+    revision = 81398;
     shortdesc = "A BibTeX replacement for users of BibLaTeX";
-    sha512.doc = "d5ba8a7e24e34dd11fa80d8b60ebe34ec3d8167ae1347268a38dfd08a4dfc9caf9a27f26efc47437ce275b31f3120fe13747d53d40ef355c6a16ef82bd40afc8";
-    sha512.source = "9f4b1016ccaf1c5e6fb3c16d208d6cb736827157fd7e953e415e08567553d7be31142f133e5222943db501c51a45242704a50b468349aaf79d0ce0f6d8f276dd";
+    sha512.doc = "7e9fe9a46dffa27cfe4df1152b15d3ac3876b03d9fd858fac875a1f58b4e2573703e4e6dfd1dfe5b50a21e6178725647118117a5a44db17e0dbb342eb33ba3ec";
+    sha512.source = "56acde41d25ef6920a31bde1ca557479609190cb62838a6704a9220a6efc51270e85e568d32e23cda6193ae2441a472d2cb6f758b4e7d261013fdaf327cd7c41";
     license = [ "artistic2" ];
-    version = "2.22";
+    version = "2.24";
   };
   biber-ms = {
     revision = 79618;
@@ -4417,7 +4509,7 @@
     sha512.run = "c7245cce245740f0d930518cfee66dc513bd4b43c8b5804e1012fb95f401dbca2321be44ba6251de573723ec2e6da85fc77b9a9192004ac2144bfbeb3225d27c";
   };
   biblatex = {
-    revision = 80368;
+    revision = 81371;
     shortdesc = "Sophisticated Bibliographies in LaTeX";
     stripPrefix = 0;
     deps = [
@@ -4427,19 +4519,19 @@
       "pdftexcmds"
       "url"
     ];
-    sha512.doc = "e36be34a00596de829556473da83e642422ad50c9e7d7582889d258a9306008152953956eead8a8b994412a96e6f47621ee158ab26c197db751e7e73ffe6d805";
+    sha512.doc = "ee9621b6998aa44734872cd0f99bbef296e7144cb3fdbd9536265fcdf92388263698fbc4054874d3ec0115ead1c15099d63cc2ecbd25247391d835ad2dd83420";
     license = [ "lppl13c" ];
-    version = "3.22a";
-    sha512.run = "44c405851a52ad122b05e01c8999bdab5389c6fc77493247c2b202d64ad4a89e70bb140012d3cfa2fe95f739c587d07eaf2f7878113b4d2f07adce8c0f941ffb";
+    version = "3.23";
+    sha512.run = "640ea9e649955dd55b8a5960f412d9c4fd04b86a95e2094c6422af069f41210c15a236f7dc96d849741f2793267948790669f05ad5219cdb05993d256c3b43eb";
   };
   biblatex-abnt = {
-    revision = 72565;
+    revision = 81236;
     shortdesc = "BibLaTeX style for Brazil's ABNT rules";
     stripPrefix = 0;
-    sha512.doc = "2ece938b5e29f97b115c74ab29daca9bee2c9f760a1d43510926b467ffbbb5d4e4e03475bf60e43c250fb99e11e4942b596062418de657f2613a49d052ad2cbc";
+    sha512.doc = "b7089335939b91a7f097f9b5d0e9029f48037ff84d7ffc7bdfb6e2344d01f20ae08183cd5e545eefdca6d7e9178c07fd383ca02914faf1391f0d74a6c9083024";
     license = [ "lppl13c" ];
-    version = "4.0";
-    sha512.run = "869aefa289e1e9102e497d14f06be3990e18de38e047563087b51a2d81318af2f2cbaaa292c942427dda86744342fdc413048da5f9479ab4b9f807cca96c50a1";
+    version = "5.0";
+    sha512.run = "3b27cba89c49877b4bc4b0cad1305aa00e96f6c25e3204214b3953ca43042273f03d3d8a0c60d2dd8760cf0f72a6679bc8be1dc2cb7a9182b8f23cef15faf8a0";
   };
   biblatex-abs-annote = {
     revision = 78770;
@@ -4488,13 +4580,13 @@
     sha512.run = "3a3cc037e3ce718c219e4bd4e380075d4a92d85cd1f490b8ffee10c5b80bb9e515f1f170b53eae033ea064cac2ddb3bb285655482e5cd65801403584fb9e215e";
   };
   biblatex-apa = {
-    revision = 76158;
+    revision = 81451;
     shortdesc = "BibLaTeX citation and reference style for APA";
     stripPrefix = 0;
-    sha512.doc = "7ad8259adef872ed30371204e61f49b2d4b1c4737ce89354eeb4c46509f723a97bd5faa7d991e71a965f25727ad5972c40cbefce640eb315cd08f84482da1194";
+    sha512.doc = "fce81f639d7cfcc2bae5efb94d9fdf86c0a9f3f7ece47162281e02c8a379b1a1cb8c560342c44ffed5313da9c9e89fe0ae53db9c0354b56779aca59ba8f6625f";
     license = [ "lppl13c" ];
-    version = "9.20";
-    sha512.run = "a221d318d9db67c72014bd502f7c7cc3db7bbe2ef803302a34c6c12ac9c28b4f624a5e30dd414a93b67f3efed240a924127d4d5e03db1b8bb7868b919fdf6503";
+    version = "9.21";
+    sha512.run = "5da3d32b8009f68c3c427c7cfa56b230cbc862c5180896e4af2e890ae4d33572b0722172b9daff5cae9e4a89b1bdf97a349c296b909e39b2101fb058ef7188b9";
   };
   biblatex-apa-zh = {
     revision = 79975;
@@ -4696,13 +4788,13 @@
     sha512.run = "0d447d700791b3e0a50fa98c14cd71c735e1e1196c9d0c23e86114942d2a9d7dfc9f769a6f8ea7aa78903f1c6bf5600dfcd7091250ef65f2a2a5295a796f8fd1";
   };
   biblatex-gost = {
-    revision = 66935;
+    revision = 80799;
     shortdesc = "BibLaTeX support for GOST standard bibliographies";
     stripPrefix = 0;
-    sha512.doc = "3ee6799d4dd00b4503fd6d7bb041d674c9e61d4ab3c366fe078a9db4a4da154601c13876dec51ba14e3322442e3174cda81212df26d2309e3517a60d06283051";
+    sha512.doc = "4ddd721ef49866e84fbf66df7ce207867b5cbef6cf9e433f6581ed93325cbe1b4d520c1d511032a2731c35a702b0c58a7ca16bb9779fb9123df8275fa60532bb";
     license = [ "lppl13c" ];
-    version = "1.24";
-    sha512.run = "8d87595c133fd1b64ea7facda55a1a7a79dbedb93750e0f54abd26e5904d331200349a956eb03a67017015e85e9854e26f6753b5d2be2ef0f3e4d532eb0b7ddf";
+    version = "1.25";
+    sha512.run = "b93d680c97d976de7a472226c0102b191e34324555a27a766c00ce1f2697d9b074393c7561356f30b474a00427a52abff641154dbc9e558f6be81fe54798d15b";
   };
   biblatex-greifswald = {
     revision = 79143;
@@ -4723,13 +4815,13 @@
     sha512.run = "62c4339b80f55b51f8807a229b197ef0be87459227d57c14fc42e478f984d6803046cd6d583358f0ac65e951ad3a978a5fc49aa7f7e6022e50eb92bbd51c35ad";
   };
   biblatex-ieee = {
-    revision = 75952;
+    revision = 80967;
     shortdesc = "IEEE style files for BibLaTeX";
     stripPrefix = 0;
-    sha512.doc = "36f64a0f5e3c204123f86be466b8c3adcd82f966dcb834f1d789027b068d9cb5db1634a2ed262be16bfc0be287b5ee175709c22e33f03eda085339e752fea5c0";
+    sha512.doc = "35f81103f0e71e4f1476149eb06005ce48f5fbce04ebfae2c44a71b6d29aaf4df86e8d0bf1a2afdf48b6539279657a07cd07e128a2c6e08bdaae8ddf844dd995";
     license = [ "lppl13c" ];
-    version = "1.4f";
-    sha512.run = "45990eadff3b49a5af3036bc6ab197bc14d2e7abc9719449dba38b9f40c876f7ec872ec1bbb7931bc23f02556dcdba0554005f8689bb332ba6674fcbfb7cc8d4";
+    version = "1.4g";
+    sha512.run = "53489681c403421dd02f468d9a6cd6ad2a32bbf78f897d3e39034cffab2d1420df439c3bf994809d4f58fa2429f598a1a2c856f5cc67c60e964f81a3b25965f8";
   };
   biblatex-ijsra = {
     revision = 79584;
@@ -4741,13 +4833,13 @@
     sha512.run = "c9c66fda7f0db4f873ab282ef8944cc5d6f92088f0028a0e8225dc24b1762686ae2bd8070e7826d1830be3131c45212d4ec88586ff71c9a0556fa18e009c2eeb";
   };
   biblatex-iso690 = {
-    revision = 62866;
+    revision = 81463;
     shortdesc = "BibLaTeX style for ISO 690 standard";
     stripPrefix = 0;
-    sha512.doc = "ec7f5e962bbe119e583c8dd671b28229c39043e1aa06319772d878c8a49e466541ebd5adbab4e1b229afcbf91e9cf981dc6d0918f3358a12882bfa5d282d3a51";
+    sha512.doc = "9cfa50dc06445310bf1a1ce12c86ba83bd1ace2f79711939948ac9bc88dc7129b01a369cade26d9feda72911eed580adc969ba4f371db8c5b993d1bf0702963f";
     license = [ "lppl13c" ];
-    version = "0.4.1";
-    sha512.run = "e337c10a9eaee195b091deddb93fed9416912856599d31562812dc4b5818d495e6ed6443ea1c801298e351be7ae37f830e5ff23d31beba8ea0bcb682da15f5c2";
+    version = "0.4.4";
+    sha512.run = "b297abc169fa9945c8b11bacc9fa9e84ad2cb13bfa0db45eeca5ee58b2776a07bff1b1383571851235dd7a5b05f758e8ae23e20100d7e5c1760f3f3a81ba8028";
   };
   biblatex-jura2 = {
     revision = 64762;
@@ -4777,13 +4869,13 @@
     sha512.run = "f655338605eb7257b2746a73e4f29d58912addeb65a272b3135cd45b32035a58c0f9c9556dc9ffabc34ca8c3b00b4d8c4f44da6654d794dea3bc2a94b986bdae";
   };
   biblatex-lncs = {
-    revision = 67053;
+    revision = 81523;
     shortdesc = "BibLaTeX style for Springer Lecture Notes in Computer Science";
     stripPrefix = 0;
-    sha512.doc = "ec622c2258d96900fa8daeef1aee6216eb933870eb09329cb90b7771b3e8668c88cfd253d4da0889ecb127421061bfa7cfbc8df27ac59eb58f7ae309eebc1f82";
+    sha512.doc = "436e11ddc2da230b87b3f1fcde1a905458f3cb0f39b1c0befdaef2d6ad80a72c92bb63fe60e276a0b871bc7ee08ec553a5e4ad60992d2f09244a79ac662cbc48";
     license = [ "lppl13c" ];
-    version = "0.7";
-    sha512.run = "b2ab630bfdd41150b0be50d3851c03413ca8c8fbb5756989bf4e0bd8f98480a65eadcb9b11ab879f5cdf3b6c980376ff6ca6507bd26248a9f1b42b9217f656df";
+    version = "0.8";
+    sha512.run = "57155e805bdab301ff4d50355e476b335ccf8e6a23fd4398e0bcecd22444d476d8b2753ae5ce3b1be45314e91b1907c8c42a3723d4a22471335b43e6402d2add";
   };
   biblatex-lni = {
     revision = 73625;
@@ -5143,14 +5235,14 @@
     sha512.run = "3af7da247ff7f9708ef076a3fe110979e7ff07be0afb08597feeda9ae31e60a66eb2bbbb5da015e10566e83a116cc9f2efa56fe91a57717230fb35bd004c209d";
   };
   bibleref-sbl = {
-    revision = 79618;
+    revision = 80965;
     shortdesc = "SBL style for the bibleref and bibleref-parse packages";
     stripPrefix = 0;
-    sha512.doc = "ca24927e7af0963a2dc5c2f7c4fe4c669ede4fc19119bee80dc68a8b8e65e6fd16776acaf57e81ff9c0b8d1644c8300a6cb32a65cce0a66a3a7da111c953603f";
-    sha512.source = "05420fc0e963050d49df4d55bd19de0d0371133f3487cd1dac2afced0bbcf4fd62874fc28c5f6b4ae3a50ae9852250112e28d02b55ee8473e2b575271460b05d";
+    sha512.doc = "bee7af68c84676c0e65eb3a3445da50f337adbdba066a0257f3647370cb75f125b38030d2cf1be15b732c272355964d06717692cea54b3209dd782706cb98ed9";
+    sha512.source = "8a90477e4c269751afbd770ca44b74dabda3cd5d3b1cda35ae70ed377637a4bc14e09e0790781067049fba1574544fa832de9c498729ea97dbe1466fc13efb7e";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "c78927ba20f8208f0e245d46bd83ff0a97cf05e1f05bc361ae3c2f36070f9b48a2d267208f1d873bf98d52cce6d17c842aa0738282600cfd81984985fc1cee63";
+    version = "1.0a";
+    sha512.run = "b6955fc032914ebab85bc241fae5727975950d7ba75710141461addbad445819987e2d6d49ccfb1b9d3c08ef1ef8a436aeb2c7b29722d9867e2f736924adee54";
   };
   bibletext = {
     revision = 45196;
@@ -5270,6 +5362,20 @@
     version = "2.2";
     sha512.run = "fd3ea7282ca8ebd27c19c7939cf8cfade7065573ecd5e5b16852da48aac03500de96ef74fdaaa2e90fd9dba684a2daad1586cac0c52d3fc2a5b07d1e76306a80";
   };
+  bibupdate = {
+    revision = 80975;
+    shortdesc = "Automatically update the entries in a BibTeX file";
+    sha512.doc = "7509c99e0daec2e25d5a3f06ef4a96cdb5dd72a54c8eacb26040b8668ceb1e3f2ae5c72568e89a5bc4ca8487a42db66bf9421256a705a15fdb4bb7eaced2e8c3";
+    scriptExts = [
+      "py"
+    ];
+    license = [ "gpl3Plus" ];
+    version = "2.1.0";
+    sha512.run = "ba406f5da3b4eb16e802efd842f3d086fa7ff4fc531341da2d907f7909642519c904979d0fa9ebc1e62590b877eb1f7528a08a2b8b179290b249fbe65c34b2f6";
+  };
+  bibupdate.binfiles = [
+    "bibupdate"
+  ];
   bidi = {
     revision = 77682;
     shortdesc = "Bidirectional typesetting in plain TeX and LaTeX, using XeTeX or LuaTeX";
@@ -5766,6 +5872,24 @@
     version = "1.1.0";
     sha512.run = "d8a2f2c007569e8a4da6150592fcc67a4e60083a2af93d15a8bcbd31b9b2d56c46d28b9f4c708714e894638b22fd9a4013175f45082c9982a05c8081855d7d9c";
   };
+  bookaspro = {
+    revision = 81366;
+    shortdesc = "Trim-and-bleed page geometry, proofing marks, and image composition for print-ready illustrated books";
+    stripPrefix = 0;
+    sha512.doc = "727c95ecde807b13a959af2961c476f14d33ea9c23ff3b34172bb905e2088fbe76f4c1a2af071069ba7a0f53ba7faa883c0f8184bdb675b0c742759aee7f857b";
+    license = [ "lppl13c" ];
+    version = "2.0.1";
+    sha512.run = "f977f851e800f6178b2da54625837f42d1d88cfc90dd970a558c6088c44af4444ad1098f7d7f4da4e7ed9c0e4c87a40331a05690d9469c3a9597283fe015d311";
+  };
+  bookbangla = {
+    revision = 80817;
+    shortdesc = "Writing Bangla and Assamese books with memoir";
+    stripPrefix = 0;
+    sha512.doc = "a4827fcd2d76246007efe485cbd4bc9d2b883a75ef96ff0adc4b047fceb933cdd8e7e7bb1b388840a7faeb4c782c30d8f4e11705e6e85d2431a2757fcdc4af4c";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "df6bb614e45a97e035fd6adacaf14c310f8c130a0fae35efa64bb0eebf9095dd68b9735d6bf3b062ba9d26719600f9690751e50a1ae0852dd4e1099b8e7856b1";
+  };
   bookcover = {
     revision = 80624;
     shortdesc = "A class for book covers and dust jackets";
@@ -5807,14 +5931,14 @@
     sha512.run = "8d3a26c26a13a1583f47ec7b58052586d5b47ddfd5b5d3503303d8628529301f8fadf6254393b327a648d43e8d3bfdd0713c03f219937eb685605c751db716b1";
   };
   booklet = {
-    revision = 79461;
+    revision = 81073;
     shortdesc = "Aids for printing simple booklets";
     stripPrefix = 0;
-    sha512.doc = "a5547d0a382fff2a032217f86da997fb86bffd167076a1aead1bfc02ba3b4f02e800d11946998190bc72ff7bfeebb66d1639c3e8d6579eb6ac553ea0efd63891";
-    sha512.source = "d36710319ccb5821c645f057649e53af7df55dd6c5bc57f6c39bce0a2360a92357693cb3b1958d5097fe8998e90644180d7f684aa7871647dfc8cc7a3890fea6";
+    sha512.doc = "2bf815767e01fd22162b2f0bb123e7e069af80a572413196a8c3175bb9bfa96c70f647674e95f1a184268161a0655d1648a5f5af0b945e7ec06d637b1e0d20be";
+    sha512.source = "11ab2c780312d438a7e88134287c902e05f621008498f0684ebd19c6ee4989f1baf5ce111ef228ed6c368446fff58b87ae20363c3a1161d60033f7db7ba0deca";
     license = [ "lppl13c" ];
-    version = "0.7b";
-    sha512.run = "745412f2ede7f6dfed8a631fb7fe7412d0451d7601a6041f598da4a7b6d989cf53acc0a87d9a84d093178b1a274f194f23e708013d1a065a2195f732403e4203";
+    version = "0.7c";
+    sha512.run = "1e6d3ecfeaad748f8f0b2a7454e056372aa3846fa0a7d70eafda8e2fe57c8ba420008246043aef48cd69a52edda6f1150c09b9cea2dd0131de4c20a997e95a0d";
   };
   bookman = {
     revision = 77161;
@@ -5828,14 +5952,14 @@
     sha512.run = "8dbe04378d624c95348ecc051a2e37ba10efa1a16fc960418a8459e18e48158a388c1b7d677c6490e990b28d98a73a45fc64830f1f8bed9ef498680226eb834c";
   };
   bookmark = {
-    revision = 79461;
+    revision = 80800;
     shortdesc = "A new bookmark (outline) organization for hyperref";
     stripPrefix = 0;
-    sha512.doc = "5fee7684170ca44b47667daabe1367cf4fe3da0f842a6f1891cf98ccb08b7e73825feed0f4f9c998234afc205a1d197da6e5a3e8c6d26e3b003882dfa3e7e3b8";
-    sha512.source = "d81be62585d97ff75ebb0729016e843fe1168ed71773280105f242941bcfc0067ef0c51dbaddcd592d52cee6d96489c0f424e74f456fc37026490b65f6567d90";
+    sha512.doc = "b4737fe05299a31792e683e62f3d9b6743b05e29fbcd1dfb9322eded8c888fbc4cfda20663e28c1428e24067f318af4b5d927156c4a9110bff944d2cc6b87ceb";
+    sha512.source = "65586a659dc422fba12d2afd568ca72b5fd5cdae97c13c412a5fcc7f80ad7461489b7585408c03d6ff87467070ee68ca994dfc1f8848974d51e45d6825d24382";
     license = [ "lppl13c" ];
-    version = "1.32";
-    sha512.run = "08a45966511441c0118e87163f8ac3b7cb34728e01ad79ee8c57063e06baaa075d3f39f7cb14efc5cb2843b6f8a57d381b077b541f3f855dac281fbfd8dfa12e";
+    version = "1.33";
+    sha512.run = "3bbe5ee2fb297396cf5fb9b356629cfc093126ff35f5068971e490b7f57978c0f150de2ade8600f6029854548dcbe4c7e886b7bc69207c6f7e27662cbad1b06e";
   };
   bookshelf = {
     revision = 72521;
@@ -5885,6 +6009,15 @@
     license = [ "lppl13c" ];
     version = "1.1.2";
     sha512.run = "c240d0b71d8bd9fa7fb8669836167c3b790559e3e383fdf98b03701bdc65f045b92bf02f39c06df1a04d89c71844626186ff858d482b9657097295cbea9a6169";
+  };
+  boolalg = {
+    revision = 80770;
+    shortdesc = "Truth tables, step-by-step simplification, and algebraic proofs for Boolean";
+    stripPrefix = 0;
+    sha512.doc = "912822a08286ca733081df47fc5c7dc9cb61692f68589bfafc7abd7584162d85d7aecb298a1c21c62c1be926deb542cb2e6c52c96ca58269e116ea5b049b4db8";
+    license = [ "lppl13c" ];
+    version = "1.0.0";
+    sha512.run = "b2de217e5858bc24cf30dc546d7226f39597dfea6de7a7950dabb7e84e9ec8448bff720c283841c8accf5aa78ac1ed5644aa724222287b42cba934529c3c4f94";
   };
   boolexpr = {
     revision = 79618;
@@ -6509,14 +6642,23 @@
   cachepic.binfiles = [
     "cachepic"
   ];
+  cadcube = {
+    revision = 81368;
+    shortdesc = "Modular CAD Orientation Cube for LaTeX";
+    stripPrefix = 0;
+    sha512.doc = "7217ee102f8d812869292ade33b187682873f32194c8ac6adff540fa3e2cf9d9c7dc67f21eb1d0df1000e176f85ae0e3f591753d53b58457f9942a4fadeb259e";
+    license = [ "lppl13c" ];
+    version = "1.0.0";
+    sha512.run = "2b28f73ee9f57ff2bd9beffeaac6c536473303f894a1551e177643260e3ca72b319bc64e295eaa8385468cf6af00c0f79b47fe8fd3acb59d5abe43d096158f8e";
+  };
   cahierprof = {
-    revision = 76102;
+    revision = 81522;
     shortdesc = "Schedule and grade books for French teachers";
     stripPrefix = 0;
-    sha512.doc = "a4603be67e19205009c73a0685ae84585ee87eb0f88880332065ff5846f4fb2abbdf6304bef87e0de10cbc7315483913c5d88f374e5f1f6c29e760151c24df42";
+    sha512.doc = "ee3294c79612cd29ecf6519fe66fdc9ea1c8f70252ead63616d7f1163bd998da4e28a832592e2caf2d5d25c14c3f2f01b0c20284a984c5d4b5d0d7762116a512";
     license = [ "lppl13c" ];
-    version = "1.3";
-    sha512.run = "d8e9e0449af1ac2d24fb4bcff4d1843e4a365c16c8f7a90b763b683c93bf054f9237ddcbca07b2d4682fbe755dec7197fc2df34617ba54f2c0b55d2d08a6b4d8";
+    version = "2.0";
+    sha512.run = "f7364c37699a6d4a6a3554d05e8239170c15045baf6462d1893e5baade46f7b3a14044bdee1b6f4424c49b0039acba7bbad82a91a85dc130e2e7cf0b17f7c068";
   };
   caladea = {
     revision = 77682;
@@ -6673,13 +6815,13 @@
     sha512.run = "e35d31139a1d8ad7f761d6384042c2f67312e056c42f3b2e218f8385cbbc433044b25cb4e975d567f9f1c3e985a716a7c76b8ad9b978350feee8cfb9f617ae1b";
   };
   cancel = {
-    revision = 77682;
+    revision = 81450;
     shortdesc = "Place lines through maths formulae";
     stripPrefix = 0;
-    sha512.doc = "7eda72bcf9c5e6b3181c191c69e2cbbae28ab57c1752ab009e63ddc07e4b28c54cab89acd6c20da7bb4c35d35845e3dc163ce017e34a9149eefb56b9d58c90b9";
+    sha512.doc = "9d8629f3d37a6e83a619669a050399a82f33468d7109f399fc58d06a2d1b9688bdc5b063fa22d10e9b9fda51449d68812b8a704eef0e38187e3b91bb0fa2f805";
     license = [ "publicDomain" ];
-    version = "2.2";
-    sha512.run = "12b5ae1c95d09a31cc272fdad6e13ae5e7cf0a22ae348f13d1557d0b596e472af4bae727bfd77f6ba95be0441309e889dd561a2d57dda34b9a06915c9062ea54";
+    version = "2.5";
+    sha512.run = "3f6a3d89576a090e36cd26db20b58a435454746f0fb964dfba89c522e08e19d0395b17ce756073e5d3e9374c88822afbdb543404127b2b6b9bade03b7ab6efd6";
   };
   canoniclayout = {
     revision = 64889;
@@ -6726,12 +6868,12 @@
     sha512.run = "e1bf32c16030fb90563ab4f773dbb2901fe64d04c9b50e211330aace1bfd69d33251c5585ec66b02531bfbdda9fd58abfea13c7dd18bb857b44a4f4f531bf9bf";
   };
   captdef = {
-    revision = 79618;
+    revision = 80828;
     shortdesc = "Declare free-standing \\caption commands";
     stripPrefix = 0;
-    sha512.doc = "1084ddc4674ebf9fb40f4ec38141921bf7d276f1157f3ea184d77cf8f4bf5d026a1fcedd46793e218e91cb20d0721dc8db5182b7d390390a6f69c9f763095197";
+    sha512.doc = "dcbcc994b96ce9ac8fb3d6007e32b443b2564c70f3cc55c4f1fba785e009ddb0f761360dccc0196324d36a8fba66818b4c8150c3ab4b19abad7a26f01ebeb2f7";
     license = [ "lppl13c" ];
-    sha512.run = "8513e2b573b3d7eb0448c71b20e2f1c4bfb6fb5526346e124a55579595a9c0436943f706f47f31972ec6ca08599f9e0ea780bdc646aecc0ab6bdd34d5662ed19";
+    sha512.run = "699a9e78aec748c169a5a86435336560ae591abcdd0d4ccb76595b6affa3198dea76636656a6deb999816857967b225b9e9d418a098f708c969d53efd36e1c76";
   };
   caption = {
     revision = 79618;
@@ -7002,14 +7144,14 @@
     sha512.run = "3d0bef5ca5c37f1cae98bd0555d714ed4408b6fde4ffcfa78cf2512114c9aa09b81b23bc6d76705f64dd08ea493add2027e7af997357ff5c4cc360deae11ba92";
   };
   ccaption = {
-    revision = 79461;
+    revision = 81072;
     shortdesc = "Continuation headings and legends for floats";
     stripPrefix = 0;
-    sha512.doc = "9d255cb4a5a165bfc9a6e6826b88496fabe529c4ce62d1fbde00848d6ce265e530f417857437779b1a99fcfce03232e5661e0a777e804c1ad24a608b99534e48";
-    sha512.source = "69bb2116a0d531d6e19198a143e9a2db6cce3e548082a2fdb41e1a623c61f4ba370bbf74d0d76fff156038297ec0b46038fe75eee5679a94fabc6c22f9b679c0";
+    sha512.doc = "6a462e581105efbe4e1838bdaa9a7dc7de05303b0846493084490f128f0b1d2c35f513446293a9d814f1bb8dbe4a732a7755b1d07edd69ea624a1d2ea495a3e8";
+    sha512.source = "4744c3b2df0c677dc90485774867928ac650e6dd6e13a522076a18d51360bf8c0cb40602bb563c43fa7649c74f30069ec700c51c190c04753f4c45ef30b92998";
     license = [ "lppl13c" ];
-    version = "3.2c";
-    sha512.run = "49756020eaf40969491a7b74a8f06c05ccdb7cf3fa8975b4e9e05b2551ce7467c3b2c57e6146b0828b4a1e87decc275ac5ebfc53a5f335718e5034c0fafda357";
+    version = "3.2d";
+    sha512.run = "72c0cf5bbfb3bf1cb9f8cc1aa4fc0fb397dcf137dcee823cb9c75426bbaf892228b15741bf3d5f9219cf664f74e783a41accf006e262b8fa02fc08b7713b37a2";
   };
   ccfonts = {
     revision = 79618;
@@ -7021,20 +7163,20 @@
     sha512.run = "589b837e396b233aaa55a5564cfa3a076fd361f7ab4d8e857550a1ec0562e85a41c8039a0cf43f322765c9c05c94866d835280f74e9ba72c39a1a81487d910fc";
   };
   ccicons = {
-    revision = 77682;
+    revision = 81610;
     shortdesc = "LaTeX support for Creative Commons icons";
     stripPrefix = 0;
     fontMaps = [
       "Map ccicons.map"
     ];
-    sha512.doc = "b12894dfb13532e5e076071662c2061626953f2c03664ae070f6e9e213056c27630f669988a587cc666329c77af5d109414a54183dc7c597d57eb7e76dad475f";
-    sha512.source = "a3cc07206d218407cce365662309559ab4ddabd11d70a7788675c120dbf852423f6b3c07e3226a6a4349005d5cf1d4cd75a228ae391e0f9dd6d394e82aa0e683";
+    sha512.doc = "bf8707896952fe31906ff2d8b94c04d0446533467107f1cc0df43f1ff173482493730d10a394f2b607ddb00e206c5d1f709d9ab38505f0d89cf265d5d4a7245b";
+    sha512.source = "5279cbdedc32c0b7d248b2ab47df1d4e61c68eed72fd8c29c3ffbefa955ba7cd170b731fa5fddcdc4bf586a18bf362f14f58b95b0f409888084ac2534596afba";
     license = [
       "lppl13c"
       "ofl"
     ];
-    version = "1.6";
-    sha512.run = "4b857883c622cd9b42b645070ea05a053880ac28e81b8669404c3d28ccc0a83a12e1182212533d4af31cfa9567dc7357976bd3b3b7b585d283e0a83144fb2f75";
+    version = "1.7.1";
+    sha512.run = "8fa662632867f548033846a5844ca15f01f86b0b947ab9bdc3f7b23b2b05d924a050a1166c4ddfc9e0f473e349affd13e8a371e8efe3ae4345bef6c31b55f731";
   };
   cclicenses = {
     revision = 79618;
@@ -7181,17 +7323,17 @@
     sha512.run = "4a38e0bb1d14463423bdbbb20c642f1f0e9df3fed016226d6e8ea48a21ea1d1325a7741b7b25ed2f0230c05a28896b172f4334e2d7494ed3f727627cb85f2482";
   };
   cfr-lm = {
-    revision = 77682;
+    revision = 80743;
     shortdesc = "Enhanced support for the Latin Modern fonts";
     stripPrefix = 0;
     fontMaps = [
       "Map clm.map"
     ];
-    sha512.doc = "5b9fd41be1bdd3b864892dea210e26f81a4114e8cbaa851efd430df6989ff3c47255ea056ae1057eb50b0c1c836b11c63e9943243b2c3d36ae25ebfd81c9261b";
-    sha512.source = "638cbe7830a9713b35dea13611e04ebb7fc6c85fb0c144b3304d7999a182b4034741f34d32e6e105e9a4dbe6fd87d2b1bf9a6060f25fc9af9dd010d7c108245b";
+    sha512.doc = "8e72b38e4c675e53c35f46b5b9b2f1bee82e603db1a82fd799b01a5c90a5e12af51020938aea4967b51324400cc659177356673b5d63bc908e59634a899b0398";
+    sha512.source = "2bd6a6a7a0f562ad93c33c16088b79f93221d2639e72939b51c1bf17f3dbc867ee6d99fdb2f0f41581d66e0fa66ff0037f4c772ce5038412ad6b11296602a615";
     license = [ "lppl13c" ];
-    version = "1.9";
-    sha512.run = "8a7054c67ef43b50d5437d3fe3728c0bf4617f8c3dbfa44e9a56418520146760e9dbe7d2e8c14ba391d7e6e6bc9eadd7d6500d9a126c56edddae16176423d1f0";
+    version = "2.0";
+    sha512.run = "7bdcb2066edc86d2220279c699c70639f0e5b6c27ddf0bd334d1b8eb3a64d909b178dfc520f73e9ddbf8a6240344542a67640b2bbd30e1c88439be6aa59f4495";
   };
   changebar = {
     revision = 79719;
@@ -7415,16 +7557,16 @@
     sha512.run = "62f374a57c799873aa4d1db52c56fcaf2f15dd813e3bd9295044499defa29a88567034e39b20af1e8a7e4208dcc35aa422c0ea8e1e0925fb1ae3e02a1a8cb482";
   };
   chemfig = {
-    revision = 80326;
+    revision = 81131;
     shortdesc = "Draw molecules with easy syntax";
     stripPrefix = 0;
     deps = [
       "simplekv"
     ];
-    sha512.doc = "496af851912e0aabc2a77154e22e1b58cb3ea8d4c44d556db009362de2ab746bfdfbbc4e89506c28a5875caa2421342612ece30e84f0430d42e4226fc34cbb54";
+    sha512.doc = "bd1e8f741e014349cba385ba9a68c159c9b151ac256881a9a2c9f92f463303d228bbf971dcc444b9304f41bcbfcf4a7c0b82e4ee9a049858daba975d2cb04b7e";
     license = [ "lppl13c" ];
-    version = "1.82";
-    sha512.run = "19d1fcd09486e3616817b7bf3146c6f81d9c0c9a7bb152184e7bdde7eb226dd93b2ce3c2eb664adba350c69218c56e5f702914ab1114af34c27fb36645953808";
+    version = "1.84";
+    sha512.run = "ba1b141f305c6bad7ad30584b1cccc36e706faab483b7152df46c7d62bb9a0f238d12a7a2fd3f9cbc9a59ca51685902d38c4167eb256c21ec9559b31fd44df59";
   };
   chemformula = {
     revision = 77682;
@@ -7760,13 +7902,13 @@
     sha512.run = "70741963ea7fdf4e37c7346889d93f208b9cbaceb9729b35e58e3bb1d1ef3ab2357d42828ade8ada2b8534c25d1ff94afb07006b1c482e16cf92446dcb0e9746";
   };
   chngcntr = {
-    revision = 79461;
+    revision = 81071;
     shortdesc = "Change the resetting of counters";
     stripPrefix = 0;
-    sha512.doc = "c9bcda0e50316dbd04f8fafd2f9d1e35380622ef5b9a10d918751583ceb7003e41e53b60658395135bd054550e92fa4e3c7ed5ce04e2479a9fec43e119a7178a";
+    sha512.doc = "1704cffc4876b6736261fba4433daa0c008a92bdad27f26e0def8c79b7d072c930d8606b3cbda5a223df40a957b4875d005d33900f9971171983fedc87a4c335";
     license = [ "lppl13c" ];
-    version = "1.1a";
-    sha512.run = "c59b2ce20f9c8f9ee897b8a490220c37e7076c9c7c305c1f2f369cf7d988386b47437a97a91389509e80ff73297ec37ca9bddab685bfaf421c5a0bbc981b0fa8";
+    version = "1.1b";
+    sha512.run = "58916521edbb82b27a19126536f64ac7a1ba9120a7def6dd41a68a8f250f92f58d7fd0174dabcde9c2fa25e1b8447f96edf067dc70b7db382517d3c92c30a80b";
   };
   chordbars = {
     revision = 70392;
@@ -7922,13 +8064,13 @@
     sha512.run = "d5f06787f2f6322de31c7772c40bbd4540ab1cde7bdefaab53f0ca2bd95aba66dc6e9d1167464259d81689205e67f52161dec427253c6b8b95ff05591a155519";
   };
   circuit-macros = {
-    revision = 79518;
+    revision = 81198;
     shortdesc = "M4 macros for electric circuit diagrams";
     stripPrefix = 0;
-    sha512.doc = "6e32b035315c0b2187db2010b2d672d98b7a34b0b5ac624ab20e33d3154bd56158ba4b090456d974bae1869057b0856ec81194afaa55f4cbaf5d3c9fd071d692";
+    sha512.doc = "2dcc243176f65f33402d170a01b7f3731332053ed5896ed29e13f8dc35a95171c43d81f2762fcf89d32605f7d9fa1c2e9099d83d58c4967d93fe20b53ecf1238";
     license = [ "lppl13c" ];
-    version = "11.1";
-    sha512.run = "dd88aa373d3c1b153fb21e8ac3a393feab7116b772dc68f053a9eccc8e96c23335b9efdbf4fdce642ca7f3a11dacec12c0c7c89cf8ac1ace4a52ec952ebab5cd";
+    version = "11.2";
+    sha512.run = "deea2374c059bbff4240fe8e1808c106d4c7a91fac9793168305ba5eb9c1da67138e402294bccc00276699c1bb7e8ab9a570f347bdef4ca88b67cba215e518f5";
   };
   circuitikz = {
     revision = 80247;
@@ -7969,7 +8111,7 @@
     sha512.run = "36610a098e122db064bf78544b06b4202663efae66000f6d1663b7e32622578c91e542e289d7dc99e10985dd20abb1ddedf7e0fdbfb89a7135ae0fd759ddc023";
   };
   citation-style-language = {
-    revision = 78491;
+    revision = 81557;
     shortdesc = "Bibliography formatting with Citation Style Language";
     deps = [
       "l3kernel"
@@ -7981,7 +8123,7 @@
       "luaxml"
       "url"
     ];
-    sha512.doc = "1fd14f52177e1af510156b45c7164518a8799e49fc702c1dc64e7b1bbf1442384da5068597f3d08d9decb80de2f145e2dbdbcafccb891850d27304925bd4ec73";
+    sha512.doc = "e923f3acefc895d688ef9a67c1320e088c08051faddbfce1f643054b44e486efc2b2fffa7ecdc8d420a78a05431a9c9ed35cc86bfebdb9d4b1068c79b08c969b";
     hasManpages = true;
     scriptExts = [
       "lua"
@@ -7991,8 +8133,8 @@
       "cc0"
       "cc-by-sa-30"
     ];
-    version = "0.9.2";
-    sha512.run = "241c4a982fd94104357d6e9eb3a881844b7c3ddc034e27c0fdc7e2370c2d7d1569839dae43eec4843dfd92462c0394c9766afe1590519bfdbb86df3ade00c202";
+    version = "0.9.3";
+    sha512.run = "a9ceb727a65407e07ae5ff3e1baecf8e24bd418cc11ea830d3300107effdaccded4ec6c6e81814cf7f5cc56f8415bd04596522c378f2137259d3796c64228843";
   };
   citation-style-language.binfiles = [
     "citeproc-lua"
@@ -8085,20 +8227,20 @@
     "cjk-gs-integrate"
   ];
   cjk-ko = {
-    revision = 79846;
+    revision = 80916;
     shortdesc = "Extension of the CJK package for Korean typesetting";
     stripPrefix = 0;
     deps = [
       "cjk"
     ];
-    sha512.doc = "4bc8c11c2f1240590d5576d69acc7fab41df8b75dd71448351d079d318f3e28ec9ec8f11165fad5d60d548274de7c7aaeb132a5f4e87966d5bb005fb968980ea";
+    sha512.doc = "f84f4848d6a330c9c24045a811153eb930494cd328b31e46193ccf5979328f5eaa0f35778fabfd184c9698a0f8a72e5419af694be472ff6244d3b9448cf6819f";
     license = [
       "gpl1Only"
       "lppl13c"
       "publicDomain"
     ];
-    version = "2.6";
-    sha512.run = "4252436af26489464f4865a91902518a6af47e4d176b12e04cfbe4573ad8303df2f613920dd9bfbd0842bb13cbf847bc7ce6c274218a38cf719ba82573d6b7a6";
+    version = "2.7";
+    sha512.run = "e250a16fe08425e920d3d6803a3530ced2afb8d34a9b97b4146f28b92ed1dd75c82d02c529352fc7b55c1557715a57a514b4d8295cf6aee9ef4fb0667231388a";
   };
   cjkpunct = {
     revision = 41119;
@@ -8279,18 +8421,19 @@
     sha512.run = "ef67e50ab2da6b16e97a99959f2b53a53844f2f408d265191a561dd0691f17466d14a54b24ad6fcc9a520f151901d8fff5809be92f48e580bd049a6e21e189ee";
   };
   clicks = {
-    revision = 73208;
+    revision = 80647;
     shortdesc = "Slide Deck Animation";
     stripPrefix = 0;
     deps = [
       "etoolbox"
+      "pgf"
       "pgfopts"
     ];
-    sha512.doc = "20a5e396fa49edcf460436ba7926103cb2296eacb26133128b239b8d5d30278b3341758e31043de08c5fa6148a69e7297171da2078795f118d61fe647304f399";
-    sha512.source = "8ad547f1614e57e7d6c20cac3430506c6abc1066ff34d73374ed550f80e757b1def04596bd0af51998d944a5408bf811c6af628a233d4501b00bac64ada3b580";
+    sha512.doc = "c201f5f26d659ea06274851582f3ed91b2c725fc6cbe16756a82b0939a7e7df233438cbaf67f87b70b10ab895ca68e63c1870740f342c1daeb40088ac87022bb";
+    sha512.source = "af3f490ac049dd42f971f9c64a4cd6402789f395ec2adc2b7c29ae7f6730236ce4bb79a0dfe74d723e2a6cd36180d070e6a7998794d9ac84f3aa98347ad1f292";
     license = [ "mit" ];
-    version = "0.4.3";
-    sha512.run = "c6846fd17ede59a78cfdf2dda3c7a51b10e12846452aaf60a1fdc6977dbd34c80034fe7f3b17919b83e2363d9543317cfae6d78b0be92af6cbe4804039ce48dc";
+    version = "0.4.4";
+    sha512.run = "a8109620b3b7b83f08257bc98d19f9e7cd6ee5fbf85b758cf7dd2925ab37a9c0cb59de134679278088248aa759d4968f42a88167a1364da27d2793e07e211ec5";
   };
   clipboard = {
     revision = 78101;
@@ -8378,16 +8521,16 @@
     sha512.run = "c1eec6df46a72b7585251d59c4ddab49b00f10315d0e3752a73f5bd914e783245b8b07359340fb9e930e4a5e2f1a5519fb3fda1a3399a281f683547bfe64f423";
   };
   cluttex = {
-    revision = 74655;
+    revision = 80872;
     shortdesc = "An automation tool for running LaTeX";
-    sha512.doc = "bdcc91afb659bf81398aa797f86d197e6166bd810d31409f2351be1e508f05270b2fb5b629760452762f29253da722f5d6c2426adfc9ec076c4fef5652a7e3ae";
+    sha512.doc = "e5e14cd50fe6e62d83f5d1f754f16c0b2bb5d58732553ffa44ff9b54c128bf9e28f54b9bfdd11f4ab1415175487aec262f0e751ad66e00b89af90c7ab0527201";
     hasManpages = true;
     scriptExts = [
       "lua"
     ];
     license = [ "gpl3Plus" ];
-    version = "0.7.0";
-    sha512.run = "1eb1dfd05f0ef15da0ecb73c0a37198ac9820d6b76bc355971ea3f3910ac8cc5026a4b1400cf8984b2fd04984a3cbd25f5768892b2597ce67f896282584a6a0d";
+    version = "0.7.1";
+    sha512.run = "5c0e5e7e34351465f1744158cbc65155af61625da9ccbaa980e4356bfeaa3c974e8f4a9260fa001743cc9b85a4797a29fb6ba7e375b1d4ea354f1857d2d679b3";
   };
   cluttex.binfiles = [
     "cllualatex"
@@ -8683,6 +8826,15 @@
     version = "1.085";
     sha512.run = "f2d8ad67cc8b6aac0c2571ad2a511cd78da2bbfc16c36b576edb04123f0c293859575f917e4a4c0ec84adf3b12e55b070a1837430c038acb7618edd993808636";
   };
+  code-link = {
+    revision = 81209;
+    shortdesc = "Link code in listings to where it is defined";
+    stripPrefix = 0;
+    sha512.doc = "5613ae6c62383b1a1a87ee656d04f0aeae01d81d4f5d303fbc7bd4b812084e8905cea74f1e7599b0d0eb37b63380c5b432929db1f7e3f8a556f615ee31d21539";
+    license = [ "lppl13c" ];
+    version = "1.1.1";
+    sha512.run = "cf4357a60f5d81e24ec72f2ca753155eb363992c8ece8783119a8bcfde647b273a26645503658741299a2732feb3c67c30b9d856f241cda3fedcfdc999f38490";
+  };
   codeanatomy = {
     revision = 76924;
     shortdesc = "Typeset code with annotations";
@@ -8732,6 +8884,27 @@
     version = "2025C";
     sha512.run = "9340e6661466c4e8522cc9a8ed86209d66cf9ed5b19e3cbaf15339c4f357751670b6244df9e6ee448d6736bedae9ea6b5428c2942b69f94400d9fcf9b989c88f";
   };
+  codehighlight = {
+    revision = 81340;
+    shortdesc = "Syntax highlighting of verbatim content";
+    stripPrefix = 0;
+    sha512.doc = "0c60dcfb88c92aa04f03895433195674466075384d7fa8fa01c1912a59e2c5412b3986ab3aca42509e055c7bf8b72c0b2ce145329f83410b02c0008046e46ea9";
+    license = [
+      "lppl13c"
+      "agpl3Only"
+    ];
+    version = "1.0";
+    sha512.run = "b39e754148964e950d3530f7b25b6b92920ab1e91aa6b979334faacf7148a87a0b8d07f8a6e0d6f745ae5b1ee9d0c309cd01ada4ba962e410493560da54b0bfc";
+  };
+  codemwe = {
+    revision = 80782;
+    shortdesc = "Typeset code with a result box and generate MWE files";
+    stripPrefix = 0;
+    sha512.doc = "c5d68206c5e59daaad874b7204329b7e128a51df4f8758f1fcccc7934237820605462a6ef034dbd941e80d817614067bd485874ef9b8632ffe3ae80388b82e90";
+    license = [ "lppl13c" ];
+    version = "1.1.0";
+    sha512.run = "ed14eb38caa23f2b6c80b3eb2b35122363d87a8a854123c4e0793fd2d05a8af883fba5c8a6ba9263b4b01ba85de0231bca92891ee6afac91aee81e09659d5f1a";
+  };
   codepage = {
     revision = 51502;
     shortdesc = "Support for variant code pages";
@@ -8750,6 +8923,18 @@
     license = [ "lppl13c" ];
     version = "0.1";
     sha512.run = "95318ae4933d0cb43226c714c8ff931aaa8e06cfb2c44c3929db59ae8336882c588e26268445b62f8da32145a962bae0030daff3d5cfa22007919fb7b13fd69d";
+  };
+  codeverbatim = {
+    revision = 81339;
+    shortdesc = "A flexible verbatim environment";
+    stripPrefix = 0;
+    sha512.doc = "e67d930994b705d81b8f8b6ac8333cb2f22e08ef5a2c690b7dfe0403de67d1cf3fc691a3428e3f89fc937be7ab701e1bb12a817990027a2b933904b5f71d0615";
+    license = [
+      "lppl13c"
+      "agpl3Only"
+    ];
+    version = "1.0";
+    sha512.run = "67ea8e18077325d4ae81b0b380907c22ceb6fd5aef2831d2170471e63a935666571bcc24df15b47f264bef5d2a8c28b5b367fbfff262caf4e101d8d182cb22bb";
   };
   codicefiscaleitaliano = {
     revision = 29803;
@@ -8865,7 +9050,7 @@
     hasCatalogue = false;
   };
   collection-bibtexextra = {
-    revision = 79975;
+    revision = 81019;
     shortdesc = "BibTeX additional styles";
     stripPrefix = 0;
     deps = [
@@ -8967,6 +9152,7 @@
       "bibtopic"
       "bibtopicprefix"
       "bibunits"
+      "bibupdate"
       "biolett-bst"
       "bookdb"
       "breakcites"
@@ -9006,6 +9192,7 @@
       "icite"
       "ietfbibs"
       "ijqc"
+      "import-citation-cff"
       "inlinebib"
       "iopart-num"
       "is-bst"
@@ -9048,7 +9235,7 @@
     hasCatalogue = false;
   };
   collection-binextra = {
-    revision = 80064;
+    revision = 81341;
     shortdesc = "TeX auxiliary programs";
     stripPrefix = 0;
     deps = [
@@ -9140,6 +9327,7 @@
       "srcredact"
       "sty2dtx"
       "synctex"
+      "tenkana"
       "tex4ebook"
       "texaccents"
       "texblend"
@@ -9151,6 +9339,7 @@
       "texdoc"
       "texdoctk"
       "texfot"
+      "texlive-pkgassist"
       "texlive-scripts-extra"
       "texliveonfly"
       "texloganalyser"
@@ -9206,7 +9395,7 @@
     hasCatalogue = false;
   };
   collection-fontsextra = {
-    revision = 80510;
+    revision = 81598;
     shortdesc = "Additional fonts";
     stripPrefix = 0;
     deps = [
@@ -9300,6 +9489,7 @@
       "cochineal"
       "coelacanth"
       "collection-basic"
+      "combgames-symbols"
       "comfortaa"
       "comicneue"
       "concmath-fonts"
@@ -9453,6 +9643,7 @@
       "libris"
       "lineara"
       "linguisticspro"
+      "lisnoti"
       "lobster2"
       "logix"
       "lora"
@@ -9463,8 +9654,10 @@
       "lydtype"
       "magra"
       "marcellus"
+      "margazhi"
       "mathabx"
       "mathabx-type1"
+      "mathbb-one"
       "mathdesign"
       "mdputu"
       "mdsymbol"
@@ -9472,6 +9665,7 @@
       "metsymb"
       "mfb-oldstyle"
       "miama"
+      "micfong-sans-math"
       "mintspirit"
       "missaali"
       "mlmodern"
@@ -9534,6 +9728,7 @@
       "roboto"
       "romandeadf"
       "rosario"
+      "rosmaryn-esoteric"
       "rsfso"
       "ruscap"
       "sansmathaccent"
@@ -9583,8 +9778,11 @@
       "universa"
       "universalis"
       "uppunctlm"
+      "uprightpi"
       "urwchancal"
+      "vazirmatn"
       "venturisadf"
+      "vicentino"
       "wsuipa"
       "xcharter"
       "xcharter-math"
@@ -9695,7 +9893,7 @@
     hasCatalogue = false;
   };
   collection-games = {
-    revision = 80503;
+    revision = 81407;
     shortdesc = "Games typesetting";
     stripPrefix = 0;
     deps = [
@@ -9708,11 +9906,14 @@
       "chessfss"
       "chinesechess"
       "collection-latex"
+      "combgames-tikz"
       "crossword"
       "crosswrd"
+      "cubedraw"
       "customdice"
       "egameps"
       "eigo"
+      "game-icons"
       "gamebook"
       "gamebooklib"
       "go"
@@ -9772,7 +9973,7 @@
     hasCatalogue = false;
   };
   collection-humanities = {
-    revision = 79758;
+    revision = 81219;
     shortdesc = "Humanities packages";
     stripPrefix = 0;
     deps = [
@@ -9837,12 +10038,13 @@
       "theatre"
       "tree-dvips"
       "verse"
+      "vowelchart"
       "xyling"
     ];
     hasCatalogue = false;
   };
   collection-langarabic = {
-    revision = 80372;
+    revision = 81139;
     shortdesc = "Arabic";
     stripPrefix = 0;
     deps = [
@@ -9869,6 +10071,7 @@
       "hyphen-farsi"
       "imsproc"
       "iran-bibtex"
+      "katibmath"
       "khatalmaqala"
       "kurdishlipsum"
       "lshort-persian"
@@ -9878,6 +10081,7 @@
       "parsimatn"
       "parsinevis"
       "persian-bib"
+      "persian-calendar"
       "quran"
       "sexam"
       "simurgh"
@@ -9891,7 +10095,7 @@
     hasCatalogue = false;
   };
   collection-langchinese = {
-    revision = 80447;
+    revision = 81558;
     shortdesc = "Chinese";
     stripPrefix = 0;
     deps = [
@@ -9904,6 +10108,7 @@
       "collection-langcjk"
       "exam-zh"
       "fandol"
+      "fandol-braille"
       "fduthesis"
       "gbt9704"
       "hanzibox"
@@ -9916,6 +10121,7 @@
       "lxgw-fonts"
       "nanicolle"
       "njurepo"
+      "openglyph"
       "pgfornament-han"
       "qyxf-book"
       "sjtutex"
@@ -9927,6 +10133,7 @@
       "xjyutping"
       "xpinyin"
       "xtuthesis"
+      "yinshui"
       "zhlineskip"
       "zhlipsum"
       "zhmetrics"
@@ -9937,7 +10144,7 @@
     hasCatalogue = false;
   };
   collection-langcjk = {
-    revision = 78607;
+    revision = 81081;
     shortdesc = "Chinese/Japanese/Korean (base)";
     stripPrefix = 0;
     deps = [
@@ -9953,6 +10160,7 @@
       "fixjfm"
       "garuda-c90"
       "jfmutil"
+      "luacjk"
       "norasi-c90"
       "pxtatescale"
       "xcjk2uni"
@@ -10125,7 +10333,7 @@
     hasCatalogue = false;
   };
   collection-langeuropean = {
-    revision = 79350;
+    revision = 81053;
     shortdesc = "Other European languages";
     stripPrefix = 0;
     deps = [
@@ -10196,16 +10404,18 @@
       "lshort-finnish"
       "lshort-slovenian"
       "lshort-turkish"
+      "ltsaskaita"
       "nevelok"
       "rojud"
       "swebib"
       "turkce-sayi"
       "turkmen"
+      "vardadieniai"
     ];
     hasCatalogue = false;
   };
   collection-langfrench = {
-    revision = 72499;
+    revision = 80704;
     shortdesc = "French";
     stripPrefix = 0;
     deps = [
@@ -10249,6 +10459,7 @@
       "proflabo"
       "proflycee"
       "profsio"
+      "programmes-cpge"
       "tabvar"
       "tdsfrmath"
       "texlive-fr"
@@ -10382,7 +10593,7 @@
     hasCatalogue = false;
   };
   collection-langjapanese = {
-    revision = 76651;
+    revision = 81573;
     shortdesc = "Japanese";
     stripPrefix = 0;
     deps = [
@@ -10407,12 +10618,14 @@
       "endnotesj"
       "gckanbun"
       "gentombow"
+      "gyoudori"
       "haranoaji"
       "haranoaji-extra"
       "ieejtran"
       "ifptex"
       "ifxptex"
       "ipaex"
+      "jacellmid"
       "japanese-mathformulas"
       "japanese-otf"
       "jieeetran"
@@ -10422,6 +10635,7 @@
       "jpnedumathsymbols"
       "jsclasses"
       "kanbun"
+      "kanruby"
       "lshort-japanese"
       "luatexja"
       "luwa-ul"
@@ -10445,8 +10659,10 @@
       "pxcjkcat"
       "pxjahyper"
       "pxjodel"
+      "pxpgftate"
       "pxrubrica"
       "pxufont"
+      "showhanmengrid"
       "texlive-ja"
       "uplatex"
       "uptex"
@@ -10481,7 +10697,7 @@
     hasCatalogue = false;
   };
   collection-langother = {
-    revision = 80200;
+    revision = 81499;
     shortdesc = "Other languages";
     stripPrefix = 0;
     deps = [
@@ -10503,6 +10719,7 @@
       "bangla"
       "bangtex"
       "bengali"
+      "bookbangla"
       "burmese"
       "chhaya"
       "cjhebrew"
@@ -10536,6 +10753,7 @@
       "latino-sine-flexione"
       "lshort-thai"
       "lshort-vietnamese"
+      "luasinhala"
       "malagasy-numberwords"
       "marathi"
       "ntheorem-vn"
@@ -10605,7 +10823,7 @@
     hasCatalogue = false;
   };
   collection-langspanish = {
-    revision = 72203;
+    revision = 80757;
     shortdesc = "Spanish";
     stripPrefix = 0;
     deps = [
@@ -10623,12 +10841,13 @@
       "latexcheat-esmx"
       "lshort-spanish"
       "quran-es"
+      "spanish-mathml-intent"
       "texlive-es"
     ];
     hasCatalogue = false;
   };
   collection-latex = {
-    revision = 80015;
+    revision = 80953;
     shortdesc = "LaTeX fundamental packages";
     stripPrefix = 0;
     deps = [
@@ -10641,6 +10860,7 @@
       "babel"
       "babel-english"
       "babelbib"
+      "backref"
       "bigintcalc"
       "bitset"
       "bookmark"
@@ -10679,6 +10899,7 @@
       "lua-uni-algos"
       "mfnfss"
       "mptopdf"
+      "nameref"
       "natbib"
       "oberdiek"
       "pagesel"
@@ -10699,7 +10920,7 @@
     hasCatalogue = false;
   };
   collection-latexextra = {
-    revision = 80586;
+    revision = 81606;
     shortdesc = "LaTeX additional packages";
     stripPrefix = 0;
     deps = [
@@ -10712,6 +10933,7 @@
       "abstract"
       "accsupp"
       "achemso"
+      "acousticintervals"
       "acro"
       "acronym"
       "acroterm"
@@ -10761,6 +10983,7 @@
       "association-matrix"
       "atenddvi"
       "atendofenv"
+      "atsresume"
       "attachfile"
       "aurl"
       "authoraftertitle"
@@ -10782,18 +11005,21 @@
       "bchart"
       "beamer-reveal"
       "beamer-rl"
+      "beamer-textbox-emph"
       "beamer-theme-albi"
       "beamer-varbox"
       "beamer2thesis"
       "beamerappendixnote"
       "beameraudience"
       "beamerauxtheme"
+      "beamercolortheme-chalkboard"
       "beamercolorthemeowl"
       "beamerdarkthemes"
       "beamerposter"
       "beamersubframe"
       "beamertheme-arguelles"
       "beamertheme-bilkent-econ"
+      "beamertheme-cityscape"
       "beamertheme-cleaneasy"
       "beamertheme-csh"
       "beamertheme-cuerna"
@@ -10806,6 +11032,7 @@
       "beamertheme-light"
       "beamertheme-metropolis"
       "beamertheme-mirage"
+      "beamertheme-niederrhein"
       "beamertheme-npbt"
       "beamertheme-phnompenh"
       "beamertheme-pure-minimalistic"
@@ -10849,6 +11076,7 @@
       "boites"
       "bold-extra"
       "book-of-common-prayer"
+      "bookaspro"
       "bookcover"
       "bookest"
       "booklet"
@@ -10947,12 +11175,16 @@
       "cnltx"
       "cntformats"
       "cntperchap"
+      "code-link"
       "codebox"
       "codedescribe"
       "codedoc"
       "codehigh"
+      "codehighlight"
+      "codemwe"
       "codepage"
       "codesection"
+      "codeverbatim"
       "collcell"
       "collectbox"
       "collection-latexrecommended"
@@ -10987,6 +11219,7 @@
       "continue"
       "contour"
       "contracard"
+      "contributor-credits"
       "conv-xkv"
       "cooking"
       "cooking-units"
@@ -11136,6 +11369,7 @@
       "draftcopy"
       "draftfigure"
       "draftwatermark"
+      "drawmgr"
       "dtk"
       "dtxdescribe"
       "dtxgallery"
@@ -11329,6 +11563,7 @@
       "footmisc"
       "footmisx"
       "footnotebackref"
+      "footnotenosplit"
       "footnoterange"
       "footnpag"
       "forarray"
@@ -11340,6 +11575,7 @@
       "fox-listings"
       "fragments"
       "frame"
+      "framecite"
       "framed"
       "framedsyntax"
       "frankenstein"
@@ -11410,6 +11646,7 @@
       "graphicscache"
       "graphicx-psmin"
       "graphicxbox"
+      "graphicxpdf"
       "graphpaper"
       "gratzer-color-scheme"
       "grayhints"
@@ -11437,8 +11674,10 @@
       "he-she"
       "hebdomon"
       "hep-acronym"
+      "hep-cv"
       "hep-float"
       "hep-math"
+      "hep-talk"
       "hep-text"
       "hep-title"
       "hereapplies"
@@ -11524,6 +11763,7 @@
       "jumplines"
       "jvlisting"
       "kalendarium"
+      "kanban-board"
       "kantlipsum"
       "kerntest"
       "keycommand"
@@ -11675,9 +11915,9 @@
       "mdframed"
       "media4svg"
       "media9"
+      "media9nf"
       "medstarbeamer"
       "meetingmins"
-      "memexsupp"
       "memoize-ext"
       "memory"
       "mensa-tex"
@@ -11762,9 +12002,11 @@
       "na-list"
       "nag"
       "nameauth"
+      "namedoverlays"
       "namespc"
       "ncclatex"
       "ncctools"
+      "ncolumn"
       "needspace"
       "neoschool"
       "nestquot"
@@ -11916,6 +12158,7 @@
       "plates"
       "plweb"
       "pmboxdraw"
+      "podium"
       "polynom"
       "polynomial"
       "polytable"
@@ -12038,12 +12281,15 @@
       "schooldocs"
       "scontents"
       "scrambledenvs"
+      "scrdate"
       "scrhack"
       "scrlayer-fancyhdr"
       "scrlttr2copy"
+      "scrtime"
       "scrwfile"
       "sdaps"
       "sdrt"
+      "seasonalletters"
       "secdot"
       "secnum"
       "secretx"
@@ -12145,6 +12391,7 @@
       "studenthandouts"
       "styledcmd"
       "styleitems"
+      "subcaptionlite"
       "subdepth"
       "subdocs"
       "subeqn"
@@ -12195,7 +12442,10 @@
       "tamefloats"
       "tangocolors"
       "tasks"
+      "tblnotes"
       "tblr-extras"
+      "tcbnestbreak"
+      "tcbpagefootnote"
       "tcldoc"
       "tcolorbox"
       "tdclock"
@@ -12219,6 +12469,7 @@
       "texshade"
       "texsurgery"
       "textcsc"
+      "textdate"
       "textfit"
       "textmerg"
       "textpos"
@@ -12260,6 +12511,7 @@
       "totpages"
       "traffic-light-protocol"
       "tramlines"
+      "transcript"
       "translations"
       "transparent"
       "treesvr"
@@ -12349,6 +12601,7 @@
       "wordcount"
       "wordlike"
       "worksheet"
+      "wrapblock"
       "wrapfig"
       "wrapfig2"
       "wrapstuff"
@@ -12365,6 +12618,7 @@
       "xcpdftips"
       "xdoc"
       "xellipsis"
+      "xeroemoji"
       "xfakebold"
       "xfor"
       "xhfill"
@@ -12380,7 +12634,6 @@
       "xmpincl"
       "xnewcommand"
       "xoptarg"
-      "xpatch"
       "xpeek"
       "xpeekahead"
       "xprintlen"
@@ -12418,7 +12671,7 @@
     hasCatalogue = false;
   };
   collection-latexrecommended = {
-    revision = 78568;
+    revision = 81477;
     shortdesc = "LaTeX recommended packages";
     stripPrefix = 0;
     deps = [
@@ -12493,12 +12746,13 @@
       "xfrac"
       "xkeyval"
       "xltxtra"
+      "xpatch"
       "xunicode"
     ];
     hasCatalogue = false;
   };
   collection-luatex = {
-    revision = 80531;
+    revision = 81597;
     shortdesc = "LuaTeX packages";
     stripPrefix = 0;
     deps = [
@@ -12519,7 +12773,9 @@
       "countwords"
       "cstypo"
       "ctablestack"
+      "deckblatt"
       "dichromacy"
+      "docref"
       "ekdosis"
       "emoji"
       "emojicite"
@@ -12537,11 +12793,14 @@
       "kksymbols"
       "ligtype"
       "linebreaker"
+      "lltgetpos"
       "longmath"
       "lparse"
       "lt3luabridge"
       "lua-calendrica"
+      "lua-font-config"
       "lua-list-hyphen"
+      "lua-otf-translit"
       "lua-placeholders"
       "lua-tinyyaml"
       "lua-typo"
@@ -12550,6 +12809,7 @@
       "lua-visual-debug"
       "lua-widow-control"
       "luaaddplot"
+      "luaalignstate"
       "luabreakurl"
       "luacas"
       "luacensor"
@@ -12585,6 +12845,7 @@
       "luaquotes"
       "luarandom"
       "luaset"
+      "luastats"
       "luatagging"
       "luatbls"
       "luatex-type-definitions"
@@ -12594,6 +12855,7 @@
       "luatextra"
       "luatikz"
       "luatruthtable"
+      "luatufte"
       "luavlna"
       "luaxml"
       "lutabulartools"
@@ -12611,6 +12873,7 @@
       "parstat"
       "pdfarticle"
       "pdfextra"
+      "pdfua-letter"
       "penlight"
       "penlightplus"
       "piton"
@@ -12640,7 +12903,7 @@
     hasCatalogue = false;
   };
   collection-mathscience = {
-    revision = 80591;
+    revision = 81572;
     shortdesc = "Mathematics, natural sciences, computer science packages";
     stripPrefix = 0;
     deps = [
@@ -12651,6 +12914,7 @@
       "algobox"
       "algorithm2e"
       "algorithmicx"
+      "algorithmlite"
       "algorithms"
       "algpseudocodex"
       "algxpar"
@@ -12672,6 +12936,7 @@
       "bodeplot"
       "bohr"
       "boldtensors"
+      "boolalg"
       "bosisio"
       "bpchem"
       "bracealign"
@@ -12731,7 +12996,6 @@
       "delimset"
       "derivative"
       "diffcoeff"
-      "digiconfigs"
       "dijkstra"
       "dnsrecord"
       "domaincoloring"
@@ -12754,6 +13018,7 @@
       "euclideangeometry"
       "extarrows"
       "extpfeil"
+      "factpin"
       "faktor"
       "fascicules"
       "fddiagram"
@@ -12763,6 +13028,7 @@
       "fixmath"
       "fnspe"
       "fodot"
+      "folarrow"
       "formal-grammar"
       "fouridx"
       "freealign"
@@ -12803,7 +13069,10 @@
       "karnaughmap"
       "kbordermatrix"
       "keytheorems"
+      "kleinbottle"
       "kvmap"
+      "lc-visualizer"
+      "leanify"
       "letterswitharrows"
       "lie-hasse"
       "linearregression"
@@ -12815,18 +13084,23 @@
       "lpform"
       "lplfitch"
       "lstbayes"
+      "lt3matrix"
       "lua-regression"
       "luacoolprop"
       "luanumint"
+      "matchedsplit"
       "math-operator"
+      "math-shorthandz"
       "mathcommand"
       "mathcomp"
+      "mathdraw"
       "mathfixs"
       "mathformule"
       "mathlig"
       "mathpartir"
       "mathpunctspace"
       "mathsemantics"
+      "mathwrap"
       "matlab-prettifier"
       "matrix-skeleton"
       "matrixdiagrams"
@@ -12835,12 +13109,14 @@
       "medmath"
       "membranecomputing"
       "memorygraphs"
+      "mermin-equations"
       "messagepassing"
       "mgltex"
       "mhchem"
       "mhequ"
       "miller"
       "mismath"
+      "moeptikz"
       "mohelper"
       "moremath"
       "mpformulation"
@@ -12877,6 +13153,7 @@
       "physics-patch"
       "physics2"
       "physics3"
+      "physketch"
       "physunits"
       "pinoutikz"
       "pm-isomath"
@@ -12973,7 +13250,9 @@
       "transition-metals"
       "turnstile"
       "ulqda"
+      "unicodehat"
       "unitsdef"
+      "uprightsubs"
       "venn"
       "witharrows"
       "xymtex"
@@ -13096,7 +13375,7 @@
     hasCatalogue = false;
   };
   collection-pictures = {
-    revision = 80532;
+    revision = 81368;
     shortdesc = "Graphics, pictures, diagrams";
     stripPrefix = 0;
     deps = [
@@ -13108,6 +13387,7 @@
       "autoarea"
       "bardiag"
       "beamerswitch"
+      "beltmap"
       "binarytree"
       "blochsphere"
       "bloques"
@@ -13121,6 +13401,7 @@
       "byo-twemojis"
       "byrne"
       "cachepic"
+      "cadcube"
       "callout-itembox"
       "callouts"
       "callouts-box"
@@ -13143,6 +13424,7 @@
       "diagmac2"
       "ditaa"
       "doc-pictex"
+      "doodle-icons"
       "dot2texi"
       "dottex"
       "dpcircling"
@@ -13167,9 +13449,11 @@
       "figchild"
       "figput"
       "fitbox"
+      "florilegium"
       "flowchart"
       "forest"
       "forest-ext"
+      "fxpicture"
       "genealogytree"
       "getmap"
       "gincltex"
@@ -13193,6 +13477,7 @@
       "kinematikz"
       "knitting"
       "knittingpattern"
+      "kolam-tikz"
       "ladder"
       "lapdf"
       "latex-make"
@@ -13258,7 +13543,6 @@
       "pmgraph"
       "polyhedra"
       "polyomino"
-      "postage"
       "postit"
       "prerex"
       "prisma-flow-diagram"
@@ -13283,6 +13567,7 @@
       "scratch"
       "scratch3"
       "scsnowman"
+      "sesameseeds"
       "setdeck"
       "signchart"
       "simplenodes"
@@ -13291,6 +13576,7 @@
       "sneaker"
       "spath3"
       "spectralsequences"
+      "stickyflow"
       "strands"
       "sunpath"
       "svg-animate"
@@ -13340,6 +13626,7 @@
       "tikz-timing"
       "tikz-trackschematic"
       "tikz-truchet"
+      "tikz-umld"
       "tikz2d-fr"
       "tikz3d-fr"
       "tikzbrickfigurines"
@@ -13349,6 +13636,7 @@
       "tikzdotncross"
       "tikzducks"
       "tikzfill"
+      "tikzfins"
       "tikzfxgraph"
       "tikzinclude"
       "tikzlings"
@@ -13360,6 +13648,7 @@
       "tikzpeople"
       "tikzpfeile"
       "tikzpingus"
+      "tikzpizza"
       "tikzposter"
       "tikzquads"
       "tikzquests"
@@ -13379,6 +13668,7 @@
       "tkz-elements"
       "tkz-euclide"
       "tkz-fct"
+      "tkz-fn"
       "tkz-graph"
       "tkz-grapheur"
       "tkz-orm"
@@ -13679,7 +13969,7 @@
     hasCatalogue = false;
   };
   collection-publishers = {
-    revision = 80636;
+    revision = 81538;
     shortdesc = "Publisher styles, theses, etc.";
     stripPrefix = 0;
     deps = [
@@ -13690,13 +13980,13 @@
       "abntexto"
       "abntexto-uece"
       "abntexto-ufc"
+      "academic-paper-abnt"
       "acmart"
       "acmconf"
       "active-conf"
       "adfathesis"
       "aeskwadraat"
       "afthesis"
-      "aguplus"
       "aiaa"
       "amnestyreport"
       "anonymous-acm"
@@ -13717,6 +14007,7 @@
       "bangorexam"
       "bath-bst"
       "beamer-fuberlin"
+      "beamer-lzu"
       "beamer-verona"
       "beilstein"
       "bfh-ci"
@@ -13744,6 +14035,7 @@
       "cleanthesis"
       "cmpj"
       "collection-latex"
+      "comicdesign"
       "confproc"
       "contract"
       "cqjtuthesis"
@@ -13784,6 +14076,7 @@
       "geradwp"
       "gfdl"
       "gia-handout"
+      "gmap-ufrgs"
       "gradstudentresume"
       "grant"
       "graphicnovel"
@@ -13820,6 +14113,7 @@
       "imac"
       "imtekda"
       "inkpaper"
+      "instituto-federal-logomaker"
       "iodhbwm"
       "iptconf"
       "iscram"
@@ -13837,6 +14131,7 @@
       "kdpcover"
       "kfupm-math-exam"
       "kluwer"
+      "kpi-thesis"
       "ksp-thesis"
       "ku-template"
       "langsci"
@@ -13917,6 +14212,7 @@
       "revtex"
       "revtex4"
       "revtex4-1"
+      "rhode-island-thesis"
       "rub-kunstgeschichte"
       "rutitlepage"
       "rwth-ci"
@@ -13957,6 +14253,7 @@
       "sugconf"
       "sysuthesis"
       "tabriz-thesis"
+      "tamu-talk"
       "technion-thesis-template"
       "texilikechaps"
       "texilikecover"
@@ -13973,6 +14270,7 @@
       "tietreport"
       "timbreicmc"
       "tlc-article"
+      "tongjithesis"
       "topletter"
       "toptesi"
       "tuda-ci"
@@ -13982,6 +14280,7 @@
       "tui"
       "turabian"
       "tvthesis"
+      "ua-jecon"
       "uaclasses"
       "uafthesis"
       "ualberta"
@@ -13997,6 +14296,7 @@
       "udiss"
       "uestcthesis"
       "ufrgscca"
+      "ugentdocs"
       "uhhassignment"
       "uiucredborder"
       "uiucthesis"
@@ -14186,13 +14486,13 @@
     sha512.run = "d65d33e14f64a7efc21e175ec61747d2389e84a514d641059bc46af683c55cfbbc3fcebf97b99c38f7b62d8c56611500ac103ba813de07a310137787a5d524de";
   };
   colorframed = {
-    revision = 77682;
-    shortdesc = "Fix color problems with the package \"framed\"";
+    revision = 81156;
+    shortdesc = "Fix color problems with the package framed";
     stripPrefix = 0;
-    sha512.doc = "3d741bdde5d107c6c54aa2300c8e031175352943f8261220de834fba03206e6928e4a5a0222c2e70c00c97be90ac0061bbb5f96bf0d62bc608e44a5995c9353a";
+    sha512.doc = "9a8c86a5c74d0b00da70b26c50b9189c3bfcc4267eb5db7945b2071c536525a298bd9be7d99afb70acbb27e563681f7fcd1e1fff9575212a8839fca9a9bde554";
     license = [ "lppl13c" ];
-    version = "0.9b";
-    sha512.run = "a2e9756e69a4edd0a44a57a601dc8dbf0afca34c853eeb57527218e9dfe115a6274da9aa6c8876a576489322977e318b59272e0bca911eb5d3a0b576a922619c";
+    version = "1.1";
+    sha512.run = "bdc4afff98a5e42d98611b19ec2f7265b7bfd2b55e9525c6428c91311fbdbc89d4521292f4e9b019ce181af4a18cbd3c0d4f4f0e95d46eaeccd1c85410cb7af0";
   };
   colorinfo = {
     revision = 15878;
@@ -14305,15 +14605,36 @@
     version = "0.99f";
     sha512.run = "17f1beb58a11f3c754c57331d1b2d9338fee359b6c27cdc0a855671397e78c0b2d29ba60247f3104d3eece22619671f56d2aac862ac404502faaea08f40d7be4";
   };
+  combgames-symbols = {
+    revision = 80845;
+    shortdesc = "Symbols and notation for combinatorial game theory";
+    stripPrefix = 0;
+    fontMaps = [
+      "Map combgames-symbols.map"
+    ];
+    sha512.doc = "eaac84c04e9643f466a0c31b1a5d3e4d28240e0b269837e291a9d19975ee40a583a0ffb8549d847af864a314a441362d0bcbc82d98f8cdf970c4c97220f20bbf";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "3ec9ad58cab0fe20f1b5bbb0ebbc76ec460b0cc1353e09dc9aab4f215c0fe79af131e5eeab52ab850300f75d39e5ebc7a69222521cdf10de00d5af07edad1744";
+  };
+  combgames-tikz = {
+    revision = 80840;
+    shortdesc = "TikZ boards for combinatorial games";
+    stripPrefix = 0;
+    sha512.doc = "5d8f6d7b96762a80dd40d8bb54b76e20fa652535bbacc29e5206d79a438a78c8e9a5f4726140f424a97a9b4eb89387cae3eb90113ab40f63db6accb084e995f1";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "d126e85cc6829ccaa4ffde5550387f84eb744a6739f13c31e8169e5786a2dde052612d7f445af5be1f41d1290ee2b8770e787f069e34c8c403dd606d7c880e97";
+  };
   combine = {
-    revision = 79461;
+    revision = 81070;
     shortdesc = "Bundle individual documents into a single document";
     stripPrefix = 0;
-    sha512.doc = "17623e50af4c10d73271ebca125822a3023525b7039b8498548eb5d2dd95ed53663212e8b78f9c5b8cd9177d01714483d0c14a815c3ec9f17504e68b2dd2a8e0";
-    sha512.source = "234c67614ed9abc591dbacfb242f770b2e536ab418d14164a5d0e2b38f31df51fa301e79ef7ac02acda1448c8f00ca039f272bbb27f1a31ff5a205ba07347904";
+    sha512.doc = "ca690f0b5a0580026cbaf24915d944c2c3502261d4e987994f739b8232c4b9df26d2541217b4fcdafef6536d24e9f11034f02e3edff3477ee6477d0c6d6c0d79";
+    sha512.source = "28010c209a6f20fecb99d72cbca7f5d52d05322b9cf736a80b346224d70f81474693bde719056feb6cba5478e2b4725a47309162af5348c9ffbf5f771cdf4127";
     license = [ "lppl13c" ];
-    version = "0.7a";
-    sha512.run = "b9c3c68eda6c01d728e3029254ae3211b37afe45863780168330f0eae4dbc522ab7a239e374b8d0b22c281f9f9c01db29421a427e408c2afc3b2c7e0c0db85bd";
+    version = "0.7b";
+    sha512.run = "4a1652fd0c7c4bba14b8e451cd92822442ee9551ab9ff20e81978642abaed92c7a8ef5afca080086b30770578fa4133a8847ebbf5a2b705ead6cb45dfbb47988";
   };
   combinedgraphics = {
     revision = 27198;
@@ -14348,6 +14669,15 @@
     ];
     version = "3.2";
     sha512.run = "a0f3a9880adebd26d03ad74e529a6da9987dabe624ab8a4073a86190f1e22f6960246048e544eb5d03b5685def75fa2d369cf869568219475b93f8ea2fc1f286";
+  };
+  comicdesign = {
+    revision = 81538;
+    shortdesc = "Document class for laid-out comic treatments";
+    stripPrefix = 0;
+    sha512.doc = "f1a87ae36d5af87a15ecc555bb7a546a709ae1428bbae54a20e3d079c00130c9251856706df86894f68173fca23376ea627e3bc49250c4a36af6793f046ba3c2";
+    license = [ "lppl13c" ];
+    version = "0.1";
+    sha512.run = "082607817cad10b56cf730b28a3b3cb0ef2094527662702101bd921c5c6460f448e345015c66a075de62c4dc7b8f698a15dccec736ac3db41bbadfb5a2ebd4ca";
   };
   comicneue = {
     revision = 77682;
@@ -14542,16 +14872,16 @@
     sha512.run = "23abee755deb5672e0efc9a3132a8255dd06dd9eded07a070c249a1551364705865aa203df65220d7ea9be1f05d81ea0b10b25a6c95617ead96114b08197e85c";
   };
   concmath-otf = {
-    revision = 78172;
+    revision = 80884;
     shortdesc = "Concrete based OpenType Math font";
     stripPrefix = 0;
-    sha512.doc = "4692182c42b9fb4dcf473cea5600efa89fc5142269b12cf0623a0cf6245b621cd72bf89999c86e2a1d8a72e8e3dc4b73c30dd443c7337ada7c8d9ded87db78a7";
+    sha512.doc = "d53c4f34f67fa0d407e214324890d07641e3fc3786b6c33cfb501c6e63ca10b63a9d8a9a32058751954f06d55207edb39fbde31cf334db56ff5e812848fa6480";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "0.73";
-    sha512.run = "ecb07f9bf7f914da577abf54180300e8f1e3b1164f9835549d48364a767c7d062325046c623dd5c9a311975da350068c2a44a7e9a8af9997c5537dde6703795a";
+    version = "0.78";
+    sha512.run = "9dd91b57c66fcee185478970077b1eceeda26d2220119b03a19ad3b0af98dc0ef5b466fe26137e2ea84ec5eec608a7097e3afd82867e5d78d2e4f17c58fb625f";
   };
   concprog = {
     revision = 18791;
@@ -14690,15 +15020,15 @@
     sha512.run = "14a90656d706d68ce441301aa6bccf2033c36f9c8d8605ec9dedeeedb71a5670dae325a5a198b2ca25373eb2b495e57fff31b85089c6c0fb987738c76ac636b2";
   };
   context-filter = {
-    revision = 62070;
+    revision = 80843;
     shortdesc = "Run external programs on the contents of a start-stop environment";
     stripPrefix = 0;
     deps = [
       "context"
     ];
-    sha512.doc = "a9c2ea88b0e2514840c368ea7686894dda4b86c93ec8f34989238ffdf5704f1c1898d0ee5e0724035314d2d37803f1a1afdd445dd802a94f5ff4223148f81767";
+    sha512.doc = "d031b142ebedc0d72a9aa556f15cf575b143b4fef8de9d02013c0ca84b0320df3d658b842e6805dff82431450ed942bf084b7165b463fef6d5083553483def94";
     license = [ "bsd2" ];
-    sha512.run = "c2534b543fd5444776a054f43fafa393040af5bcb67f869d61d200a4a1d0355f1d81c64adab683d15a6be806a21dfc9ad661995bbe51da3c0bfb841ade4b077f";
+    sha512.run = "4d951528ea266fcbf4cb48ff6a5cd8e5e7b944d54e471d8f16f0c0285d351e0fe7bbefae15c9647368d1a8520770f6290733db011ba721b0ed461234c8b77f1c";
   };
   context-gnuplot = {
     revision = 75301;
@@ -14923,14 +15253,24 @@
     sha512.run = "56f07458f0ad3bc696434ce1bee8a81d5c11c8af854c0a997861000e5a9ef604dcb4bbd4e61384dc8521ba5592fc9f74bfaf3fa36613f3245d4fda56c86717ea";
   };
   contract = {
-    revision = 78970;
+    revision = 80827;
     shortdesc = "Typeset formalized legal documents such as contracts, statutes, etc.";
     stripPrefix = 0;
-    sha512.doc = "c3ecd9da608fed33e5e2a1056cc9e158cc1e68c2af483c0d9ab928fb4abc3dd7007457b7d4bad03de3180189fa69eae319c5cdbcf730a37c2484277cfcd9f744";
-    sha512.source = "5641316ade6720395b8e449f11461d616ce0301f6f1bee5778a5b6e912c5bd95ad468bdf283888acc2a1e01a2c36b701dec76248608657da18f0130c5f8bd475";
+    sha512.doc = "eefb196ec1b5cb04bbc6bd0f445e3007dfad1014ad44eba4fe2cfcd3e68ad4acc64e8f3f4c6076150c3d97243e9dc1a93de3c8fa76ecaeec35052989f3f65763";
+    sha512.source = "a5aa4d44d472090a2c9a48489fff063a4f1e27fd2cc23ec61fc19205e4062daae6f7af4c12f51af89d50dee14ba6610372c9a5f469a3002230f0beb7f496a0b7";
     license = [ "lppl13c" ];
-    version = "0.92";
-    sha512.run = "9a86dc3a34db6509a24c67c1516eae02f2f2cb00ae388deb85bb84275f1df5825dda94f60b2835723a6c12ae3c7b7f94192d9f6a96575f9e6a70c2f62c343764";
+    version = "0.93";
+    sha512.run = "06395da4375845813dac17a26df71cddfeaa7c4b25980baed6a103d0d88eafcd358f722b7ce8703db0e2a6d134d7708a18ae384d26535cf2f884ec52844555ad";
+  };
+  contributor-credits = {
+    revision = 81221;
+    shortdesc = "Generate CRediT (Contributor Role Taxonomy) statements";
+    stripPrefix = 0;
+    sha512.doc = "cf09bbf48522a6ac2888b942d91a10b191d4c347362cbf2d5908816d87140426ba97b8000077583b5df934ef901f59237a53499ebdf6fb6d76b9067d99f34196";
+    sha512.source = "b0e82377cc3af2b5dfa6b89de48ddb5674b4bc5fc64b35eeacdf07bd347d29541aa6a8f8b3ecefd243e237d60b35257f7d9605c1d3c10ab3afe69e2cb87d377b";
+    license = [ "bsd3" ];
+    version = "1.0.1";
+    sha512.run = "9901527d3c617ee69f08d5fcb308b9b617c6e37cfbb8bda749d63b583dd1fc854dcb43a3be6c3773972af139d431f9bfbb5977c2cce868b862ce8863898ae185";
   };
   conv-xkv = {
     revision = 43558;
@@ -15157,13 +15497,13 @@
     sha512.run = "21524a0721fa26d85b383879cc75600bcd55ee05220eac245171eadc30dea7296731e4d6d2d3d82d10b32f1d674d444bf1df41dd82b92d5cfa7ea06d53f56147";
   };
   couleurs-fr = {
-    revision = 78637;
+    revision = 80826;
     shortdesc = "French version of colour definitions from xcolor";
     stripPrefix = 0;
-    sha512.doc = "633e2d782b462669530dd462dda3694e8cecc770e4c388ca34c7678688ceb2be6f8feaad22c030c51836c6dddc9a2d1cb22a6439ebb538495d037848f4e06bab";
+    sha512.doc = "1841d5fd43b5dc6b0aec793ea7472fcd7f8c88f30660619fad184c66bd925427ce651ae9f2206269fa6918bebd804fc3eb39462eb1f0eb18aa51e87638ed469f";
     license = [ "lppl13c" ];
-    version = "0.1.5";
-    sha512.run = "c00a38da494c78c9fe636f8f811c3522f9b9403fa83b9fd4be19df5afd30562e9920a69a042e49f3a377be217eb864ce6928bdc1014f0b4bd8fe43807caa4c81";
+    version = "0.1.6";
+    sha512.run = "419d19904aabe67ff3ee334bdf83adeee9d2c7a2bd6ec34244205f04fe1a2065e005503c18748151cde6428aae45d9c15c0a3bfe6da2f8bf53de590cab9a5e02";
   };
   count1to = {
     revision = 79618;
@@ -15279,13 +15619,13 @@
     sha512.run = "a41ebddf89a5fd375ab107e207b9397b3496bc7daf213b4c29779b15d0134a131d6646a4474a5cd9d3bf56da58350fb2ea4b98692bccb8d7b06c8a4f2244ffec";
   };
   covington = {
-    revision = 77216;
+    revision = 81105;
     shortdesc = "LaTeX macros for Linguistics";
     stripPrefix = 0;
-    sha512.doc = "eb1e327c7cd6f3ad5e06cd48787a5394e488669888fe5a1603168a719b6eacc6ee88095af3b0f2456eca96f7a6fb0d6299ab667f4df0636900c0f4b0bd48be94";
+    sha512.doc = "59ddc74be532d18a0168a3e7b742f8eb6dda84bd9f629c6d55dedd54de39c98af0a383b363f70cd14a30a4bdfce8fc001510da954665cadab7ad6ea60d462d65";
     license = [ "lppl13c" ];
-    version = "2.16";
-    sha512.run = "148a4c17ce567327825b8a846b7e5972493c7b661f51f71ba55bbb4979c90ffefddeccfa2a324b88386ba66527757f2deb62381a0e1291a7eb1df381e19d11d3";
+    version = "2.17";
+    sha512.run = "6a1bb3699d427a4c3ba18a68a8c8fbe657107bcf7dbcbea7c71ca10753665464f02bf8d54778fc6e9f22dc3e5383066675b65a653f7d03686d556f64516275ea";
   };
   cprotect = {
     revision = 78728;
@@ -15361,13 +15701,13 @@
     sha512.run = "2c1c1743869240b2df8a4e5fa77886c771e4b77a0ae64910f7ad2e1e595b74b8c482ddf1c41482e8aafa405cce076b8470873b10217989ba516cc130cdbb998b";
   };
   creationboites = {
-    revision = 80278;
+    revision = 81537;
     shortdesc = "Macros to create simple tcolorbox with some customizations";
     stripPrefix = 0;
-    sha512.doc = "4ae7eb11d5577c616f93835a49cf1e150ee2ab305ccf008eee6a3022e63bd01700475f73c33c74f453fabef5b7158b3eb418e4de4418caf470d896a4a3839d88";
+    sha512.doc = "5643f425ab3619e7f81f70c1539aafb40ef906792e2a78d69a90ca25299d6e9149dd84a2cfdcf1155bb3408c66ef73f7fd44a16d3a666aa811095339abe8bfa1";
     license = [ "lppl13c" ];
-    version = "0.20f";
-    sha512.run = "aeb9cc728f5c54d1066eaf0d6ad90ebb6eb73990a4c4f64269f1bb2045777d9ce958467ac3d4a2591454bfc45036d68b96d31e73fc22919ae7e5cc86a0d11e8c";
+    version = "0.21c";
+    sha512.run = "171ce2b4906019467ac168874356b15883218256b19b6fdf282cadab23feea849ff9d37a84786f6d581b9f24a2bcf39ee6495b4314f05838759daf556de8799b";
   };
   crefthe = {
     revision = 76924;
@@ -15446,14 +15786,15 @@
     sha512.run = "b513cb9d84602e9d946a45ce9773856bf5c392a63d5c0b3427e97bd2da609e748023ad43f1d6e0f459834d769cf89097990d90a358f3d5f2c09e8bd04f1c7520";
   };
   crossrefware = {
-    revision = 79457;
+    revision = 81389;
     shortdesc = "Scripts for working with crossref.org";
-    sha512.doc = "855b8bb38fc7f2a99ad9fd27f32cfdebfb03856accecbcb07cd2936f7c9c3cd92c5d7c7797482008848bc4c201df78cd2431fa2ee32c47b292c90de66a3fe73e";
+    sha512.doc = "304703ccbbf4877ec026d008a5320867833414d2171e238adf3ed03a16251ac37f3c8c01423d2d9958db10c6a931e1ecc12bfcdab39cc9e647ae5e4a246403ef";
     hasManpages = true;
     license = [ "gpl1Only" ];
-    sha512.run = "4d5945e76b0101164e159c00f180269ed3b214800d5a0a8b43bdf5573934d878aeea8731c4247afef735d12c1406c09a520e0d42b159792963d53331d7efc314";
+    sha512.run = "cf6bd465d5cdbcdfa18aa919c5ad792cdc478e554babcb4d88f99c4ee19e9ddde4f4074469549444d764b7117a6f28b1650795f6c8a77189a456ef9f82d44458";
   };
   crossrefware.binfiles = [
+    "addbibinfo"
     "bbl2bib"
     "bibdoiadd"
     "bibmradd"
@@ -15482,7 +15823,7 @@
     sha512.run = "946699c5766223ad51fa6e637a014d551903b5ae818dba64c0e8f61e5a770547e1c33587b7d78786a6048f73ff554e3c148ffa09c65d27eea32f082045dec73e";
   };
   crumbs = {
-    revision = 64602;
+    revision = 80646;
     shortdesc = "Add a Navigation Path to the page header";
     stripPrefix = 0;
     deps = [
@@ -15490,11 +15831,11 @@
       "etoolbox"
       "xkeyval"
     ];
-    sha512.doc = "b6e13f1177eace8e349648dd376e3252b34ada5e84c0a676631ef313507064c68624936730fe9780707bced36f05d4103cd9aa33a4bd511cd23836ed2ab38d03";
-    sha512.source = "5220b2d854c11d4c0734ec22dded6c1259d470c416c08fec4d4fff35714bd56126f5c4f8785e958454c1a3854541b9d8cb571d4f7a86b636b1c12e739c52072d";
+    sha512.doc = "de3790a7199fec8b0b6883284175d21ce6b866399113b11b987d8e9e9ac1126b325f734f1558263c30ccdf20fdade45c094e83b305504c72a08ad9fa29c02929";
+    sha512.source = "76612dbce02388846684150ccf789489c30094d9cc45ce41cd667332481f02308b4bdd68eb5630815abe2d7dea773b597f86487a6f68ebcd1c58f9fa3ddbd27b";
     license = [ "mit" ];
-    version = "0.4.1";
-    sha512.run = "f4e3e045665c16d02c6b1cf2d43957fcbfe38ceb17b6bed9445803d4134a3ad2c22b552230ed685d42c33864169c782c9ef51ba47669d7a975e699ec532a1f76";
+    version = "0.4.2";
+    sha512.run = "a07c15e64bec8d3069692fa3b6e865c98cdd8049407ba2da90e135599041791b33a0b5d1709a2a254d4815ef404c4fd56434e80636864a7f12affba2b16355d1";
   };
   cryptocode = {
     revision = 60249;
@@ -15883,7 +16224,7 @@
     "ctanupload"
   ];
   ctex = {
-    revision = 79993;
+    revision = 81596;
     shortdesc = "LaTeX classes and packages for Chinese typesetting";
     stripPrefix = 0;
     deps = [
@@ -15897,7 +16238,6 @@
       "epstopdf-pkg"
       "etoolbox"
       "everyhook"
-      "fandol"
       "fontspec"
       "iftex"
       "infwarerr"
@@ -15921,15 +16261,16 @@
       "xkeyval"
       "xpinyin"
       "xunicode"
+      "yinshui"
       "zhmetrics"
       "zhmetrics-uptex"
       "zhnumber"
     ];
-    sha512.doc = "bc7fd6eeca1d748bc4fff784b022924c0e936902fe34fec33e015c3f20c7ab8f1ce416131ccd96d692a315b60b033389dea22e572c44c607c6cd98ca4e45dc1b";
-    sha512.source = "44a47f172c51d2d2c2719e10da4b119c94b043b57dedcc0e31b7911de0d4fde733ad51728b15121385acb5a31a58d702a47d94f37333e9c118b902d23b24228a";
+    sha512.doc = "5178eee80bdd3bec611ef197345502c7890a2ce214aa25be4e929c0559f80209d6641cba0d129887729783853b5ba071f651abf127766fc1d2e3b8969936b141";
+    sha512.source = "574f4bf7d7492b3fc2ab7d419cfefa36e88a3459562f6e1efa1b094e06065311ab76018b82da81ef694bd395641998fe4b4732c54560b35dc1be436f00e8a34f";
     license = [ "lppl13c" ];
-    version = "2.6.5";
-    sha512.run = "79364716f5edaafe18185b6bd22a66b81bd8bfc8b6e9061496f0844a3ba6bb73dc8534ff7391b2736f5f12c44ffb241e1a7cf3a92656674dff3961284eb114a2";
+    version = "2.6.8";
+    sha512.run = "7644e05f8988dd25d0585bf73ff24ac50d680d2d9ef08d1e73b76d51cc49e7cef17ddda3e9a7695b8896bff3c376f5ad2e12a8e7a1b7ae59e8d384d5adc17550";
   };
   ctex-faq = {
     revision = 15878;
@@ -15962,6 +16303,15 @@
   ctie.binfiles = [
     "ctie"
   ];
+  cubedraw = {
+    revision = 81465;
+    shortdesc = "Pictures of the Rubik's Cube in which every piece is drawn whole";
+    stripPrefix = 0;
+    sha512.doc = "fdcfb6042b2834f6351ef7eb0ef4223934e6f753b5c1d00748b4314050cee8d1ea7586ce8420f0f0824b5cd478f7f105faf80ca245e83d2a5f206d7cd9abbeb1";
+    license = [ "mit" ];
+    version = "1.1";
+    sha512.run = "8d65c59f12f1451dd8621a6fc3e94ce6844da42d7bbe1b875782967639dfa7d9ac8a70ec5592e6484346f33d86842ee1161c955d96955d13f7b45b5b1c98949d";
+  };
   cuisine = {
     revision = 79618;
     shortdesc = "Typeset recipes";
@@ -16021,13 +16371,13 @@
     sha512.run = "1f6452c0ee5861938ca693ee37f4fc46a61ccbdeb4273a75d416f5d28b421b0eeda3250c385cb2eb806d7d87661876f96582947a4fd1e62cc9497706908368de";
   };
   curriculum-vitae = {
-    revision = 75698;
+    revision = 80881;
     shortdesc = "Lightweight class for CVs";
     stripPrefix = 0;
-    sha512.doc = "a58c6fb5e762c22905ad7eafd29eba07872d0f7756328e5364eb5267e0649d6428a7042a449690f8c3740f5d227b9f772f36e12a6c922377b8f999bce2564d59";
+    sha512.doc = "b9e9ac0f46663aae4685b34e5fdd967e3d6043cad9bae7c38c62a7eca56f427ad881482a454cc704e5f822c2294dfef5e9ebd2b27765b0586e114265cbe38174";
     license = [ "asl20" ];
-    version = "2.0";
-    sha512.run = "29483f20b6b6d52350052d20c53999141940e6557e7f820760cd321c8fc76c6a06a183dca4af746dbb9772debf1fd302b1ddc8072a9ffcea0b715922f8f819c5";
+    version = "3.0";
+    sha512.run = "9e0a657c6037b254923de0ed3c1c0ce9f7e5c67635057ebbd6c6a8f90ad60a15cd74609aeeb1b6613a864f8206e9d8802838dcaa5ca279f19c3935200eef1a86";
   };
   currvita = {
     revision = 79618;
@@ -16096,10 +16446,10 @@
     sha512.run = "d537d8357fa1d718f685d3bd05afe849eaffcd63050b8ef5f85dfea39260b9268e7ed12e727ac3a14a7194f21e4de158bc0a8143408c45e5f3718ea143a27aff";
   };
   customenvs = {
-    revision = 80442;
+    revision = 81547;
     shortdesc = "Custom environments (MCQ, list with picked items, ...)";
     stripPrefix = 0;
-    sha512.doc = "22c742fc72333e2c8a6b4cc4f9dfb174d4c09c90495488a49cc4b10f68309a0b91606b5d34e0b44225bb626c2bfbca23bc2ccdf20018c36d6f62a1d3b90292f6";
+    sha512.doc = "fb4d263ba8a53c39a1a4852bf9d81ace8de9da3d7c3bc2587fb2646a6e00a1bafc52b2989da597109abab25e6c5d23d83f1f1e4522cb8d3181f7f6506e7df481";
     license = [
       "lppl13c"
       "cc0"
@@ -16107,8 +16457,8 @@
       "mit"
       "cc-by-sa-40"
     ];
-    version = "0.44a";
-    sha512.run = "c52cbd3ca585d7ce53672bf7afce4572e2c0a5e75e69576aba63969b671c88693b2d273adaa0a47448f30ab43b9d8f7b690ec36cf3d88078e0ebfd12e3c03397";
+    version = "0.44d";
+    sha512.run = "24aacbc0009b662592a22ab73811ef33d508a90da370b81d514bae19b88d8d1ecaf3b230785b05de488deabb434616ab519aa929425f6c811cf3ca552bdd3770";
   };
   cutwin = {
     revision = 77682;
@@ -16422,13 +16772,13 @@
     sha512.run = "f482723189417299096d850393d0053feccd5cd65088241d7b740cc7a0f6e86883d4c58124a047b554558cb36808aac450a7436e66414f318a06fee826e74786";
   };
   datemultical = {
-    revision = 80296;
+    revision = 80801;
     shortdesc = "Named dates, calendar conversion, and date formatting for LaTeX";
     stripPrefix = 0;
-    sha512.doc = "9c9c290adc247202d15a19768689aedbcc9fca828b109b5a340c825281f777ad3e4cf152cd99b7bbfbc1fb8933a3c780bd85e545141263e6a8491473ae2f6af4";
+    sha512.doc = "e50bedcd9a06865697044c338d77c6fec0cdef58805cbb11fdc1a1222314dca617c5631898dd2d1c4ab968510dc1ce7be9f72ab81fb97ae4e0646064fd0a871b";
     license = [ "lppl13c" ];
-    version = "0.1.0";
-    sha512.run = "59e3611019414834bff329ab8f9838ca06c2a2c5d3d5cef25de5c5f303f1ccd24e39ae99d64e461ac9a3c4942b9e745cf869c08f7844c5ffa552100c35200a25";
+    version = "0.2.0";
+    sha512.run = "80e2caa010d4994de3f843be73a78ebfed1572faa2af6469fdf4922a629da16fbda1092f4d8078e89d9c750b7543ae27a2baf1fd0e9d1d8b6105a873ee42740e";
   };
   datenumber = {
     revision = 78101;
@@ -17009,6 +17359,15 @@
     version = "0.0.4";
     sha512.run = "c1b4f3851e859cf1a564d4dbc4a61363583e86c1903628de7e349d8ce4b009c47319315a49a2c75e3914dfd98e76e04029a8756d582a79f2a9ebd94764712f7e";
   };
+  deckblatt = {
+    revision = 81248;
+    shortdesc = "Cover pages for self-archived publications from BibTeX data";
+    stripPrefix = 0;
+    sha512.doc = "39b54536b7855679b401c7ed574c48471c6fb7a230cd49fdd2bf84f4e60e300163d5e1eec2badaa927b7c3e823f63231e84549aad02c869e6a07a6b062a6385f";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "bb71aedda4e87e7bddaacb0991afc478aaedf7e037be69c54932b7f6b1af63ef67758e56e8e51c3e3d2250ab55338aab0089528575c9c14452bc6b00ea6f2071";
+  };
   decorule = {
     revision = 77682;
     shortdesc = "Decorative swelled rule using font character";
@@ -17201,14 +17560,14 @@
     sha512.run = "65886f446ca59b4a4c0c4d11df83b8ed1770a8697315a0cff238449c821033ca0b98023ee70294b1e66bdd5a60c4089e167871e35e9de313f08dfe31566fd934";
   };
   dfg-crc = {
-    revision = 80270;
+    revision = 81420;
     shortdesc = "Create DFG Collaborative Research Centre proposals and CVs";
     stripPrefix = 0;
-    sha512.doc = "3e45624d60da33d7bddbbfd8cf145bc7b4c48729cc5d430cd38edf844dfa31d9db3249f2265b8d290f08778198fbfabb9d79cf2b5f3f1744f4d673a925ecfea9";
-    sha512.source = "6a00a65d06026b50f3757f11389862c9198a8d932b73a6cbb4b37884c28d102ff729cecd8432048ddb82a18ef380892b4c56c4a392aa59a6538fcdc2e219ee76";
+    sha512.doc = "170ea0b29157db302ff65f1468c983c61259495dcbaab42b52a3f6d779f1f8fda7a44e59b444962a20217207f2655e2df015e1d46ea55df1ed59539253fe16f9";
+    sha512.source = "1c938772c0af164f505dbca85ff1ede8735abc9086f31becee86632faaee48f279a099760091108f3ffefe454dfe754cfb6e9d0035cc69511818189b45d7772a";
     license = [ "lppl13c" ];
-    version = "0.2.0";
-    sha512.run = "c36e6e514c5e5606c9557d3486e33b6a42f06326bb136ef1627c178471157d6fd33ba57088d197f8134987ebf7500631ea1a084b67645548935c0b511005fb3d";
+    version = "0.5.0";
+    sha512.run = "be0d54f1a33a615e9b2b1aa2d949ce170755bf28e13f2457fd430b8cb039fb33f980b1002938772a1b95f13bc08bd51132eef5d64200721c9a62803506f12e36";
   };
   dhua = {
     revision = 79618;
@@ -17372,15 +17731,6 @@
   digestif.binfiles = [
     "digestif"
   ];
-  digiconfigs = {
-    revision = 79618;
-    shortdesc = "Writing \"configurations\"";
-    stripPrefix = 0;
-    sha512.doc = "20a1106ba8a6c9b16c1cbfe82d97f9d6883653f26d1eaf31ae09ee8f901355b1254862746f95aae483bd737e1fa61ae8a429afa47ca347ef29eb13e717b7d47d";
-    license = [ "lppl13c" ];
-    version = "0.5";
-    sha512.run = "75816cb14a52aa689093314982e9275d2717cb5f1df8fffbf18eb03e263aac8594d30042e0ac1efdf2225cf8cd682ceba14a4fcd87f24cfd04135e8a5d400dff";
-  };
   dijkstra = {
     revision = 78632;
     shortdesc = "Dijkstra algorithm for LaTeX";
@@ -17571,14 +17921,14 @@
     sha512.run = "d5e28c6c66f8f15b94a90fca7b4a7e44cf9c4dd35c7e91b27570a715973f04e6b093b700670323e1d94eed5f8d07e1a3255de50e8d2a58bfa4a0ca6681103a6c";
   };
   docext = {
-    revision = 79526;
-    shortdesc = "Extension for documenting the LaTeX source files";
+    revision = 81504;
+    shortdesc = "Extension for documenting LaTeX source files";
     stripPrefix = 0;
-    sha512.doc = "241e3bd80d8f2b5a8d8859d555b68535ef29b5d4f5fb38ced110524e74cbc4c3aff2b9408caa3eaa06c1b9f7bc2109b3ff7ae2e3d1997e4612fe0c3b2e543c2e";
-    sha512.source = "394bec8fa7c9ffd445c62ed62cb7c185567a3cc77a60818b320bf643f34439d3b73ba18808ff77eb919846b5bda514b27c8d2562850a625ebb84966bc2be6b60";
+    sha512.doc = "58218f08e31ed3d199e01a8d7bbb31faa2e8ebdbbc83f47be8b41766979c283aeec0575886927dfbecc84169aac94329bc6aa30476f97c2a8e529037d7f823da";
+    sha512.source = "fc383389360bc5a68b74a98c29253595528c36038784b15ebe19be133af0532d74d3046fb88c0b10ee81473cf25756bfa70a013343e3f61cd0a1acfae6eb459e";
     license = [ "lppl13c" ];
-    version = "0.2C";
-    sha512.run = "95dbb5d27f6f264f7921861065b7e1085b2ba5d53f7a198a3d483bb5952d1c64bf5ec1c5892ff7348e4d81ebebf07dfb510f4ae491ce715328fd510720c0402e";
+    version = "0.3B";
+    sha512.run = "339f669268f3a43933a9bdd195b8599b972044b1502ab2252082fad0994b7ecf372770ed5c4eaf498f50383a3a76cbb6513fe311087b9dd75e78409a3637aefa";
   };
   doclicense = {
     revision = 77682;
@@ -17594,14 +17944,14 @@
     sha512.run = "00351c0abd35b410c90782629a052602942279fbc9df4e4922b4dbced3050eab7cb96261acd5a464106ba613846f068b4a48e5f3f688bcb8f26a95533cb92653";
   };
   docmfp = {
-    revision = 79618;
+    revision = 81069;
     shortdesc = "Document non-LaTeX code";
     stripPrefix = 0;
-    sha512.doc = "caed8efa6b0b55135f4850de88442984eca2c1294d3858dc1af4bae5baafbd10f19f6166ec77e790c5ce693b53b986e67b07bb85f75ae584b9f69162c3ab623c";
-    sha512.source = "f99c0a79805369b58cfab635d3878d116f6ab6d771759e4a84c8cf303a9fa7559b177e22d58b2b5ccd755d2518169a19c2c508d034e18452682ec8bd39f193a1";
+    sha512.doc = "1f82e78f97a5b0989dcee9bdddcf211d775fe7370e74c939130400cfd7116d14f7c36ad4f06ba1818e2534961b0f16fa116465df2a18534ce6ea4d6e03f84c22";
+    sha512.source = "9bfc0abac38e39c9dfc871342f10c869ca4533fda0606af43d56bb2e0f2be83e7b72c388955863d60536829728db506f15b709fea95d6fb6c3f200a4f3bbcfd9";
     license = [ "lppl13c" ];
-    version = "1.2d";
-    sha512.run = "82a2750a735ab1c1bbf53cf5b6320dda4f501c1751a9264d994a6ae90c158f9cebb83a7a878abc5b212f9025ab2437de617b0b5f43d84d7f0ef6bd37aaee17e6";
+    version = "1.2e";
+    sha512.run = "e37ccd28f8a2338b05926186bdb5bdc867d9bea0603e3d0cee54e6390d55fe1b1c69c50644d90c63257a62bf110243af12f23109f9bc91e5959709d460016b2a";
   };
   docmute = {
     revision = 78101;
@@ -17613,8 +17963,17 @@
     version = "1.4";
     sha512.run = "900f0890393a8d951ee0a337682158a6ca1dd7fc7dde15fd08b0f8396f26e90e4e86b3d8b42af3584ff0cf7c012844aa13c2ba652a1bf7f35742631403057e02";
   };
+  docref = {
+    revision = 81360;
+    shortdesc = "Cross-references to labels and PDF bookmarks in external LaTeX documentation";
+    stripPrefix = 0;
+    sha512.doc = "1f5c884026bd55bd4e2ca4cd24439c0ffd42ad87f0452c5303a6a2c2dd3f6af2f9d9ed9077bbddf1c39072bc3803e925ba26c882b94cecd4b6b833e6d83e6a9c";
+    license = [ "lppl13c" ];
+    version = "0.3.1";
+    sha512.run = "7c38b55c4a16bcebd1197d326d81648488c86a748b07d41a3a33ba0564a1c5bb9baad73ba8fe34b85aef784d89be41e9b6b4d9a002d70aa204797db059d1d5c6";
+  };
   docshots = {
-    revision = 80556;
+    revision = 80645;
     shortdesc = "TeX samples next to their PDF snapshots";
     stripPrefix = 0;
     deps = [
@@ -17628,11 +17987,11 @@
       "pgf"
       "pgfopts"
     ];
-    sha512.doc = "13c295659935f49e85050990c50b5624b7eee2b28f2d88bee6390cc3b93f3f4188588e282155137a3c365e84e156fc9aae6006d825131a9c4ee2034b4123f698";
-    sha512.source = "440efcc57c5738e8fe010430b537a9c8ec15e4379bc743b06f99756040389bcff8060179b4f20b0bd20476ee3e8b2373d699944be01aaf6ce2f41e5227fe829b";
+    sha512.doc = "f64edcf97b735dc69297b2746f9d3895bb5ea9b8c67424d8dfc141944c5b10ed6dcd9c22f2bbf8fe574549f8a5790516875e48290fb34e8372b05a5106f47d58";
+    sha512.source = "ee2a42eb3018affd9f91d16b210da719ec91c5e34ebcf3595b61c49898ca72571342387f271926a8c09e613a1929ae2a74d2b34d5d11914def9270bc6893d649";
     license = [ "mit" ];
-    version = "0.5.1";
-    sha512.run = "b95644c4cbd4bf39efe043c4eafbb11950d7a314869a1e5230fa9498543489ae6caf383711758a9645154752eff56564f89dd4de6489d04767a7978d111bcc6a";
+    version = "0.5.2";
+    sha512.run = "15d9a8eae26d54eeef6745f6e4ec08cd5f4c3d9f210adc81fb5f8b0f6320200ba34844ecc72d6bda82859799c686d7a7640c25317d99787d405bc75250de879f";
   };
   docsurvey = {
     revision = 70729;
@@ -17721,6 +18080,18 @@
     ];
     version = "1.0.1";
     sha512.run = "1bad7de6564289f1019d4a5df4f818881eed436c53fef4ef6da916652d945d71d3cb4f53305d619dcfc0fccbef67bb1373a0a53c37430f4c7bb63fc044be594d";
+  };
+  doodle-icons = {
+    revision = 80880;
+    shortdesc = "Use doodle-icons through LaTeX commands";
+    stripPrefix = 0;
+    sha512.doc = "6fd618bbf406b82538a48eb3bd953b795fcac724eb25cb02dcff681c2098215e3054d70c39864f2310835cfeff8523060488067d67c251f02e6f09a10e167e4a";
+    license = [
+      "cc0"
+      "lppl13c"
+    ];
+    version = "0.1c";
+    sha512.run = "7599daa68df0aeb515a9c6b42b96921e570eadc976ec7d2ccb7e93e68622c481e8c1f22a1706488909527394db6d9977697ef32fc1803b6a0c56ef046a9f5a78";
   };
   dosepsbin = {
     revision = 29752;
@@ -17946,6 +18317,16 @@
     version = "1.5.0";
     sha512.run = "6be4d4ee6970956dd2f3b31d31ca0cfbad268e2f98ae64fd87a49de9ab26765447531121aa0edc157779f3f9c0dd76ab2ec3f747912f4204aab9e2e7181368f6";
   };
+  drawmgr = {
+    revision = 81173;
+    shortdesc = "Macros for centralized management of graphics scripts";
+    stripPrefix = 0;
+    sha512.doc = "1ebee4e94b7f37ae5ae65d73c2d24b80487259c7aecb569ffe61a9b3f47927971188667f62de5655995e4252fc5f658515e553533dc3f3352e3d51708ae91731";
+    sha512.source = "a6145bade5c967be59db65171e8e56595390a08c452e110a7dd94ed17d90860e1596ddd667810d74f27bb6ba59a831d97d2a8cc5099a81ded2fc797a896b60f2";
+    license = [ "lppl13c" ];
+    version = "0.4";
+    sha512.run = "f6fac2d011e448bdf6fdc06373b574b6222432bf51f38fd5bc0d7033b0cbc542505d5e90f03b657b9501c8fe64569019d866dd5474c674d0558d7ba9facd5abc";
+  };
   drawstack = {
     revision = 28582;
     shortdesc = "Draw execution stacks";
@@ -18043,13 +18424,13 @@
     sha512.run = "d7eaee590f111116db343cb5285fbf994a15707fdbba5d6c9c9e5f04f82bceff670df93b0e246e30f3281ac4848af9e4d7cfa4e1ea0d77246087656971d17474";
   };
   dtk-bibliography = {
-    revision = 80158;
+    revision = 81489;
     shortdesc = "Bibliography of Die TeXnische Komodie";
     stripPrefix = 0;
-    sha512.doc = "d709a38520cb73bf05a1ea1b053e6711eb3d46d2dfcdad4762d9cc26f89161eaa63ef359d6343431b80a09675824a48b6a93c438f28b79c033838ece85d56510";
+    sha512.doc = "6685ea20273a7fc9bbeab6fd9850f4d920d5b0bf5fa3f33450f19802579d8196fa0f6e580c1a00dc1337e48f25b1884263914a4eed34a8aa753521ccad438d94";
     license = [ "lppl13c" ];
-    version = "2026-03";
-    sha512.run = "83b1bddfa436796ee1de11ff654e3755e0ae517c4db560b189af925237f0fb36cc1ada2c06d66f71ddf5fb0e796a888a25808a8bf6e232df71c86a4da9e2424a";
+    version = "2026-04";
+    sha512.run = "4b9219788c8b5e5785f6c0a12bae2281c1d7c723b89ded0e2e3fc91c7c1a9b9f100af5732d5bc1ecfd14336b8b841c1a28d8eb9c565c99a54b57993a6fb60623";
   };
   dtl = {
     revision = 62387;
@@ -18651,14 +19032,14 @@
     sha512.run = "582f86d63318543ab785575ebc59be6ed2ce38fcb6c32d26f5eaf2a7e601ca76f8c4c66285187996d9840b1dde0dd8dd3b9de5801e6776b02d0e903de1d38d60";
   };
   ecnuthesis = {
-    revision = 79308;
+    revision = 81497;
     shortdesc = "LaTeX Thesis Template for East China Normal University (ECNU)";
     stripPrefix = 0;
-    sha512.doc = "dc2f92eab4209386d6ed7246be69ee1989142eeed89216a67ac4fad1192a9ba4ad4ce59bd465fbad083ec82a5d91472cea9dd2f73b17eb909365931b15dcbd4d";
-    sha512.source = "5544d6c50df99118cdd43d78f12da0df1e5077fc93cac8a4814a14ead9c9e35bf7f3f271fa2645020db84fc20394c6532d546a94496dc014ad600a4672ba6953";
+    sha512.doc = "7e37c95f93263603091297bdc3392f6ba2733540bbcaa9f7eff0373844fbdd72b3b1f2170f3cd805149bcf76ce00555f7d0dccc2c9b4f1d6062f5ae0968fc1e7";
+    sha512.source = "0fb9e73e4fcfd1962b55f9b5be899aa5b6ce40e627b1ab300a1d49501431de52a0b104e965cb0f4a13045bba49cb754b73d7f6a4e0b9b2d582d1f76416f542f5";
     license = [ "lppl13c" ];
-    version = "1.1";
-    sha512.run = "d2c32b1b2c362f2f11ced28d10067611293c606571a080938630b7ee5a342325e01c15e9f9cf5ffa287cae08903e46603fa49cdd9d3308ee54d481e12fbdba08";
+    version = "1.2";
+    sha512.run = "0c74dd9aa5e92bbd33ad7251fe643331bc77e33403dd0aaac097e7ad7b99480f212fe6897a81f59bbad77c2c907a3c8a6c5742807c9dda44860a7466108d9844";
   };
   eco = {
     revision = 29349;
@@ -18966,20 +19347,20 @@
     sha512.run = "4db2b191fdb73854bfe605efed30c4835a77180fc865eaf201f8405fccaf880e02ac9ef7802c2d215df8ad77d01fff611114c391a6c43190f95dc2b40cabd596";
   };
   electrumadf = {
-    revision = 79618;
+    revision = 81011;
     shortdesc = "Electrum ADF fonts collection";
     stripPrefix = 0;
     fontMaps = [
       "Map yes.map"
     ];
-    sha512.doc = "da812b7dd9b7d2f1b94403da4ccbac30bf51188e884641634b97c0155428901c29ee64b255cb0136ab2fa6a6389e1bcf23adfd4d691176b472b042fe117448e1";
-    sha512.source = "1d0f76dbc42a6dbf83c9fc57b24ff91ad44d3c289532eabf8a59421770d42145e18951d7ff26c657d85031970559eddb9aa7bcb716e874c14087f9398980b0df";
+    sha512.doc = "a4d6428f1a661c1d21d3be5c9428d412f8e934688b44917c1e54b4398cf5a7e44a0bd07808ce5a7060f9aa613fda266fa3e8a4fc566de833466bf343a280d951";
+    sha512.source = "e743f06c1238fd063fd4f09efab9d058a225718e1c9cf4071993de7dc97cecacd4b657a5db0dff939bd9e7764d7cde76c0ea9468f62896998a6896adead8a948";
     license = [
       "lppl13c"
       "gpl2Only"
     ];
     version = "1.1";
-    sha512.run = "40f13b53b99be9aa9e973beb34d303f588afa1b96be46741a09e6367436962d68b8fb61e697428866ed096dbe06b483c05f0f047be38313e992fa5e5e6e6895a";
+    sha512.run = "f417c0fb3de04db5a81b061ff581b447ac83799f4f8737fc5593996180219a1e743480dbdc243032461e4a577e4c0538c9c92d6750b19dc0da250c73b29434cf";
   };
   eledform = {
     revision = 38114;
@@ -19442,14 +19823,14 @@
     sha512.run = "68e47de3912143bd1a7263b493a30ba977a6b882080c1d72aa35b3d5416f4bc9a8f2de6ac0baf0cd584b106a38b57c4157b6342320dd23c0a607bc2f95284b97";
   };
   enumext = {
-    revision = 80493;
+    revision = 81546;
     shortdesc = "Enumerate exercise sheets";
     stripPrefix = 0;
-    sha512.doc = "acea70ecedc0bfa71892a7c991e7ed777cdc8871063015bf0223e2d05f94950791d64819c2ef7ab1b3fc99a6a4334a6b93c54e72a5135ec38eb9b16440a4c2a0";
-    sha512.source = "4f6266d2f69ba71eb72289205c58b12cee52347c41ba3ca5507c07c1f2571a12847d827bef56cabf3b1d6db1e0231b267f49dec3407cbb80b984d3f14d3c0ae4";
+    sha512.doc = "070b36a59af72d72dc1ed484035e152926b1356e693e956febc74e115bb70692fdd6ac1c63fdf945697c821834c58503a454901c926f312102cc59c4be3d79e6";
+    sha512.source = "b0557c357594cb085c7abae50a79c28e706b177a427a2c0cf6024fcbc0a6993c42c3e616474c3690109e3abe86f506e12def44b0758f3b6a1bf68b14d550dc0e";
     license = [ "lppl13c" ];
-    version = "2.3";
-    sha512.run = "b0b1fd8b907dd6c9844e156235bcb7da8b728938548900b912f647d6d19ddece359bd45a78627cacbe71c35d0693564634dfe5f9e54a7bc940b7c495579efaa1";
+    version = "2.8";
+    sha512.run = "c5b6f98195e97ec2b9cef5e7b550eb7a793afd2cedabf2d8960495074328fdfa5e03a63e0843c13bbe42ba7ca32526a66cfeb57bd34de5d1e6cdb24f536011aa";
   };
   enumitem = {
     revision = 79618;
@@ -19599,14 +19980,14 @@
     sha512.run = "8952dbb6f7c573028b1f9621cd9c947a264847e59e1ead9547d386d71c2c15ab5f9c26088568b023030645b02191c9b72d827a80706ca1570785876c6acac6f0";
   };
   epigraph = {
-    revision = 79461;
+    revision = 81276;
     shortdesc = "A package for typesetting epigraphs";
     stripPrefix = 0;
-    sha512.doc = "f608a970a522ee7e9295e1f548f0057a9a084e46e05e40cd645d343546773684145e36f819f2e2d5363a5083e68b66ca1f93789b1bac2861d9fa6a21ebdff1c1";
-    sha512.source = "2c2ccbfba6cca948f36566647dc1d364e6091a0c91a1223838bab9d35ad6a91dc8f1b1777e53408eb0825bb11954db5298a6770457faa1019b2e0e11da35e40b";
+    sha512.doc = "c19b3454b7b95424a5d9284c42a6ef31197ec5904f4355675fd813030094bb1cc5d29f2b4021ba626e6704cd41de73a3c3de5ed057e8159c81fd93fc0ef628e7";
+    sha512.source = "89bc9008d289bef962c086cc055f91c1af20b039de54c86557b93b61105b1a2d34259d2ed2600fe1b6f07e1dd5d4abaa4ae0d233008117c9be7ea59f389cfe48";
     license = [ "lppl13c" ];
-    version = "1.5e";
-    sha512.run = "a42663ee5c32b537f6f4be79608a2d2dfceb41a99eb22423591715b1d3bebf7a5c57ce8b527f743d00afc89903cd111f9f4569bbed5421529ba7fbc79627abb4";
+    version = "1.5h";
+    sha512.run = "186b939ff4882a5e03b330b9324a06bd8f03d8276573f91595fca66e00578c8f8cb2c87081faea182e2c32fd23e5276883da8ad8f2f88b5a0e8eff3ccc9b7ed5";
   };
   epigraph-keys = {
     revision = 75301;
@@ -19887,16 +20268,16 @@
     sha512.run = "7f36beb775b26be249bb721d934fa9911bde08db326218d40eb468dcc2449dcb5bd2d911d34bc67cac3d39c3742946d027ecee2af3535b891fcdc07b41bb12e7";
   };
   erewhon-math = {
-    revision = 80211;
+    revision = 80741;
     shortdesc = "Utopia based OpenType Math font";
     stripPrefix = 0;
-    sha512.doc = "738a40c9a05d87d224e109edafba26196045da3c67d9e5d49fd01087fe1443ac567b8c33a075fdf48ad9db73410eb3b3d434f0025c80110674b23b3dc4e92ed8";
+    sha512.doc = "3c13ffdb90b78a2d7aa60036a2d8b99c01db7316d8aa17b9b1a89db226ec4589fb1ad84cc2d8a633124569925ad7fae828ccfa24e7f5d32d72a9869798e28352";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "0.76";
-    sha512.run = "8a8a6ca4bd84312e17330f70d05397fe5a718bb044f66d90d052ec74c5b409bb9b0f2b8bd77bc28b5ec3bdeca86f44bef0cf0e1061776e01d744bbd747883d4d";
+    version = "0.77";
+    sha512.run = "49773cb6c77f3f0fc6a80bee5144ed8d37deeb93fed2ec684343569423cf2ac5b59feeb5e43573727e7359fc41e208d71b3149736f653ea185d3bec13ef07341";
   };
   errata = {
     revision = 42428;
@@ -20186,14 +20567,14 @@
     sha512.run = "cfd68ea1bf09746151f67526768ae7b6ffbd9d0009b58d6eed18de816ab9c3e52cd8530df5cfa597d78a372607f493d094159105cbe091f6855c0e56091832c7";
   };
   etoc = {
-    revision = 78908;
+    revision = 81090;
     shortdesc = "Completely customisable TOCs";
     stripPrefix = 0;
-    sha512.doc = "4577c14a315af2bf48cc1c27f124d2a519ed96e11b3bca9d2c9b545b898724af5b3f1c55a11cbe0324027980d335ad8cb7faf59bed788551c07d5ef47272f695";
-    sha512.source = "e7830c3a6f37dadbedf6896952940e7b1efb4368fbe8df038190ae02894436a4a2d69c7a674106c2fdb28fa6388d83aff6360012f614a486c75dd02027efab9b";
+    sha512.doc = "60f2a930529629e20a7b394276742ac576d58968ad8677dd8cfaa6647a6472eef8729d469fabf40975c463f56b8f426c956937b0d3b1ae9748562e0e1254bcaf";
+    sha512.source = "71c9ae1e4cfa58c6f8b53325ca23a111aed063acbc5820ce25221ccb404c6f2df793206c409467ef9e9b37c61b6ceb34da4e3bff683f30a661368a8bfd0e6d87";
     license = [ "lppl13c" ];
-    version = "1.2e";
-    sha512.run = "bd2a76fdbc5ba78b468633f2d32ebc835a9d9fa62d3b5144f8f86dc898e809603874e35acb2209f6b719134ac6729167d75ac4f331020bbd98ae2a5817500358";
+    version = "1.2f";
+    sha512.run = "8e341b2de775ac15e36a07e18be5a29310b93055ac5e66f2039c71576c568df47c951518f1f7b3329fd0d64ef747c6a701aedf5dd749788599ec47ff5454fab6";
   };
   etoolbox = {
     revision = 77682;
@@ -20291,16 +20672,16 @@
     sha512.run = "38937034e9ca8ecdd3a7ec7637964d3af0a9424e0d2f960aecc47599573dad19fea2b601c931c538b91df8135efa4d47b84bfd2e960e805dc4870d08b36cca18";
   };
   euler-math = {
-    revision = 77952;
+    revision = 80740;
     shortdesc = "OpenType version of Hermann Zapf's Euler maths font";
     stripPrefix = 0;
-    sha512.doc = "cb889660b4671ffc467c50e60d9f63dad22988e150e2745012cc65b5dcd9457cc12cd5aafd6ff74ba75ad7908fe7a300b370bacafa8d197b446b970b80f34d50";
+    sha512.doc = "96a7eaa62e92b4ffeed28a1ebcb710023509a8c01a7738af7c9fe8ad2c751e460af6a664a29e165871fbf5a3a9b226e4748360f47c52a0641109173936d4eb91";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "0.75";
-    sha512.run = "aa2696c124a5c79b3a95843d81800a742e0fe021ec5c63f3e4089ca2fd7182b2b5ba0c61bff981ac37642581d20e4dcb0f14c1b76a3dc08183eb530e303c034e";
+    version = "0.77";
+    sha512.run = "43cf10e512e09f70e056b96a6b5e95f71fc3945ab5247dbf134315e2b5f10146dd8e7bdd6674b639938e4fa7c5f2f57bdf609d4a90333dcb98af29dccb027d3e";
   };
   eulerpx = {
     revision = 63967;
@@ -20702,9 +21083,9 @@
     sha512.run = "c5b881e53d581919ab673327fdc62a19280a598b78411c37ed6d62d1510d232dac52f1b6ed79857afddb35c20c6c8373f5ba2125f6fc386cf3a2fb6ec1837a22";
   };
   expltools = {
-    revision = 80366;
+    revision = 81246;
     shortdesc = "Development tools for expl3 programmers";
-    sha512.doc = "34ef2006312e176c376ef05f092af178ab3ce0f7ea3be5ffd7caa4f2485f5e0e829fbc7026d678c4eebba35cffac297dcfb2adbbf6257fd8f8e7a69c01179a3c";
+    sha512.doc = "43729007bf8255ee7f5b3779d351f92c601b2f7c039f70f0871d967390f3002626ef6877c214207eacd6d96f13f9f2179876a82164619df45da218da1eaf6740";
     scriptExts = [
       "lua"
     ];
@@ -20712,7 +21093,7 @@
       "lppl13c"
       "gpl2Plus"
     ];
-    sha512.run = "cb21f0521c0df00859c857ddb9313d42b2e3a46d3f5085a12485315e224cbd99fc6b6d8bb4e5b5f199afa165a8a3f469e9036f63e55783a92b82d8ff76b5ed78";
+    sha512.run = "f2c8cd688b70621f7cdb9a1a3d4a64117b07a2d5bedc18005f2c0afb9d49f2dcf480075b986b10ea8688edfe3642ed7e10f700926e021bf9c3fd5871ff901965";
   };
   expltools.binfiles = [
     "explcheck"
@@ -20728,12 +21109,12 @@
     sha512.run = "6a9176cb8715026aa372d9f544c4b8415b0774169d6a40ce717e2898f2252f86012c3414dba96145ce791d9d7b0450c5c431f92ad1e9e270dc81fc4a2ab27d0d";
   };
   expose-expl3-dunkerque-2019 = {
-    revision = 76924;
+    revision = 80936;
     shortdesc = "Using expl3 to implement some numerical algorithms";
     stripPrefix = 0;
-    sha512.doc = "c4738ceb1c279bf55b513add8f08b115f8558e0503cac823f23287e124db6ed120ad6af4df105fc722258b49715caa0ea9bf82f391c0a1f7418677d3efdafda6";
+    sha512.doc = "87a550e816fcde0e3d61355c51a090eb890deea20fe61e8d55bed3a27c4c650fd1496e69b336c8028011ddafad5fba987bec59d69479d661f413c01e217820a0";
     license = [ "lppl13c" ];
-    version = "1.2";
+    version = "1.4";
   };
   expressg = {
     revision = 79618;
@@ -20848,6 +21229,15 @@
     version = "1.0";
     sha512.run = "d7eb6edf553a680ac36ca09dc9bf76457de370375f07e8a98440057bafc5bff09cdd95f5016402c3c0ac1f771b3da5e27fe1be46905e707467d0f3396420632a";
   };
+  factpin = {
+    revision = 81572;
+    shortdesc = "Pin constants computed in analysis code into a LaTeX manuscript";
+    stripPrefix = 0;
+    sha512.doc = "f66abd1bdb85c6975926859519efe51513a7e756ff298126ee92e70d2b2343e9bee2d9183dbe88d59e857caf1dc3d36aa41b7c829f12c59dfdb2b66d57468511";
+    license = [ "mit" ];
+    version = "0.3.0";
+    sha512.run = "ba9b9b55bf954bdd6447b2af1702630462b9d0916178d708b8c84e910949247fce1edcf69e0fb56a2e21e471c8f5f150c5549e3b8cee3c615b39d1b4ccf23920";
+  };
   factura = {
     revision = 61697;
     shortdesc = "Typeset and calculate invoices according to Venezuelan law";
@@ -20907,14 +21297,18 @@
     sha512.run = "81bb894da5543cb51f00a13aafd086c67a4c7fdebf5a24c38ad3e3ef7b799f37d38a72f96cf4a337f806f23c6980677e4e6144a0a9c00683d935a819332f8a69";
   };
   familytree = {
-    revision = 63739;
+    revision = 80749;
     shortdesc = "Draw family trees";
     stripPrefix = 0;
-    sha512.doc = "55f035425d11f070870cdd8ccd555447861823754a91b0a31f54403013a6427197b3ea893fa7e75e63577635a5896288f29ef052c9431aff3f1a9c2038ccdb1a";
-    sha512.source = "b6f8e0cfa54b13a95b4ab39e8a249d50f5d09fd325ed8acde8b7fca736d6aa05432fe3a40554f3c289a678c1349db542c6f321e8a35f5bd486ce6b0675450911";
+    deps = [
+      "l3packages"
+      "relsize"
+    ];
+    sha512.doc = "9ddfbf27678cadb7c2ca1853c1d4fa685331aee3b1772de0e8029073b75673ccd1d043a815803b3a8f43874382addf5732efb0989ae17444db45d6f4db6ef9ff";
+    sha512.source = "26dbbb932fda1b00edeca81bbfcb9a46249dbab875f2197d986d3571c39c8838105e38e6d487f9613066d496e7d0bb3346f039a9016266be0cbbbba0041c2eac";
     license = [ "gpl2Plus" ];
-    version = "3.1";
-    sha512.run = "2f3cbff39c42d0d6414b372c165bbbf3a4dbafa28bf16ca47a89445066480317caedc9b371f9deb348ba986de2c14b71b1820aa731e74d72a4b0b39a413bf9a5";
+    version = "3.2";
+    sha512.run = "2ade40396d2e639c266e735cb3fcb29ad713bce7e4c0fe168a36da6248fb2be52ccad0726eb94a167d854d07082d39dfbfec5cab82ae97bc3b542fc006667795";
   };
   fancybox = {
     revision = 77682;
@@ -20994,13 +21388,13 @@
     sha512.run = "ff4e6c9ce631a631c4b96b138d989fef1bb0415181db7b617ebbe21493508abd7a73073234e125705f59381388e062be0e8245ee46d0452f3cd1273f6d1ec00d";
   };
   fancyqr = {
-    revision = 80011;
-    shortdesc = "Fancy QR-Codes with TikZ";
+    revision = 80719;
+    shortdesc = "Fancy QR-Codes with the qrcode package";
     stripPrefix = 0;
-    sha512.doc = "b40322d4f3e5e22c969c676bfdc766a39d316335006f10839afc9818b9ef2cc3d6104b3fd3f831f2dfcb7bfb7fdeb0bc8c79dd57e12f50125dbbf6c492312107";
+    sha512.doc = "55900769e93e8e480da298a130fe29c9a6de5cebb7459a256ee2a8463531b6d453d4ed8ad4ca305520e5ea2e6e2159c3aaffbef33a4fff159f47711fe4ce3729";
     license = [ "lppl13c" ];
-    version = "2.4";
-    sha512.run = "178e8a1fe08cdb2aaa0c9946abfb2d3603b55549f8a0d70eaa740b4ff0ad6876b46f582879240f9c1eb387180cb0bdf1bf98786e030bbacdc3e1bd758936aec2";
+    version = "2.5";
+    sha512.run = "b48e36411eed83a473fe0125320d113c7605068a04d3691fcb88b7bb77ee7c87bc6cf25272b1f4692993c259b8c75c90dbc5253d0421db934f9728dd2bff8dce";
   };
   fancyref = {
     revision = 77682;
@@ -21042,22 +21436,37 @@
     sha512.run = "b24e747d4ad811002cf742f6c74855a85b69745661de1cd1d4bcf41ec18ff62d34b39adf56393f79214a1cd4e54f72c54796b00d573e29414825b8c1a3cff317";
   };
   fancyvrb = {
-    revision = 79962;
+    revision = 81380;
     shortdesc = "Sophisticated verbatim text";
     stripPrefix = 0;
-    sha512.doc = "b49fe413d46d615c68f9d8d6232e3b432b6d43a22d22612a2d93758afa4bf010ca9e90371d733cb66b4bf132d83461a06f78e7b4f4310708bebe53d811489a27";
+    sha512.doc = "fdbe230c63b23776df2dc6bb95281a9655c070427f80c48a579087adda126f7233f10e845a589c6ee9841cdd18f91513fb5f29ea3c66cd6c2e4a0fb585bfc90b";
     license = [ "lppl13c" ];
-    version = "4.7";
-    sha512.run = "ce3477324b29212e55d0575c53384b3a7ccb47569102d1bab5725d73cc3c3d268df3f3cbc015dc4bffa6d4a7178717ecb08ed7d5af6decd4f099476cd102d796";
+    version = "5.0";
+    sha512.run = "ebaa3d4799d42c0f5ba024fe11fe87cbc1aa79a20b2659b7b0036995061e6bbb5df618b903e9e6f4c902ee14b2ed99f2b6093416b0bb3969cf44fa2b9cffe170";
   };
   fandol = {
-    revision = 37889;
+    revision = 81295;
     shortdesc = "Four basic fonts for Chinese typesetting";
     stripPrefix = 0;
-    sha512.doc = "d74e78a1c863d3865ec4b21a4c762bf6e2c30a8656fe0ec830d1e56b9fcb48861f316ccf8d8641e7c674e25f1ac2292d10ff2127315275347096ad325828d7e5";
-    license = [ "gpl1Only" ];
-    version = "0.3";
-    sha512.run = "309b19d6bff9d3e009610d698a73ba191da70cabd57157f274dfca7583a9e9b31fc30ea52b2b2ab3386be7290a680f8eb47dc92381c3da8251b01d8c6a65c3ff";
+    sha512.doc = "44e2657e507771a9a609b59444212ca6ef405ac395ff8015b197ae3f583c7e8d83e1f672d67c586393286b01244296712c7cbb3e16ce70641f4921964b4c5e24";
+    license = [
+      "gpl3Plus"
+      "fontException"
+    ];
+    version = "0.4";
+    sha512.run = "400285c3593be1d280167d53a42e5d0cce24413943debfffc352b14757e4ec885a3ef10ab76c80f810f90a390b3753334a94cd8616bc9f0dc653d4e48dd23e28";
+  };
+  fandol-braille = {
+    revision = 81238;
+    shortdesc = "Two fonts that support the Braille range in Unicode";
+    stripPrefix = 0;
+    sha512.doc = "368c5364ee0f8e04517e4878bb05d3108cf96d06f1b0ce51d9b2c9f220d6e0a73137c469fa07d67af8eaf9e499fdfdbb831c8b6438dffb7e355f5a0877d6aeb8";
+    license = [
+      "gpl3Plus"
+      "fontException"
+    ];
+    version = "0.4";
+    sha512.run = "9ec613eb6ed0be1385b1182e978e917ee3531a5d0e99b4f2fc7273a3d4866aa6aa0deb591d61dd6724976bcbdbd785941d23fbe67f173c3f5a38a860386ff85b";
   };
   fantasquesansmono-otf = {
     revision = 80161;
@@ -21202,13 +21611,13 @@
     sha512.run = "af441e9c0d9770564351e106820d08a0e393498d78aee4d5d18e6173948d71a4e31717496e6bb8481dd7af249b98aaea48ab56cf2c5bea706b4fe4d4f220dded";
   };
   fddiagram = {
-    revision = 80415;
+    revision = 80702;
     shortdesc = "Automatic Functional Dependency diagrams from a plain-text list";
     stripPrefix = 0;
-    sha512.doc = "e3fd526aea1455f02a64014d305346a76c9c025ce854e39cd029902dec79392af16a083435a2e5b12bea0cb679f30dae54038dee921a42b958760987d881380d";
+    sha512.doc = "648023137e831a3579c1a685aafaf0893bbb15f5928ab278eefef06555bf71f0e9034a1978c5c71e40e7f7e8044937fb816a538d0d6bd928cd4b94023d12a19f";
     license = [ "lppl13c" ];
-    version = "0.3";
-    sha512.run = "ddc526230c663cfea74d3c19b4126481ad687d69520379ca9b7134013d238a0f0fb5bf487a7034294a22d430bc3019371d1654d9c1d54bf66f2f585f0209600a";
+    version = "0.4";
+    sha512.run = "81719705afa630365e5cbdce19f85c41822ead29c680d2f776c2084dc35f4745a4fcfa6d690e123328039e352a5c55bbd9de66c388343fa13072d57c23a53a5c";
   };
   fdsymbol = {
     revision = 77682;
@@ -21391,14 +21800,14 @@
     sha512.run = "33990faa94383078c3fbe5a2cb5b9f9079d45249510707336763122e86c71e0372651040f18119041703c361a09a172f9b3f1ced9e082b960e3d116e3b68cf41";
   };
   fhj-script = {
-    revision = 80509;
+    revision = 81364;
     shortdesc = "Classes and packages for formatting documents for FH JOANNEUM";
     stripPrefix = 0;
-    sha512.doc = "30fd356e6411d8d2a25c5d209ec5784e3d3c4d86642b6e2127607035b14ad48f154d6d6d2fc7e0f5d315b40749ec3ba903a0e9f693f7f3baba8cca4ccb09ae3b";
-    sha512.source = "177505c9f3d239823f14a86aa5953a6b67b8057af9b00dd9b132b50e01bc9aada50919c4780e20c14c1fd688dbd47f6e9ecbfbe38966e0c504a8295a0d21b776";
+    sha512.doc = "c45f2dfacc7ea0aa5dbdd3431ef07ab2d0c2a69161f1706e881fccbcf4f05cfb6dff5e8eb2067545d6de9f649dbcf8942b847cf288d43c9214dbf7b5ce1f3d74";
+    sha512.source = "d1ebd34157c066e412da10300945b7506afbcbeaa64adac2b8dfce4a7bee42e16a3283120e3ba4cd4e706ece7217927013d0455db6431fc06660225b5331d7dc";
     license = [ "lppl13c" ];
-    version = "4.3d";
-    sha512.run = "cb37d05962b8158e67e945424086118cabb9e2fcb5ab613ab4ef3f9afa693f425d7cfa384ed32adb7735d88fdbac61307858761a047bf55e9949ab6c765d7a29";
+    version = "4.3f";
+    sha512.run = "182f3f8d867b69a130cbd81ec170ddf02e376b050a37e320c63c23a6237c3900b40f9366efa283033fca90226ace7f8065b595ca8a10dfb2441a46e533972e34";
   };
   fifinddo-info = {
     revision = 79618;
@@ -21448,13 +21857,13 @@
     sha512.run = "1632b372b06d8ef3cc363d6b05e70b8a493f357fb947ca1b8fbb7752d7ffc4ec09904e747a3e9b91b61e5d094c96eee954d533d1b286b372aa57244ec2abc63d";
   };
   figchild = {
-    revision = 79216;
+    revision = 81041;
     shortdesc = "Pictures for creating children's activities";
     stripPrefix = 0;
-    sha512.doc = "81f50b28689a5bb93212be438bfeb4638e3e1688a1989fe113d04907e5b0f3c0e8b528104ed3e10ab9d547339bb31170dc2c7da992600beeabb751eb72654a92";
+    sha512.doc = "fba3b5e4e497de6fef4b5e478d2c085e66c720446a2c0aab22dc6330421fb16ec7bf9aa2f0a9c4fc6c2e7357416d19f44703493969112b32009b0444c42d139c";
     license = [ "lppl13c" ];
-    version = "3.1.2";
-    sha512.run = "461576a49b81c733b427527da8280222055072993f1d47064c79f14f886f99a23fa145b59c42e4b6a2a3f15bba0f8e58767b92e86c6a9f3866b990a8a1e73282";
+    version = "3.1.3";
+    sha512.run = "659a504fe09525a6a764e5406fd18267f454a75f0901286979d6150c1927207334b4c76f78768015992aeb419e8f47d1f6a28413189e6ad0371c76c76b7d0903";
   };
   figflow = {
     revision = 21462;
@@ -21653,14 +22062,14 @@
     license = [ "publicDomain" ];
   };
   firstaid = {
-    revision = 79234;
+    revision = 80868;
     catalogue = "latex-firstaid";
     shortdesc = "First aid for external LaTeX files and packages that need updating";
     stripPrefix = 0;
-    sha512.doc = "6bbcde5f3575e388f51237aee91e280a562f41fb7f7b030b4e5512280db0316184f58bace5a5fb9ad5059009aef82c7ddd189114aaebc5f50b8dfe3980c05ac1";
-    sha512.source = "fcaf5d6c5d8e24aa28621a8f905fd9e69996087c3baadcc1d4d3b274c9c26eb754d5eb6a001cf8ee81bc3ec6158f4b0ed093eac4bfeb9106296fbd4d1f35b36f";
+    sha512.doc = "983b21ee665184b609e286d4579447294c11edda0e3643236f94a6f47510789a441d57b5e609497f1f84609bfdf332ac7b3ff6d6a4473f2b084e18f01987441f";
+    sha512.source = "d936fdf5dd705d964797538b152f5b117a8b4d04da857a1d40a60b90fb0bad9727138933b165f8e58f579a04fecc2d41c9cb023d1834593721c98848131b112d";
     license = [ "lppl13c" ];
-    sha512.run = "64baa443979a09b6c5eb7a27c53ed040cd04f146edb2af7f037d9d4ef7d98eb637cbc85f59eaac149bb5f1d2cc4bbf9426f47c93add55f6aa41a104e669c8af8";
+    sha512.run = "b727c91002b5fc3c458f7594a18ed8ccea9bdf5b1096205795484f3353a180942858d4bd465d7799811b8dacc248fcdb225e7f25eca20ef4694efd13e7f9eb33";
   };
   firstindexletter = {
     revision = 79458;
@@ -21982,6 +22391,18 @@
     version = "1.0";
     sha512.run = "3554c3cd560d5203b650bd32fa39aa4372f935bcbc757d1ff93fbde3fcf1a395bac4676e7029ec58fd79ce0089595858707880e35fdc98a65615fa27a555ea3e";
   };
+  florilegium = {
+    revision = 81490;
+    shortdesc = "Procedurally generated page margins of plants, shells and tracery";
+    stripPrefix = 0;
+    sha512.doc = "460ea45d435a1eb751bd275309f95830e3ed13c7e949c2d181a4546666b73054028869b90f4bbe836c10a5b5c40669749f70c5c430fce5311051b191799dd5df";
+    license = [
+      "mit"
+      "lppl13c"
+    ];
+    version = "2.2.0";
+    sha512.run = "a5af7ed83d261e60f2dfd1cf25635d27ff76ec84dc341f966039722903e2a68eaab78d9b65ff4b12b5f036dfa39b07579de384bb0bdd4d3fcfc9aa57161ad8e6";
+  };
   flowchart = {
     revision = 36572;
     shortdesc = "Shapes for drawing flowcharts, using TikZ";
@@ -22022,14 +22443,14 @@
     sha512.run = "ee0d3ecf139a2f30727b0e5723ba2876b042d3c19cb3ffd7000b506c4d3a4d9f72ede33661b753dd3f96e779fa6118bf627bec9e2d5796fa9e7eadcd802e3df9";
   };
   fmtcount = {
-    revision = 77682;
+    revision = 81089;
     shortdesc = "Display the value of a LaTeX counter in a variety of formats";
     stripPrefix = 0;
-    sha512.doc = "05752f37111971b768f7e967f63d01b394cf169f629b9e05e5495280ef0e25d7a435383960c7af4d94ced24f3e3f6205ca3f6a468a08c7b5f92f8bc67d7482f9";
-    sha512.source = "5304f88e109e152b7f7130d94c62da07ea13ded345f4df19285adcb977011378fedc85beaaadabe731a3cda50bbc3ac68007b51d39ec6d22a398ac92df368828";
+    sha512.doc = "cdc2536a8353f0b689b4d3079ea7d809da138b38ea822e74fe6ed358ccd292ac3e57e44e3155a05a47b9cc21c4fd0bf43f46cb87b0457ea4c160b96b952f29a3";
+    sha512.source = "2dcc54e68e58307583632ca7e0b7f8c98c27b0810e56c4e90272ce6db28d8958e56b5d51c74ae91e497777151e2ef34fccddbf89153dcb7d64d3ff9ecacd9de1";
     license = [ "lppl13c" ];
-    version = "3.12";
-    sha512.run = "1e0caa85414f9d857531da65de2edeb47d9a45f5889a7692330e86cacaae1e697cf04b8a70fef2698c3260a376b516599ebe8c812860208565c2870407e9f33a";
+    version = "3.13";
+    sha512.run = "38c4f3db291f9b1a6b3b8bfaa6258a8c6836c069869779ce09201ea50df91089ed29962de587e2af17403f446265e21650734171e4bdc8590b783a200e87b304";
   };
   fn2end = {
     revision = 15878;
@@ -22142,6 +22563,24 @@
     version = "1.2";
     sha512.run = "88bd7239cc37cc4429be37de0e68ffd6291844bb81f34a3e9e8c0dab14641d66b6d3990e44d58e5322d2cbac8da27901fe7dbb3b64a59be577ec0f94a036bafa";
   };
+  folarrow = {
+    revision = 80660;
+    shortdesc = "Arrows with three strokes for the projection of a foliated bundle";
+    stripPrefix = 0;
+    fontMaps = [
+      "Map folarrow.map"
+    ];
+    sha512.doc = "7688a4c68ff5c13fef6557cef99881af6a4f6f1af048fb8f422acc543aeb6b44c2e3914ab2d94ff5bfe0de61cce5d2aec5bdca6acde75b32e7e0d0b8a39975eb";
+    license = [
+      "mit"
+      "ofl"
+      "lppl13c"
+      "gpl3Plus"
+      "fontException"
+    ];
+    version = "20261010.0";
+    sha512.run = "5da43c6cd0d1b3bb195ff6985cc6715a1c7c2e7b9c49dfbd0d5a9a9e833fb2bb3d9374a62358c6ce3167c8ff3d147ca556963cb2f7fa8d9d8b7ad4116831203c";
+  };
   foliono = {
     revision = 58877;
     shortdesc = "Use folio numbers to replace page numbers";
@@ -22247,14 +22686,17 @@
     sha512.run = "780c5218b0535198d2298e75a9134021c2b0131c69f5ed07c783f11cdb44c2ee5863a21db0e77bb5ba76e8c6e7cacb6b44e734ff8fbeada7cdcaee509196e9c3";
   };
   fontaxes = {
-    revision = 77682;
+    revision = 80942;
     shortdesc = "Additional font selection axes for LaTeX";
     stripPrefix = 0;
-    sha512.doc = "fa195f5bad5724c8eec68374b440b5f621bf08f96ff8ab36c00bebf51c4ce3b39f94e9e417e40b514c8c413082c59733ce887970c785519cf16e127301fee5dc";
-    sha512.source = "699a2beea46da73c0981646d372481b23b131c79e22e40ac199f173594e69bb38767267b936d87b1a4298bf6075021066e96e1e1d5016c98c6f08e04b22129fb";
+    deps = [
+      "figureversions"
+    ];
+    sha512.doc = "efcab8104c7a0e0cf1b900c32b93f79e03f72af37d6a22ea6d58645328b65d3bddd578f9e94531483917aedb9d0f3fbf5e170b00e6490dd839f47a12cee26baf";
+    sha512.source = "cc64a943c8614b926bb7026880f6f4b4d0f709ffde676d2b723f08583946ceebf8148a6ffd63eb4f8efb294a28f25626694cc9f131caa854771d16aa0914a9f9";
     license = [ "lppl13c" ];
     version = "2.0.2";
-    sha512.run = "54970390d95e0e510bfc25e258d28b31b61094c7f43b28a574372688041f0be02d5e9f5faba87f730949e07d6e8f40d26a772afb20266f4a366a3f198ac3ae8b";
+    sha512.run = "711914d142bc50c04cdb35294c8ba3d3802a337b436d97a6ab924a1e6b7e027d5307396320668b37e77df0491f0ab806326a1524d5c3c83ee8c0d0dc1eb356fb";
   };
   fontbook = {
     revision = 23608;
@@ -22372,13 +22814,13 @@
     sha512.run = "c8586fad30d340f19e013b542fb924e5346ed608bac655e2313e1172a10547455b17ec43982fcd20adc7e1b01cd1895ec80801c5a4e278cfc30fe2e6b21745fb";
   };
   fontscale = {
-    revision = 77912;
+    revision = 81286;
     shortdesc = "A flexible interface for setting font sizes";
     stripPrefix = 0;
-    sha512.doc = "2f04c186a4c6ddd9ee9861f5405299f6cf7c7afc7ef118fae970593d1399b4a4d1d368da3451326f471c829d6d2780c44be80833f32af04e5b397091ebd42915";
+    sha512.doc = "023784f335ef1e29a3f62802117048b14d427960d88673395b5e8ae96a19ee5466cb6a7e79f9fc6c0740fb61385a1a573188ed9c96800b8f02c6e572dbe19bc0";
     license = [ "lppl13c" ];
-    version = "5.0.0";
-    sha512.run = "9ee9c67807a2f2b51cbea7efe1c838ebf04c0768159729e6860d073086281ae14fd101fc45a8025b1e199ee1b32ece1358104c18edabb57fa88034cf6b9259d6";
+    version = "5.1.0";
+    sha512.run = "e7f227e5a264a4bb8e2bc446bffea914864bd7589fe94ec234bc3bc4f3c969fdebb9cd0831ec2af710a14f81217aeff11b8cd124ef230097263ab11f90b8dbbf";
   };
   fontscripts = {
     revision = 79461;
@@ -22428,14 +22870,14 @@
     sha512.run = "e3841905e4babb74d2cdb74653cdc424b0ce353c3f9f9f17426654e539445cb763865a7a341dab21966bd3a17cfbfb4ca237f1257882d2901610c88e15e1deeb";
   };
   fonttable = {
-    revision = 78793;
+    revision = 81067;
     shortdesc = "Print font tables from a LaTeX document";
     stripPrefix = 0;
-    sha512.doc = "82b1728ffb27f48d381a689e32740cfd97a1449226eced2a60393aa656e2665a0a668c64d925f9f4377324f7f4aa0a80daacf821c07ff4dde5992544d0ed7e18";
-    sha512.source = "eb9cadbdcb97a8154a54a516aad8f502f253024c1c1830b7931dd449f547982fc292bb3f698d92f6096e39e5eb425a24900c547838b700af651d75ad2426b439";
+    sha512.doc = "3c4391f0b639706f0e95b08bcd44e539bb5b1b9761d6a9c71565f7caa11a7c2e866d80d148afcf24cf11a8dd23617a4c44d7a80007f40563f61721c058e24285";
+    sha512.source = "b3b929a86bf8178c69580093382091359891bd8096b08ea82f441201aee62083ca0fd6b4cf419b2df8e08db6cf8f38432e08c4639dd055bd9e56599d23e6c0dd";
     license = [ "lppl13c" ];
-    version = "1.6e";
-    sha512.run = "5e71d67467d6a0bac8363fa42dfb664e1ec1d2f0bf14eaf89f9f6b9f2fb5c3273c881881ad8babc12941b61b35698e9e9a6df30f7301e872c4bbde2a31a9cf48";
+    version = "1.6f";
+    sha512.run = "414dc13f9a90d53a07cc23ed8ae5cce43c7e5ec2938ed0acbd8c9b1818f7a95340fc7ef235f1182247724156f943a327a5ee82bf8db82dd0fda37aa65019aa9a";
   };
   fontware = {
     revision = 77830;
@@ -22499,14 +22941,23 @@
     sha512.run = "c9ea6de4a14b221f302813db7ff85d65a32c6e2e32c22a9deeb4b3b04346271fc92b495d94ee0eeebac0f27710297269d05fad7277a1db2859ce8dcf1705f969";
   };
   footnotehyper = {
-    revision = 77682;
+    revision = 81104;
     shortdesc = "A hyperref aware footnote environment";
     stripPrefix = 0;
-    sha512.doc = "0ea37ca86ff7439f8bd5ccdf792295ee868084cb92ab91dee1b29cc06be1d0923e9a27f1a3456533fc8d5128eae8565c013b1e08b11f8738b1f4864190aeb313";
-    sha512.source = "c86cdad13de82ea5fadf6e4a634498b429788fc54ca373c1b2889702e3039c9faf3fa2f9d927c3ddfc1df4555b95610a4e8c59827709c886836fa41a20981b91";
+    sha512.doc = "699298ca3fd3135a5dc56911cce050f9759f4b3730c495468c498d834d2c6c406c692f6afb9bee77524a9e4644fbbba9a8826ff2c13b11e44b261e450b874e41";
+    sha512.source = "a83855b3e803e1e22de885eb9e4240856df459daff31a372c0a78d7bfe89fb13e6e72a25962f4054e519780f16fb9017a5493631ffe714f53b6ac15c19872b7f";
     license = [ "lppl13c" ];
-    version = "1.1f";
-    sha512.run = "52d20538e9c79d8420a392c0e9efda10b60849db1e927d8dea55b117a9da3b00ef3f0f54c77bb5218ba6a42801bc5f12f3a48a83f22a03befe15b19d7b64459e";
+    version = "2.0";
+    sha512.run = "5cfc7af14f31dec6ed05cf0388c56e1d20d40bb16854833bb9acd13e79ecfd8d5b26a92b22516448b97c7b3f805ca82edea101c8095e0f374bd1ec2dd34fb878";
+  };
+  footnotenosplit = {
+    revision = 81168;
+    shortdesc = "Suppress orphan footnote rules when footnotes are not allowed to split";
+    stripPrefix = 0;
+    sha512.doc = "34b481307e454605ff0d99d7064d6466234a8493e5a38dcf812ea8cfa526a8150b952c3f818154e97a406fff16192cd1fb384ed1bd45a17dd1a3fed5dbce7e8c";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "8aed191745e0608b9e103d31e960cd490eb97873d02f8e13a1a9f2465c48d7f0abed84c10f3e3bc60ccfb0679b798d77a3148bc10ef7c1e5f161f55ff65e7e95";
   };
   footnoterange = {
     revision = 77682;
@@ -22753,6 +23204,16 @@
     license = [ "lppl13c" ];
     version = "1.0";
     sha512.run = "b66df0a91a8605aaeef2452236b5169cd363689a40f4a35ab9006ac18c21d4ae2a070407f84beff7de0be246f2f1e55c8b06f234921c4d7153fea9a7f2df1679";
+  };
+  framecite = {
+    revision = 81210;
+    shortdesc = "Show the sources cited on a beamer slide in a small block on the same slide";
+    stripPrefix = 0;
+    sha512.doc = "86a7f0576b908a2a487f094305a642ef3f2114eeba695b356548c1989b5cf112f0aa7c7d61c34d84dfec0b7240b8fcdc423dc018157f53d68da08050420bf223";
+    sha512.source = "7886b71950a1b80a9b2d269d756b33da28df705077286786426d3208f27203735bb9db510231f8d47abf13102380a307a7f0a56dc03b54aa366866de80b872f8";
+    license = [ "lppl13c" ];
+    version = "0.8";
+    sha512.run = "2d6bed357047ccf88a8a20b3f89cd54029237d2b32a05b2e3dc711b989ff4727fe3b70c3185afa9c9ea0f46e11b49548598673ddb5b42610e8525b60ad090429";
   };
   framed = {
     revision = 77682;
@@ -23041,6 +23502,15 @@
     license = [ "free" ];
     sha512.run = "0c5a4f93935245719b34b97275f837dd3f5bd98b8457c725c4817b1ea4875635ce239318ae1d4ed34e4e545b6106f19ff47c2f63a9e48f98b83cab124d59292b";
   };
+  fxpicture = {
+    revision = 80644;
+    shortdesc = "Dashed, dotted and dash-dotted line styles for the picture environment";
+    stripPrefix = 0;
+    sha512.doc = "14d09b2381babf84bd6fff8e2293b9214acfdc395d3700b73e37bd052dedeadd6b8392883c890014c9bb2528c3927df3f37d94b7842cfffb70b77eb84855c8d8";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "571475125ba26a69a37846f39d8362bbef2908fcb225d23e5bbc58c8577f1d6f312d947d26070c65d0c2e793b362de4eecb04fd204b72446e0d6454b61f915b3";
+  };
   g-brief = {
     revision = 77050;
     shortdesc = "Letter document class";
@@ -23069,6 +23539,19 @@
     license = [ "lppl13c" ];
     version = "1.5";
     sha512.run = "bdb209816abfd218f67a22bdcafa9fa202fc9512e3a37ee90395caa49e4c8b3d0fdaf1eee64c844e0b09313418c838a1e8610df93f0e8d94b0dc90c556e7c773";
+  };
+  game-icons = {
+    revision = 80866;
+    shortdesc = "Use the game-icons.net icons and badges in LaTeX";
+    stripPrefix = 0;
+    sha512.doc = "23ebf686ee0078c143374f3a640666392ec407f55c9b5e9a32270190dd27dec1c51b8bdc7a4f4300b86b8bfad1642c074821e111daf0e933bcef68ffed0f4bdf";
+    license = [
+      "lppl13c"
+      "cc-by-30"
+      "cc0"
+    ];
+    version = "0.1a";
+    sha512.run = "ebb3d37fb59bb40bdafe3000e3fad49877bcc18f4c8af10037170b8d4fbc4b9db2583fa5853a288104107028b65b91fb765f47253f7d48c72c3b279386d229ff";
   };
   gamebook = {
     revision = 24714;
@@ -23198,7 +23681,7 @@
     sha512.run = "f82d96ea63af1f77da2a557a7fa0e5b400c2a6ce2ccdf02756e05c4f0a059ac384581723217f56970a68ad61929b537a5d4a9290af5679c91545333621db6883";
   };
   gbt7714 = {
-    revision = 80402;
+    revision = 81158;
     shortdesc = "A BibTeX implementation of China National Standard GB/T 7714";
     stripPrefix = 0;
     deps = [
@@ -23206,11 +23689,11 @@
       "natbib"
       "url"
     ];
-    sha512.doc = "7bf004cb3b39df71ad3eeff0bc26bc840920b3268d475c688b46ecd7097d00ca661dd52f21dc60d09746f519f26bf1c3cd16192aaafa1978f7c178083aa8bcef";
-    sha512.source = "898531308421b38cdd1920626e0978340ed066a4f878fbc9401381fa95869dcc2dba60b5caf45069d2de674df93b45b82e012f8777ec825790974e3f1f7a233b";
+    sha512.doc = "d50d70376453f5fda2d39b3e47801248d8b7f0baf514648ba2f6a9893065a8986dab71632091165ca1da9712c2570b88dcc52fbd969a304ec5dbc9bdd87332ec";
+    sha512.source = "b91b01993ed01a749e6a9a9c5575d99ebdccfbf0242d624ff9120a4c7db54afcd6ff4412de77e0da2798eb5e5fc0d9a535287f9ab67094a69f2f730799ff85d5";
     license = [ "lppl13c" ];
-    version = "3.1.1";
-    sha512.run = "29b149e53daef803de6bc5f3f90f37854a010158505b72ee140acbcb400282adb8ea6f12323d2a419568e29e25201f19e4cc2339c66c72cf701ab0227ce6b282";
+    version = "3.1.2";
+    sha512.run = "bd0f3d9997caf8d1098d1154943792d4387a6b7cf8eb3033dbc722bb7232f656f518a160554d99fa7334f848458e7cabae4dc25f3f677294115bfc73c4a19cf9";
   };
   gbt9704 = {
     revision = 79828;
@@ -23258,20 +23741,21 @@
     sha512.run = "faebc75a894b7ab58064488dc0b166095bcdf82937d61643fd9e8d38c1ccb586355d5bac55ea4dd6b4cd039847a2908db4f1a2e9c70776afe39619fc26b12ad9";
   };
   geist-font = {
-    revision = 80088;
-    shortdesc = "LaTeX support for the Geist and Geist Mono typefaces";
+    revision = 81030;
+    shortdesc = "LaTeX support for the Geist, Geist Mono and Geist Serif typefaces";
     stripPrefix = 0;
     fontMaps = [
       "Map Geist.map"
       "Map GeistMono.map"
+      "Map GeistSerif.map"
     ];
-    sha512.doc = "89642362b908ccb2c6f119031ee963524d690ee70769aa99f0ca491c8849dafa5bee4060ee1a4709095f3e73b60cdf5b32512fe482f09d3b82afaf7c89b00d26";
+    sha512.doc = "e24980fca75ef17dbb81642d771ee5a9436b3b22853438df6a63c22b57a3fe1f33c6a0ff656153de3c956bb8cd1e5979c80972ad0008f3643d78bdd260d84a07";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "1.0";
-    sha512.run = "e66a0240b7add3b5113c5f2104d3a1d27942ca4c42b8e2a22000fe8a3bf9c7141f3c9dab874f158c7bd29117099a01aa205760c71964f284f28437645432ae11";
+    version = "1.9.2";
+    sha512.run = "c591b85a2e8b8884ea4e4a0e6674a9e2ac7b6258d30cd46500014d9b39a30ea3e356c5762979c2f71c10f8285459234260b5cf0ab29c74cf34f65e239085ae66";
   };
   gelasio = {
     revision = 77682;
@@ -23400,18 +23884,18 @@
     sha512.run = "5a3a5c6e7b1aca09e602d0e0b76bcb59b53acb564e3b66ddbd45d2bdcda948c62dbfdd00f70fe670338d96d15273f9585143ea7595a543ae62ffbd2ada78212c";
   };
   geometry = {
-    revision = 78315;
+    revision = 81301;
     shortdesc = "Flexible and complete interface to document dimensions";
     stripPrefix = 0;
     deps = [
       "graphics"
       "iftex"
     ];
-    sha512.doc = "54a32f1b7850715b56b0c8f11a8bdd094bf3013bb6b11dd8067c16aff3327de603d89eee801849b6774297dff5d7b20439a746068ec775ce0ff236907c0d6827";
-    sha512.source = "d13e71c192730a761983c31e6f9c7dce395b7b666bd26ab0f527b9bf2785f486b13e097cde7b3a460dfc6ba83ba74d13d184537bc5934568785795ea3d48df24";
+    sha512.doc = "b8605333e9b19bcd1c006946444ae7b0921a2d02ee78e8e42a0f83e506d63fe878f2b48d00d9743c47630d1a948d1648d4ca2c3b084254f91134fe4cb41ec57d";
+    sha512.source = "99eabbb4a5749fa839ec561eb2c640d119cd239371a09cb09091c3bbb2e638ee2b30fde8d0e9f3fc636fbc267b5584fc65fa2b912013b675a427bf3bf2bf47b2";
     license = [ "lppl13c" ];
-    version = "6.0";
-    sha512.run = "1c7120b50db68c40ae22b9cbd138189474c9c6e000742b65654097c0d9838aa23d81be3414fb621a7515d083e2d92f6b4d68e0f3a96c2073d10bf756482b6812";
+    version = "6.3a";
+    sha512.run = "7d9738c04dd01584744ef3c66849bdeb857202bfccde3571d11a5c313262823acafdc7d144d3d7a8b2de492def6f4ff7ec9aa8957322849651d3e4f135d19c8a";
   };
   geradwp = {
     revision = 63134;
@@ -23503,14 +23987,14 @@
     sha512.run = "6a2e543d0997c52155807d0d2641af9714cb09531286a58bcb2d5fec0e70c694edb7d603a250281a641610d1c39495d5f93417da5cfea7a86da1fd53a98ef77f";
   };
   gettitlestring = {
-    revision = 79461;
+    revision = 81207;
     shortdesc = "Clean up title references";
     stripPrefix = 0;
-    sha512.doc = "c4d0d0a438af8a3bc499976d0c0b27f8e4eac506877685bd6aa2c173d934c469dbcb771d8c13951178de1c6ec8a9c3cebbb6b342c75ae5eed1105107d3af7c0c";
-    sha512.source = "e9e870850188b4685abce4534f3508b2f5233211deb8f9f8094581fbc9ef6f76c9d651842cda6ab9d68780a5854cd2feeb5e9b202e467a5a7d0b35d688e2a6d6";
+    sha512.doc = "61384b1c2f9b0e33e5ad2d53c06c23f616de969f03b66e4caee433da01afeece4c7b2b91b190ad79d89506880b73421ddd624bbfe4b78280202c255a9194231f";
+    sha512.source = "45cd569a285c3ab6589d962c500fdcad614c5ea01f961cb4c5180b3fd71f1d30c5c6a5dc9800b28d890cde2ebddd5ec9d439a371b9ba70749fc889a6cf572da2";
     license = [ "lppl13c" ];
-    version = "1.6";
-    sha512.run = "b61409ca66ce462be691d0a263e2ea161a8faeab8e6f63dcd2a5bfb8a73ac331795e82af8b8a36b74ba6560edfee2899661b8057ede71dcbc76460c85b272efb";
+    version = "1.6a";
+    sha512.run = "d74d33f5e21dfaa8c5445b6b49c7039da05298cfde8b3e66ec56f423d17aeee1cd8f3b266670331c9c5169848d3e28ac8b26d46e391923aa6b0b7f64de417afa";
   };
   gfdl = {
     revision = 75712;
@@ -24078,6 +24562,15 @@
     hasCatalogue = false;
     sha512.run = "c050808623d162ffbfba8742c9aee6c92555717eb3ed0a0cfb0e3cd6696c4f6d940aa494582011e6d0becc3c5572ddccac2598ac8d521b58a323768272f9125a";
   };
+  gmap-ufrgs = {
+    revision = 81322;
+    shortdesc = "LaTeX class for technical reports of GMAp/UFRGS, compliant with ABNT standards";
+    stripPrefix = 0;
+    sha512.doc = "0ff34596db0f79b2f7d2ab9ed8bf1704f0a7a84a87b48c3b6da98a9e23a39d2a644bcf8f79c78b5f67f909210e7866549271d8c1b9c124a02ab0e68370c4d951";
+    license = [ "lppl13c" ];
+    version = "0.1";
+    sha512.run = "b3430b89800005bd3d97706f9f819dd57f5aa2c804a6549ecb7374dd54c0967885e521f21cfe87082c9ccf8d3207eb86700f4fde3ab06ebfa5edbbad707d14ff";
+  };
   gmdoc = {
     revision = 79618;
     shortdesc = "Documentation of LaTeX packages";
@@ -24235,13 +24728,16 @@
     sha512.run = "7c7b9fe1ab28c6d568f44f04cfa2e97915d9f2679f8450b4f1729c5a6bec2fe83a38ba1c6b57f356f7b0cc21327f98074700a4ea16f0d061ecbbf6b6b9ba7429";
   };
   gradbars = {
-    revision = 80557;
+    revision = 80797;
     shortdesc = "Compact data graphics for LaTeX tables and inline text";
     stripPrefix = 0;
-    sha512.doc = "aae5690accb684f1b0c9c2dfad01ac77a732474e3ad282a4bba19cc3dedfebc0f078706f412e1e7e004b0f706dede9bfd1c5dd125ad380311821f6f6b0416e66";
-    license = [ "mit" ];
-    version = "0.0.4";
-    sha512.run = "2a6a5b3a3868a0644906254ec8a68af8212393729c6d655735da0114e75d7cbd19d51edc0f6d7f2285ef053fb92340bca780be9b4c77aedc6123039e420f6fb8";
+    sha512.doc = "4458254d09592db8c4639ddf9f8703f88281b877614cf45b17af134d21601fc22b36e6d1189b14f4a8288578765065c11ede8c845512fc68b379489b908a8862";
+    license = [
+      "mit"
+      "cc-by-40"
+    ];
+    version = "1.1.0";
+    sha512.run = "97c364175fcb9bbd5e9e78186e6d8ec9159ea2b00212f2bed40d90e14801797577810d4e70b90e7d78beb6928e2d2dc16a544b954aa567b0762d279119e6dd62";
   };
   gradient-text = {
     revision = 76924;
@@ -24337,7 +24833,7 @@
     sha512.run = "5d436be3da6fdbd7310be7bf854e3c9b14ec2d564ef35dd9f188ef702e915e8fc928dc410540a9b06ebed0ff1703e2bd91742e2c090efc7b949cd6ad0b517a33";
   };
   graphics = {
-    revision = 79234;
+    revision = 80868;
     catalogue = "latex-graphics";
     shortdesc = "The LaTeX standard graphics bundle";
     stripPrefix = 0;
@@ -24346,10 +24842,10 @@
       "graphics-cfg"
       "graphics-def"
     ];
-    sha512.doc = "8af396b51d073c000ef2b53d38d2b23b610297b2608c9d0a432b1a72abbe7684f45b10af8dbdb036e0162d27d51bfeaac3518ca8e8515b680e0db68224336f8c";
-    sha512.source = "97ac67859c9bb8e5f2b12f0b9acff095596df455ecc20a194fc3df8f504cdf9868dabb0677a444c21e3af3637ca4d75e6cc7f620e88c139a768df810992b0c51";
+    sha512.doc = "4be05f5b4067f6c0bc92f46c25b7a7b0bb7e0d587ff9bddbd1dd8a302888a0f3c749385bf9f9795de2c72db23be6258da6102c9dbeb45927232b4ad113b85490";
+    sha512.source = "f3afc6f48a3f37aa69669b58101e3bcbf8360c494e45346c3ddd7d21766fbdeeaffb5891b4d0e71e2ad1fae36290650a1e84da619ed362b90798dbe370a59d69";
     license = [ "lppl13c" ];
-    sha512.run = "1fce8c76d1cc65eb416c1b40bb8b872ec886384c1a42c02110756ff08d4c5909a3675cf1098499aa9e743eb2f4df18c6487bc0849208bf3ef9efc17dd27cb7ae";
+    sha512.run = "53c99e66f919de66df458f221f1e571c4cdd364dc8d9080affad641c1533cccaba05de924981b371a3436ca0bcc440db24cb65ae8cbadfc9c71280db94ca9d45";
   };
   graphics-cfg = {
     revision = 41448;
@@ -24405,14 +24901,23 @@
     version = "1.0";
     sha512.run = "aa10cb02b3e8ddc769f28de6978044b3377d8bdc853bbb8fe86381ee9c33f37ab4a4c35d20e9fc29a943d052e539c27e8fb9bab892238f2455789680db69332b";
   };
+  graphicxpdf = {
+    revision = 81606;
+    shortdesc = "Include PDF files with graphicx from the initial graphics state";
+    stripPrefix = 0;
+    sha512.doc = "913cd43e8bc38b82af028742517af6abb49f39aafb6c3ddb6c4909c259c926d5bfee1b3c5a4ac3f467b2ef022122020617b7397b1d176c0e9768a7d57b2393ba";
+    license = [ "lppl13c" ];
+    version = "0.2";
+    sha512.run = "24c80b93dfc08fbafc5c5bac34f8fa2a4cb26a7c6413ddd7f2feef10167c709c321e6d9619811f1868dbd6eaa68273be40e8f814450a21953f65878375869448";
+  };
   graphicxpsd = {
-    revision = 78362;
+    revision = 81503;
     shortdesc = "Adobe Photoshop Data format (PSD) support for graphicx package";
     stripPrefix = 0;
-    sha512.doc = "4978276fb90e6b157a00a991726e75a79701ad728703bf99f88227fc7f077ad36aaa80478c8a264030a4d80187c99d11a3a1c7849b2e99d009dbd9e444c97c64";
+    sha512.doc = "613129594959fb79ea5b538c32d970d956b95427bc72291e26a9bcfd65a5e60ad179627d78682a6f105e4d5a992d47c2938f33bb77c89b2a776859676737d744";
     license = [ "mit" ];
-    version = "2.0";
-    sha512.run = "03090ac9dd3ee9d701f9cca8a09b08436dd45f1c9177e6396367facea126f2f15b877b087542b676dbfb5452a8ee5b19e541e606f80e26f524d44f8b4ca61752";
+    version = "2.1";
+    sha512.run = "024fe9c47c1cad3ef26767b5ed075b2ae629c7ac12940477347dab5abe8d4aaf8378810e66149a06570402c49f65bd33c198f585b9662f3ecaa05a918ec3fe3c";
   };
   graphpaper = {
     revision = 63116;
@@ -24764,6 +25269,15 @@
     sha512.doc = "268a01f59660e5225c1c21539076e6239381294e6aaa31992032ff8e3d777cb7e4195247c92d9f22efbee498c8bac34cdb915e0a5b0f6cb2b5c0b72c15695d72";
     hasCatalogue = false;
   };
+  gyoudori = {
+    revision = 81428;
+    shortdesc = "Gyou-dori (line-based placement) of headings, display math and floats for Japanese typesetting";
+    stripPrefix = 0;
+    sha512.doc = "272ffa3494a04148e914dd87fac0b359a090d288cf58cb937d8dae26d48acbf6aa34d6e8242cffea0528db1ad461035c039fa840a2008f515ea1d5e4a5880731";
+    license = [ "mit" ];
+    version = "20261204.0";
+    sha512.run = "c5d77c5ff81a9287c793bd2d643c0cfdc734be06c2deca997d5a6df630993262e3f6e48593b051bff0a333c01bb4be582e953d4c8dfd479ec6f2ef355186704f";
+  };
   gzt = {
     revision = 74605;
     shortdesc = "Bundle of classes for \"La Gazette des Mathematiciens\"";
@@ -24826,12 +25340,15 @@
     sha512.run = "28397dc73ea20583bc56945f179d89cc948be7245d100a953675eccd14d28a54d4e16694142d2a840024561998ce425d81f23ee6ab47941e25b872a894d09240";
   };
   hagenberg-thesis = {
-    revision = 74272;
+    revision = 80755;
     shortdesc = "Collection of LaTeX classes, style files and example documents for academic manuscripts";
     stripPrefix = 0;
-    sha512.doc = "b2c7b02351ce77867f6f88f1d0e5b98e971de7453ff5f2663f47445d93c2e81e37ad2b057ce2d87b47aaf82184dfabb30a9163150bfa6a5af5e74177ffb88d8d";
-    license = [ "cc-by-40" ];
-    sha512.run = "40a83e69fdcbd0458127fc8a8f6884f6860d725a01cceaf64c36d317dafa9515fba604ab73ff84f64b1f974a9976f621e898e351f28c3224ca65bd128eb874a3";
+    sha512.doc = "674c9f656433abc70e4f1c9da8449e7950411a7fd5fc867b90b2ebf3feaeb059706fc16f84dd7cbd044064e2b12dcb6a0b70f0b01dcbf64e00ae4701002edd52";
+    license = [
+      "cc-by-40"
+      "cc-by-sa-40"
+    ];
+    sha512.run = "311fbbfdd20ba2f645d4836e4572b70983cf73434246702b1109cc4e4a1f6b040be0ea625b18e0595bbaefec0715764e9f3b438f78d585438e71b8f5ffe3b575";
   };
   halloweenmath = {
     revision = 77682;
@@ -24908,26 +25425,29 @@
     sha512.run = "4a8227707b6878ab010b595296dbc96f0b31489dfc0abf0116e00d6b0acf54e91bad1ec182169357e4a2e1f14ee27afcaa23bd35db1fed7e4e972e66eebee042";
   };
   hanging = {
-    revision = 79461;
-    shortdesc = "Hanging paragraphs";
+    revision = 81066;
+    shortdesc = "Paragraphs with a hanging indent";
     stripPrefix = 0;
-    sha512.doc = "60bcf157a2b556688ab4ef7202efad4c3ec50db65dd74ff3a9ca2a2be07d5adbc1762d8dfa2a0cdb9d0b4db8618f1116279c9de66f90e381fb1475ce00599baa";
-    sha512.source = "962802e3483f333180d5358290db9b6c5d9e7576ac1e2853247ec223a671374d15084fb70e4d92b18a61ac967ba32d024a4a75c4b4d5031157cbf32664e71677";
+    sha512.doc = "0a6518bbe5bcf891ae52238e85be7cdde89e101aa66fbc8c85d9a1743f0f3a485a2a622dd28c6d8df74f78fe3f6ad907865b7aebd569408dc334102480f78e79";
+    sha512.source = "3e1ecb571460723515dd65d984a52c5b6290ce0c7b26165e5e78b206eeb229d67d50ddf1872db6f0a19e05f74777b5599465fa7f676e6123e7013c43eadb1253";
     license = [ "lppl13c" ];
-    version = "1.2b";
-    sha512.run = "6b53a94c08ecb48a910b7ea947c28388a117626956f710c2b63f85ed64f229748b0721b04a86cb37f6ac9264f2fe12812d687d716f4da89012d8a212c9c83f75";
+    version = "1.2c";
+    sha512.run = "ff16ce54cb72b0147a6b8854ba197422421d04d9c803b3939129a59fc23cb3ff1638a1b3f735c4d330e805655e95ce5423908cf13f77296fdb284c772107677b";
   };
   hangulmath = {
-    revision = 80596;
+    revision = 80883;
     shortdesc = "Hangul jamo as mathematical symbols";
     stripPrefix = 0;
-    sha512.doc = "4f45d5377d5129e80e04ef4d19957e93bbe9c9916789e3eea75fd954ffec9f7ba0c2a8f450a6663b3b8c7bd6c83aecb5fee5a36737d70e9a5fac3c237d4971ee";
+    fontMaps = [
+      "Map hangulmath.map"
+    ];
+    sha512.doc = "d4d9fe4293003739f4fba89d8168a36686e5d5e0c2a2dd6827b8d3d62bc62a4b8e9e9488eb5866f760a9b9a9593abb4254d58b94b04c7a24cb262c2ff8de9a5c";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "0.5";
-    sha512.run = "caf1741a7ad19a2a7a76d6da6e55346048c077029b6c07b51c942d85892952fe36cbc60b01b2a3e09228241b3fe832d6983e2bc5bc59e0d125642ac3c92ddab9";
+    version = "0.9";
+    sha512.run = "e16784d2a2f1f118542e2638166176ac40e18176ce027ff9a8960eed3368faa77e747a1e9d8fba22e5312dbe73120348983f6a4408f016f37a80dd0f60e4b53f";
   };
   hanoi = {
     revision = 25019;
@@ -25084,13 +25604,13 @@
     sha512.run = "f19498f0f9a7ce349fab4291fef80ff2f2f9eb88c60edeb76174918955fab51f22a0d06b533112e594c0f4cfba23feab58c41fe75e1c4fa2fc4db7cd9f473d0e";
   };
   hawkdraw = {
-    revision = 80622;
+    revision = 81595;
     shortdesc = "Draw vector graphics using l3draw with a simple syntax";
     stripPrefix = 0;
-    sha512.doc = "50bfeb15f55d608667707992178c7e3e9affac75da83e322b98f64527660c3a47ec39e2f4e4b2dac61104825934bec3de93e8e9c1cf94fdcc87b42057c674743";
+    sha512.doc = "3a69aaa64e16433b1a8ddd6c89062788238fa29ab985540b3440a9569660d4afa9acf0f7f0f310d91fadd6d20ae403535738342af0a28c310fd0b39838cf683d";
     license = [ "lppl13c" ];
-    version = "0.10.0";
-    sha512.run = "6e589aebb5b997b5bc5302540982b4b8a0e733beed6d0389840da9243234c353d0fba90333d55041e55b2356f15acdd3c8b46a4f28518585d084c80186b23025";
+    version = "0.12.2";
+    sha512.run = "706fd9d7015caf0486ebcd5c6b63b56aa90474e8905f6085fb0a934111a0719b08191d918915c3e427a28dded17b1ea0ccf11ccf25a572a373a55c965fec6291";
   };
   hc = {
     revision = 15878;
@@ -25180,114 +25700,134 @@
     sha512.run = "9cd27826b7dde1ebd5830cdd17423f4092c9833c962be7e73b515de2e624a7853badde0c244dc26be6b7d3d9f9c3932fffc48bb4e86e06b90d6699dcebb0d497";
   };
   hep-acronym = {
-    revision = 79976;
-    shortdesc = "An acronym extension for glossaries";
+    revision = 81134;
+    shortdesc = "Acronyms based on glossaries-extra with sentence-aware capitalisation";
     stripPrefix = 0;
-    sha512.doc = "5b2643c49ff34a37cbd8ae727397611a7e11b7c4985500634d20035090b2e2cea422dec8f3393a85f7ee4ea4b41e5fcf37fe5876990758922c78d63baee12a47";
-    sha512.source = "76b60fd16ba3d6e04315719e9c1fcf4b662f281bea9cc6c43b1b20a7551d8a8283fe28bb67d603730e5abe89f46e34f22ac44ecb3bd340dfa76221356a8d955f";
+    sha512.doc = "83baa4cd1274823f4e6457d507fab261c8c61016bf87e3a8220f35a14434a489641c62587fdbd8bb1eff4c96eb8d2d7c049f9b9f9c3c2c73a5a1207adc27d1f3";
+    sha512.source = "288cf7548c064eb3587087a38c68d12d9476e9641d1f3a2e26d7f2f0e2227a7eb54761e68accbc7f143660d53f9df6b2baa3d940b5eaca45544f7dda126700bb";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "e74cd5d24207cf3c242a0e751b4a7a37ea93cf464178cfa75baa6610dd96d6b9870e902fdf3b5f89ae3e3789f460064e95a35f93f0b252185a23ba5cbacd3dfe";
+    version = "1.6";
+    sha512.run = "b539fefbe18caa35181e3d6f83a4eac5f795644c30389ed0bfefb9116c5a19fcbd44f55ece456531fad1a0a7ed5d1573851d5a446e13d96441ac20e424bd829a";
   };
   hep-bibliography = {
-    revision = 79976;
-    shortdesc = "An acronym extension for glossaries";
+    revision = 81134;
+    shortdesc = "BibLaTeX setup for high energy physics with INSPIRE fields";
     stripPrefix = 0;
-    sha512.doc = "0758251a8530c1534c40136a27e1cca111ddafe799aeddf00936511e62270891bfa59da97113a801eb67a8ef44398ebc693d2952ce0d8dfa2ff5423f45481419";
-    sha512.source = "1813f4f01d6ce38c1a7ad95c4dde46d53b66fcddcd940087584c7f03649ac3d2aa5488f1cd484350bbe2e56e4781f2a5d94866bb90bf6d49633a247996ae2a60";
+    sha512.doc = "2b18b804a3134787404b6db66a6b942d9eb4160e4ad31380097be7b1e35e2046408f7d1d12558e0674e4b422a13b2323f882ffc4b3329edf04612a5babbecf45";
+    sha512.source = "20bc18d382bd2a4d63f456ed12b664306ec0841e78a96ab652ca0f468c9cdf78b91225867aed8bc544d07e877112412db76dcc489cc92d3f05961fafded1ff6e";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "693f7bd5a116e099783c9e34cb02bf881c90e428027d65ad668ebe5926bfb64af1be8f52e524b6f1d7cca3b942dbe8eb95bbf633e11de99786b63cf4dd5e1bac";
+    version = "1.6";
+    sha512.run = "ef075d68cd3f9974a482aa507386931b4b1763044792b494700bac81792f263f340b8a293066a7fade760b38f8514b6009825364b3f16d57c5ac51713c123a70";
+  };
+  hep-cv = {
+    revision = 81132;
+    shortdesc = "Curricula vitae, cover letters and publication lists";
+    stripPrefix = 0;
+    sha512.doc = "0c17ec7635a8e0886496c1c2270a8bd0ac511dff82d5925253a2e931c4eb34fbe852f79cd30cb4af48cc1ec8efbb4633f2ba8b5a1dbc41bbfd4b475b0b9b6250";
+    sha512.source = "5c0bddcab669cc46aabdc1e2029b6d692d65a3ceb469b9ef6151bb00ac8c28bbe81e8278e87b29bc97c52c9e46aee2ea7413848bfffe04ff86d4f1a6a4c86890";
+    license = [ "lppl13c" ];
+    version = "1.6";
+    sha512.run = "010309354457ce1ff4e06669e78d3ab9db07a4cb036c8db1fcf9498d5b591e405baff52be1321e8e0c417ba3c5f3f51f7c34b1cc7cfa1f9ae5993a40366d56c9";
   };
   hep-float = {
-    revision = 79976;
-    shortdesc = "Convenience package for float placement";
+    revision = 81134;
+    shortdesc = "Float placement defaults and side-by-side figures, tables and panels";
     stripPrefix = 0;
-    sha512.doc = "fa66e221678fc6bff84744ec6fc63fa2811c4603c58c0d27c0b531a6db5c12610eec41611f8f6683db6c2abbed75faacbd569c338e1679574064090e194539c8";
-    sha512.source = "b6df862fb181620fbd177cc845dd750ec002b244da3f1be2658e82d2a5ba279c3014e887fa26b257b7eec1c51bbd79dc27679531c9e6e1f1c5120c96c3792a5c";
+    sha512.doc = "a49414e764ef06d5f86ebff6dffa83ee0fc9832ddb3f8ccc2b1fcb3f2320147b535bfd8b00ce19dc0212d38df3ed4d5221afb8af0a4d5d39d0d8b948892c0891";
+    sha512.source = "a75d7447ded7b53e02e0424a3e42e2dc9f702b8dc25b0837cca778f56b15c5ac7f28103ffcb6ab9456aa0a4c60ea075411556a69ddd681cbbb4c4c23b8b662bd";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "9ff97a821c69ac04ea1ae8d21b38cb4327683c47d49d7aa61c128073e8530a816555200ae2e889aa1d44604185858520de4ec29e1b464c0ccaf7947b8c105edc";
+    version = "1.6";
+    sha512.run = "4690959def7575919fc9340530fc9a89b111e000d5ab9de63a74a54f16cc2f589c0538db48ad9ca5ca759bcbf0ebc6ea28d1f480fde835f84eefe0b9d72f496d";
   };
   hep-font = {
-    revision = 79992;
-    shortdesc = "Latin modern extended by computer modern";
+    revision = 81134;
+    shortdesc = "Text font setup with Latin Modern and New Computer Modern";
     stripPrefix = 0;
-    sha512.doc = "40caf6873173be5f9664db18b86a777ecf7cec3a0617177bec758b7de74a9444b4d982babc1b3b597b2d6abe10973d486357d8d7856c4e8dcf5f61d69ccfe425";
-    sha512.source = "1f9c1ba416af8363358cdd214a65228a30459c154327363b9a6023eb43cf1288b2b4abac51c354a7c49b6ad0b4caee0e9e0decbcf0036fee8eda6781b4a426bd";
+    sha512.doc = "3e74f4fb19c10722e319de4b0ab3b6766e66aaca6673552b375de4850f0d33ca44fd596c4303cf17a9723d01bfa39303ad3847425709cb01cf98b37c00804cb3";
+    sha512.source = "0575402342d9ef46accced62181ae9d3209907f51d92469e3e8e0dcbbc9c09c4f2126bc3bd7c4328a0677fa1ff303fa4f226ac3b7b66c992defd1e16c80fbf61";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "e9c161eeb48ef60e29a922851d6f926d4b0bb63175f4423f076dda578d883c7d4a71b9c36baac2317024f5a8428433774790b88b4b2051f26f6a014570c3be19";
+    version = "2.0";
+    sha512.run = "0ffa7c5f36cc25598f7244c1be3c69900342c8f4bb5cd2b0a7324f33725f892078c92a3b9111eff2922d4b511321117c6d8c20af3cd332b1719f9d550104f56d";
   };
   hep-graphic = {
-    revision = 79976;
-    shortdesc = "Extensions for graphics, plots and feynman graphs in high energy physics";
+    revision = 81134;
+    shortdesc = "TikZ, pgfplots and TikZ-Feynman setup for high energy physics";
     stripPrefix = 0;
-    sha512.doc = "e363c16181536bacb5e3d51e0fd23c3d85d9d0bd01fd972da9755bc49c6004a5205597a05ed7087e382498299c8862976f85479dc575be0851f0bc682f0b5787";
-    sha512.source = "20dcc1014a93a73dada3263fd28db000e0144650c041e3412180b3eaf689ea0cc2c15770f9fff7e92870c9723f7f8f596aed7787c23dea633c9dac7ccf87b35e";
+    sha512.doc = "1b50b53bc5be221399816f37800847d9393b3233ac58c65dd7189597a4bd2127111f17616bea335bd3e225d921e76c3ba32ff2105279b1bc08124d282118b4f4";
+    sha512.source = "b8eea1df4946936a4534c059b62defd4ec0d6ebf91e7e3a194245b44323d536008902b6686fd0068639cf4dfcbc22c23c9b101a8f52adbd290940fb1b6f423dd";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "0ab9798848316e9e98b9382bea772bcca981eb95ccf15968be929921276288090818cde465d81b5c6cceff091d98f9adda5b720b91f66d84922ec156d5f57dc1";
+    version = "1.6";
+    sha512.run = "b79cef633a581dfe582e66bef3024ae70bd05c56774aafd7e05394271c4f837afd7316d1994ac006d31a0c66a5d2492cf3583b03ab250fda6f76e5c61986a47a";
   };
   hep-math = {
-    revision = 79976;
-    shortdesc = "Extended math macros";
+    revision = 81134;
+    shortdesc = "Math macros for operators, derivatives and bra-ket notation";
     stripPrefix = 0;
-    sha512.doc = "c19f94cc6f9f3dbb913f2538064a107d945e82001869f93a63839cfa3bdbc1b24c1f63ec99ec29544f025ec8208a923d2c2ac1959b3f3e711467904193e0d21e";
-    sha512.source = "c7d225ad515970cb96427147c5521dd3e6a98b31872eb7f7b5b1d6086be73b01a1eb6db716947909d6513d0899466f3d950fa714958ecd5d259b41e8b5fbf8ff";
+    sha512.doc = "348b79b8a0e66df83c59aa1c89d61b081d790b8821b5c6f8e4750abb6d7f78fcebc185c4f563b57336a85ecee4ef5a7a0c636af7529244875484b345eefd4c9a";
+    sha512.source = "9f291373bcb0634da1d7fc456f89d68b9c4b4a85dc04f1145981bf6f4fa89f1bb44795148284732fb7875008631b4444d2c0f5fb894c9c139df706292f435b8b";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "b737420d1f6f7e96d479755e98ac01ca6e6e71e6c47bce7f3945dfcf1b43c8a7937e0260f16abf1d863f95c5dc9c76321f1b315ba79f0fade02b41a794c5c2a8";
+    version = "1.6";
+    sha512.run = "346ff191fb47782bef85042ebf5142cc856522b00617d71443649ff53e0680c9095190052605183afe0c7da488dba759dbdd80a21626fc8808739a7bc7e2083f";
   };
   hep-math-font = {
-    revision = 79976;
-    shortdesc = "Extended Greek and sans-serif math";
+    revision = 81134;
+    shortdesc = "Math alphabets following the text font, with extra vector accents";
     stripPrefix = 0;
-    sha512.doc = "d9137eb5754af2c8d6774b85abe43be6107e89d7483d268c28ee4a3a3b561695470a8cbc3d5b852bbfeb0966b792bf80046fbc7d4ca9a29e4b5ae789240a003c";
-    sha512.source = "27354aa4acd6ab07adf421d834dbc31fd056d70149cbaed103a665ceb4df3beb11c511161dacf617d3eb51b7a7e8aa6b6641416d89aa34e488e2ec559f6f576a";
+    sha512.doc = "f6899c7b8ff6d4e42bd402583f39b9246bdd06a2ac3ff48c38c46e21dbfcd44fa476240f1f627ad9394409dbae238c86877f74b953b4fc4888706e087347c342";
+    sha512.source = "1a3ad8fad06297dffb8648cf53d9c1ff5120c3e735c2b179f32daf642f2c3d1ca01827250e16cf3d734008f055d263c15627738fbe58a10014852821b9358af4";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "ee0a324046c12f6834ac95a121d9331bd0000bdd086ca94e5e607b71f0acc14da9f648e73bef2ccfa18201989b09bcadfe3b4bcf5892d2ca183eaa745c701afe";
+    version = "2.0";
+    sha512.run = "3aa727529996da2abdcb9d71e660cde2499c98848cc40533e6c99b9758728cc5aefcc16563db501d43d18f827f90f3101d85b1b09c420d6753c515dfa3d9e923";
   };
   hep-paper = {
-    revision = 79976;
-    shortdesc = "Publications in High Energy Physics";
+    revision = 81134;
+    shortdesc = "Complete article preamble for publications in high energy physics";
     stripPrefix = 0;
-    sha512.doc = "a85e8c59728e207910040cf168af679d916a532ee84106c2354e974f780cf0110b4d2a623b22193c7391ecc80d56904b6d9b3476f306e5c31546997683746d52";
-    sha512.source = "053a0eea7d49e464d0a8507f93039694897f55683c2c93c760008c2f5c8cadfc55290baae91289f545548c95e2cff0193fcbdaecc2a8c2f72706f9fcd57e7384";
+    sha512.doc = "b13c06c868a8c94b64ece9a41617f55f5e91b2c6d9e1043761faf0094f593db60ac8a34102894efc1f6aadae1a3140603574950668d42798f59a18a2187d4089";
+    sha512.source = "538332375c641274e47d84bec92fb82d59279b0abd99654427b49b0393cf93d791e6e1e182b3aac4ebd17741ac7f894385338b0dcce977dfdf1e8787d0f47a3f";
     license = [ "lppl13c" ];
-    version = "2.5";
-    sha512.run = "7dd7b37cf8140f3b54bf78f3dc2aa674e90874e3466e67c277ed50690dddb8d24041764700d045d3734fa32cee050a4aed1e2caff34b589704a8dbfc1a19504e";
+    version = "2.6";
+    sha512.run = "c71977e3a161fd421837f0be18570c08caaa4d9534bc974f409bf6de640d2190faba8f37a511609668b671f010f4c77187d585388a15c6c6377667a46b5bfcbc";
   };
   hep-reference = {
-    revision = 79976;
-    shortdesc = "Adjustments for publications in High Energy Physics";
+    revision = 81134;
+    shortdesc = "Hyperref and cleveref setup for references and footnotes";
     stripPrefix = 0;
-    sha512.doc = "dcf1105fbc1320dc375aac07573f1fd8947529d456d782daeb38ba346e40b5382d421b72d300c5fca82e91a77d47192d2570234d7eb7cb1963d65d050598e782";
-    sha512.source = "fda4744048fadf75c0694f1da2313c282fb26ec1c8fef027befec59b673501b4cb7cac51251526ac26de9ab33cad919e15ccd5eeb70c64d4a161f5ac78c4a8a1";
+    sha512.doc = "c9f4b293a246dbb938e57241126cf34cc1e681a13ac05d503fcbc0c317034922c8da55d6accfc420acd28c3657fba3caf28e4a4151dc9d4df9dec3cae7c5f817";
+    sha512.source = "9ef6f2d1a62e75419a215c9ed31ed18efa701b5763faadfc3630575002bfee913e36422e0a225a3aaaadf153f767f879188c98a66bc4283fda0bf0894057f66b";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "4f024a17161b6ec91e5ae4992952218100c320e40f01a7e748140371b6891eb24b0a32fc3e91eeaa52876774c29a7570b5a2175f4f68cd9a2bb7f1d39a16f0ed";
+    version = "1.6";
+    sha512.run = "6807f0e17af2852df14ae5e4e4b9dc492529849923e2ffd896011f552f253cf4bdd0caaecbdf44b2d623a55350a8b0462cd156951c5ee61a6e30048046bbb6bf";
+  };
+  hep-talk = {
+    revision = 81133;
+    shortdesc = "Slides with overlays based on the article class, with colour themes";
+    stripPrefix = 0;
+    sha512.doc = "bfec02d0e7f5e8c41299223def3ce60d1ca36779ca7c6312a75095fa7bf4b542d4461c7043417d3f8d4269bdb1bf6dea2f8baca14874343ded6309d6278c63d8";
+    sha512.source = "f4cf89568da42e4769d0a98f0849d27150e5e8c014db73d8b66d81d781b42c5e47fac4bb48a280ddd0e699e55ba8735c0901592502b78c7b780558dea35ada84";
+    license = [ "lppl13c" ];
+    version = "1.6";
+    sha512.run = "cdb986fdbd12fc5f9d741d509ed7717df4101020c628314cefe9e44f81617fdddcf631d9a164ef3a522a0f5a3d9c4b6aee77273c5b64a22ec961f853e594f318";
   };
   hep-text = {
-    revision = 79976;
-    shortdesc = "List and text extensions";
+    revision = 81134;
+    shortdesc = "Text utilities for language setup, abbreviations, links and lists";
     stripPrefix = 0;
-    sha512.doc = "22a5dda9ee01dd89ff40b65e798d92c4def4a9535ef7ae3609b132a68e33d5d2a05c792e47b7bcbb946428ec99734c5ea0b52227c66d396739f40d1e923459df";
-    sha512.source = "f6423b49c48674b5c32586fff813824c666d083da3c7a394e39ee10ae9abc48d273b9c2a72164173ece33fc69c5db1741af448d785ea1e410ceb3e9a9f4d1c6f";
+    sha512.doc = "45f697ab0bf30caf61097ebbdeb90e29fb42694c01e84d061d679d221c88b1319dfdb3a6a81bf8ba985b3d692e629b8b8744120c46b9dd8d7576c2eb79c73471";
+    sha512.source = "1c0ab97e7bb3c3636d771c014b51b5dcf8294ae35fe8d2901d90a02df4136054585a786cd496d8081d22d2c6e6f9dd7e07e6ebd5858bc4b10fd0ce07ed0c46f7";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "443f32ed897f6b3821148a90e49484a9364d6b7491b296f9a7c8c8c0fa6971c559fdd5d81ad2f48bf43dd4b51b60cba081809557bfa987ca96e8042568314848";
+    version = "1.6";
+    sha512.run = "7567e5252c177dd477f52985f1534420aeb8a867b9baef6a90ff40e76319ccb0e6a9733a127a1f1cf4716bf11d491dab3cd4300f1db505b2c9652e04e713342e";
   };
   hep-title = {
-    revision = 79976;
-    shortdesc = "Extensions for the title page";
+    revision = 81134;
+    shortdesc = "Extended title page data with affiliations, ORCID and abstracts";
     stripPrefix = 0;
-    sha512.doc = "ee2a1491970a7fad2424263c24d517606c2304bdea8f5452ce95fd21faf893ffb18e59cc18ecc42408b28ef37599d269b92b9eaf025f26b8fa6b6de0c3a0b64d";
-    sha512.source = "823b51251d35ea8901e1228ad831c58b1f1f1ab1f9e2f4dcc9349d9215b0a4898591cb1d9df5f96f12da79db1f4fc1041946b5dcf8072fb8c356c50513083c00";
+    sha512.doc = "6f5a97ccd71b7b4d5f08ccf8b0bdfdc1385c8e41c4fd9198256edb298352722dea16b39f498247f6671529924dda218110f51ec158bcecafc93385e2a0df9237";
+    sha512.source = "88c158afd8336ca6cf27ef11c3fbf4a8d10649b681b101e55294f7deb0dca3b23d64ea56a8448a1ccae16d04314fc58c604da566345eac5b232af46c057b3972";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "0e9cc94964f31efd7997ed13b199e284dfbe3d275a7493d12990471f41a4cddf95baea6b210c3b0964d0a5252d2fee56140f67ab536e4ab4862e51402dad3833";
+    version = "1.6";
+    sha512.run = "3a879d42f4485a1995f8e07fa84f8ea100b640a186b0a250b2d387f64778bac2634d6ab7748fba325dacbeede2983d521beab7c9cb0653718c461ff3ad26dfdb";
   };
   hepnames = {
     revision = 76924;
@@ -25608,13 +26148,13 @@
     "texprofile"
   ];
   hithesis = {
-    revision = 80613;
+    revision = 80775;
     shortdesc = "Harbin Institute of Technology Thesis Template";
     stripPrefix = 0;
-    sha512.doc = "06096f5488936997b089ef5f1afa5b01683acdd69bbcef2bb0717c0a7ed4f178753b14ee660f43285a4181a82fa643b288c51435241214b74fa06f059f76e4f8";
+    sha512.doc = "242abd4de1cd828019ca5c2c082735c2bb1800e123d075282b0d88cb6156f8f9fa48dc812ef15b929c14f18bf3b3187bd1c38cef755a14ae72fcf82dad70c477";
     license = [ "lppl13a" ];
     version = "3.2a";
-    sha512.run = "da6ddb725c86bc553d16818b7295c1a79ae90f844400c725b58282a866018362bc39a3a404e5235aaf8274b7a1c5e536e26481f1beba0a7bca832deece0cf4be";
+    sha512.run = "93faa5245b6bd02fa656a6314852499d07ae8d861a77e30fe9160040f5a2c8a8c3c55a99f4f960968009c62f09a28937e3ac376094a44ec455a82be8c3fca2b5";
   };
   hitreport = {
     revision = 58357;
@@ -25732,14 +26272,14 @@
     version = "1.1.2";
   };
   hopatch = {
-    revision = 79461;
+    revision = 81103;
     shortdesc = "Load patches for packages";
     stripPrefix = 0;
-    sha512.doc = "0b1e48d4cbcc654f7987ea057d37209dfaca86dd38894b3a234af1f79fc53052c5abe748f8892d9e32df86e4edf50521ea0c3cf026743c79d2046a12e61cacf4";
-    sha512.source = "78a57695eb353299eed7217c55272e0841ade3c201c9c96c6ddf65422550750a50d43dfaa541b1924db968a8820e303cb5e6f14675fb0baa05c6688182f59b01";
+    sha512.doc = "b6b9d5577836dcd1cca6b538eef171f1430faf4528d6b8d1042cb7360d1f45ddd2c5b4733b4639f044cc4e351eed00f57c8e437f4a1b9f6a27eede0db7274711";
+    sha512.source = "12c25af3909e01660f62eee063f721369502e3897244c4dc44ab33988dd0802e64a801f7374f2cab7664a165fdd19bb1703971b908d70af18e0967ab280187a9";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "614a45a2c786ce5f0e1c0b06c4eb8eda5d6f0bd504c77669a48a4c25631d155f85f46b82adc6608566e42befbe5e449b25de1e3906e34a9fb64d677286d5f4b9";
+    version = "1.5a";
+    sha512.run = "32b82321d0ba393c30b19a78be197d0fb20d63a7728d8ce1f6f04b0582020f93e003b853eb29448def95fe74a5c69240245ee18c02dc700472519c90f1a0583e";
   };
   horoscop = {
     revision = 56021;
@@ -25810,7 +26350,7 @@
     sha512.run = "8ca14f4ad5c91915db28e8ad9aefec0727b9b024ded369ff79b99eab8bca3097de950c9589ad79f25c9aedf9a8493021049c2f63c55f5113fd0e93485950fc1b";
   };
   huawei = {
-    revision = 73148;
+    revision = 80952;
     shortdesc = "Template for Huawei documents";
     stripPrefix = 0;
     deps = [
@@ -25819,10 +26359,12 @@
       "caption"
       "catchfile"
       "changepage"
+      "cm-super"
       "currfile"
       "datetime"
       "enumitem"
       "environ"
+      "etoolbox"
       "fancyhdr"
       "ffcode"
       "filehook"
@@ -25831,8 +26373,8 @@
       "footmisc"
       "geometry"
       "hyperref"
+      "koma-script"
       "lastpage"
-      "libertine"
       "listings"
       "listingsutf8"
       "makecell"
@@ -25848,26 +26390,28 @@
       "tcolorbox"
       "textpos"
       "tikzfill"
+      "titlesec"
       "titling"
       "transparent"
       "trimspaces"
       "wrapfig"
       "xcolor"
+      "xkeyval"
     ];
-    sha512.doc = "4a6846c4bb99dd2166f1ec734aee2781afbf3b5c782bc3939706998ef70f5dc71e9ff0fd77f90d91b01a2d4b47869418ee7255dae76dd630b7906b71ded961ab";
-    sha512.source = "76d6d843527a2a5b3151f57df81a4caace367d3390560a771a51a0d6db33fa213694e7bf6b4c7be1509e40dd9236f482b0c34cf13861403297c52f8f5e1ffbe6";
+    sha512.doc = "c3f95b4d0e97d21e20e06a52b86886f22c71d08f487154ff611968f940da90b01eb2176d3dfcc1680508e0f6f040bc6769c8756e52b30c878da5c395bf6f28bd";
+    sha512.source = "075a4ba800c5200ef3e96f13c47e386b3ef45d059dca43c2986f32c3bd95b4cb168ae28ddb50a78480298d297a0d44b9401598a497ea2fdf538e0090853cd638";
     license = [ "mit" ];
-    version = "0.19.1";
-    sha512.run = "8fc53e6a51f41755f2992296711a252ec4eebec1a758da16fd1bc0a46fb813046272cf23b6a7293a81055f0a943fbecb3842caf0a45918944f4f4ebdd2b22f28";
+    version = "0.20.0";
+    sha512.run = "cfc9d5f0eaab0b708d2899e8b9e02e6bf3463db3016d37957d425f5e2fab51556257342056f145f9afe6ad7c3f7058627485aae612effe0106c8689bdb9e876c";
   };
   huaz = {
-    revision = 80554;
+    revision = 81379;
     shortdesc = "Automatic Hungarian definite articles and suffixes";
     stripPrefix = 0;
-    sha512.doc = "05909263291dd9eac8f1f91ad23500bebe217bb9715330ebaface71db3334a2f2ab5410a72f8b8639e7744fff757ed6f3e91d7c39bc3794d773fb7cb05fa6997";
+    sha512.doc = "8a21e56440c11027bbc096e8b96ca0a061f2360e77c56d71a9f6b59c5ae1e0eb0f5ba95c0ecd156beea316e5e91b274d380fc319ae3251dd8406d719ab9de1f3";
     license = [ "lppl13c" ];
-    version = "3.1";
-    sha512.run = "6da3116ef2c32c2062c798842cf5ca52d528f07ed3183cd3edd7c250fb419557dc5d54c539daf9f43312ca3c4a5706079ee685d5b32c57bd85b1e685fbddcb8c";
+    version = "3.2";
+    sha512.run = "09811e3d606f04399ede59f168a1ee42053950506a0b2daff588d0df97aff2522c1fd2ed583804a5acf5029b4d450e701e3758a148c884f10ac4b9f962d6e7d6";
   };
   huffman = {
     revision = 79290;
@@ -26073,7 +26617,7 @@
     sha512.run = "0a803b9e7d23d364122869a89a6f181132f00b54d39f677a9d9471c336c933ba0e743fa4100636a6d3e929714a8896ce964e7614800c675ab9df7cce7e6d732c";
   };
   hyperref = {
-    revision = 80576;
+    revision = 81394;
     shortdesc = "Extensive support for hypertext in LaTeX";
     stripPrefix = 0;
     deps = [
@@ -26092,6 +26636,7 @@
       "kvsetkeys"
       "letltxmacro"
       "ltxcmds"
+      "nameref"
       "pdfescape"
       "pdftexcmds"
       "refcount"
@@ -26100,11 +26645,11 @@
       "url"
       "zapfding"
     ];
-    sha512.doc = "b7b62f51ee3ad7629513aad7ce9574e342b79f8176d9f04d228c8ddef43e45169202fb004b699a06460d6997259bb450e052f8aa8f5e494eaa98a20364658668";
-    sha512.source = "aa53a7b5375db8cd41d5926eb4ac093dab27768ea0bedb1622629f70e4a8b19555ccfeb3ab62bcb39ea8b50d5c9373b8b26dc2caa417054e8f7babb2f07e13ad";
+    sha512.doc = "a6a59780fe3a8ad46343617707c59183ee4b2a1005e0e426a72a3b409ad4f702acdf376c9cbaec9c957a9e4f8c93ba6acffc74072404826ace2d22ac48515a5b";
+    sha512.source = "dc4acb24b823f77cd3245f27a2469a3f1f2f81a04a5f65e8af48996fd02463cac1fba9b1eb70a0016d4983df16f46ab640fc6befbfba15c7f50df2333cddd551";
     license = [ "lppl13c" ];
-    version = "7.01s";
-    sha512.run = "05dd4e280170c706cfdda6625883f4eafca53b011a96ea2a4f152199e3efdde8085ab4be4e3c6ac1685d41d06606b266f6d5b2c6844f2768af150680b9b5fa56";
+    version = "7.01u";
+    sha512.run = "cdbc1ab4f7427f93a6e9fdce5db0b99c270c6c7ba0d0d60b511652a2e1488bc14c76bb1e3fe11015932f9b35976f81a0aa10c4a102c03235d629b365723f5643";
   };
   hyperxmp = {
     revision = 78281;
@@ -27706,14 +28251,14 @@
     sha512.run = "5b3a5431a816e53c7eae7229ad99a523ca2d397bd2135eba5bf87bdacd9d3e51910c5e54d6dc79338c91c6e4aab645a9968d06e1d40f0039559b5f5244a673f6";
   };
   hyphenat = {
-    revision = 79461;
+    revision = 81065;
     shortdesc = "Disable/enable hyphenation";
     stripPrefix = 0;
-    sha512.doc = "4d02a841214b7491bcfc072a017b158138a7b3a4336d2eed563b5e27fbe7938030f5a25fb0a7954fb3836ef1262776dae238113e0b9bb897b4f7b6b05be70fe4";
-    sha512.source = "d976666dac841f960642c3ce7ef2296d0808e19e096ba2e6235d849ba90e7024f813b7a208bbd56ea440cf9c16be7ef377f6cf731b49404f3733b4ef5f452eb4";
+    sha512.doc = "00a4ec79a9d17684a52d9192468adf5a76a82aa81b5901f3390ee12df1e85164cc0a9dab63efb093400c8acf2d12afddf3b591381381ce30be853665239b5f15";
+    sha512.source = "34e167684f937091e14c614f7e1bcde98de16746a9611fad3803ffff04c7fcec08e16f114d26a0fa4787c01bcd6ddd915bed73abe921f65a20d66ba8177528a3";
     license = [ "lppl13c" ];
-    version = "2.3c";
-    sha512.run = "4597e17c7a1767a38dcda919b62d3b0208b1bcda29c8d2166022e8aac32212ffb3faa46619b04f24df5c872bbb9dd4ebe93783ff92c6d4cc5cfaa1a5c4ba8f3f";
+    version = "2.3d";
+    sha512.run = "abde4cdf01c9753485d6fdca254885fe0dbd6dc827ed67404f5911ef440eca0c01d9ab299a2f962ccaa6e8f3d7d15be525f4387d7208214a438d377a6d745d9e";
   };
   hyphenex = {
     revision = 57387;
@@ -27964,14 +28509,13 @@
     sha512.run = "c9027b8bb34f15e667e530a8b8d57b793ed16a7ea33feabe58f22cd71230945905054e01853561f4cbaf5fe22f4aa140cbc95072f375d567f57bcce3c4d07d09";
   };
   ifmtarg = {
-    revision = 79618;
+    revision = 81064;
     shortdesc = "If-then-else command for processing potentially empty arguments";
     stripPrefix = 0;
-    sha512.doc = "e01e88302a0d1d8bbff124482337a4dad11136cfb556c32b21a62be87723dc17d3bb1c9e9a70c3e4855e2389455fbe16de3741c050bb8554faa1ad55f2b4c7f5";
-    sha512.source = "5ddba3febcd664d3eef7240b540f6986337d02937e775d75733297a4d05a767d54bf34b046cbcfbbcefad81d917c49c5ac8b7e98140cac037f20f933fef59626";
+    sha512.doc = "da4e95825b9c5e8f084788f0ad1f0afdb6bdd17041c4e775ce1ee5fe0e2dfff6f8dc3f868a7962cc880e189f86fa8cedf51f493f8c91c78f88ff4dcb8a4355f8";
     license = [ "lppl13c" ];
-    version = "1.2b";
-    sha512.run = "1369983e8a782747d4ae3859cc1b8db0db6aca1781115c24a6149dff2efd7afab09d2ff4d92b7655d038d44ae97e1da44839dec55dddec0996e5dbd05fcee9f0";
+    version = "1.2c";
+    sha512.run = "f83b8fca429c4fae823ba16a9410d81537db1ddd3e5e1ee2ff583048fe9e0e7cf1e069132482ebda86615b565244133409ce864d56473e1fbd052a2e8b98ddd0";
   };
   ifnextok = {
     revision = 79618;
@@ -28021,13 +28565,13 @@
     sha512.run = "f63c5773aa71dc885f00214bab8bbe9995952a40400b897054fc927c2e283b2ffce2ef174ed33e6c019a71cd2a2b32cb493432f6bea6c90b31aa105f0d2fc048";
   };
   iftex = {
-    revision = 77682;
+    revision = 81180;
     shortdesc = "Am I running under pdfTeX, XeTeX or LuaTeX?";
     stripPrefix = 0;
-    sha512.doc = "e3a4d5ef49f75ed4901c09b24741ff1bbfb59b81bbe260a09438c0c52b8b82d3a6fff11abdc003e2d7d5f56e773829cbc5aeccd4f07361bf28c1f67557ffdc22";
+    sha512.doc = "1b974fdb6c7ce070a29f90d167e582533abe83ded6b7833b1cbac703071318bf7841d795146926482f75954bf5792c8d93d3da3c1790265664f72591a0667258";
     license = [ "lppl13c" ];
-    version = "1.0g";
-    sha512.run = "76181d60fb7c52af3d87b44a3f3147d45a6fe28030c160ba41c98bcfa8be5cd6c4dc449806530186ba6e52233543ed808e18c248557b1d5b9ce2305a506361d8";
+    version = "1.0h";
+    sha512.run = "5c64a42ca687120e5e5d8f0260ada903e60a79d5ca443ea8e7137c5953137a46421ab1f3d198ceb3103c6f9e59219e6d837adba2ac64c6e63efe7a4eb1d594f4";
   };
   ifthenx = {
     revision = 79618;
@@ -28114,15 +28658,15 @@
     sha512.run = "c8d7a51151189e36bf41e3f4ed3824f85fee655cb7170d1105a1599ffd9f4aae7eaadc72e2e15a3dce4257132fd290e1637a71745d602a6894f69487578c5d9a";
   };
   imfellenglish = {
-    revision = 78931;
+    revision = 80786;
     shortdesc = "IM Fell English fonts with LaTeX support";
     stripPrefix = 0;
     fontMaps = [
       "Map imfellEnglish.map"
     ];
-    sha512.doc = "1e4ab1efc20b54f0fb27a11b77eb3a9b5f52949bf3ff7f9887c7630a85e620cffbad76f0055376132a16aa0facfca85271a9319eefc56628557e641a501579c1";
+    sha512.doc = "f2fa05c0aab0ab42c08187bb94ea8929eb8fd841a524d9a7bc38f59f47426069979c589d3782848359dae21108794d6677e9fecb88f343f0a57893cd2a8dae3e";
     license = [ "ofl" ];
-    sha512.run = "af7aa6e3cca374201cd5a899633bccbfa59f3466297a2ca7764f63e092811941b5ce927276844358193dfd4f7ffd112db981785965f5d6ef81aaa20b6102e486";
+    sha512.run = "ddf2ea5af451b16fac23c98de406ec6f52ee67b13e0c479d0648a8c3ffb00380ee8efb446dbdae449557669cdab3577576ee6a7e532b1d47736a4e38f8289876";
   };
   impatient = {
     revision = 54080;
@@ -28183,6 +28727,21 @@
     version = "6.2";
     sha512.run = "3cc98eef4d669c8e76b6bc9c23daa16d7aa2093a2ed6fb91c95e286a20de3b1a3cdaa03fca39cce4221bc49ec85166c803104f9e3e5a43a52e9bb0f3fd74aef1";
   };
+  import-citation-cff = {
+    revision = 81043;
+    shortdesc = "Import Citation File Format metadata into LaTeX";
+    sha512.doc = "e4df12fcccd582c09a3ab615c78bb981a36fd80cb0c6df4a767dc2330ea41085c72ed802fa12bf2d96904c18af4439bacd965716a03b64a2a9f14c7e0b7707d9";
+    hasManpages = true;
+    scriptExts = [
+      "lua"
+    ];
+    license = [ "mit" ];
+    version = "0.4.0";
+    sha512.run = "b64172413697c49b6e404d21ae71461b376236d87c762973357975cbea9ebe6547c8c17aef0aea33b765d27e3793ae1588ea047073d9fe248f26feb5a0280663";
+  };
+  import-citation-cff.binfiles = [
+    "cfflatexpand"
+  ];
   imsproc = {
     revision = 29803;
     shortdesc = "Typeset IMS conference proceedings";
@@ -28368,13 +28927,13 @@
     sha512.run = "1e4cfac3b1b1cd2266fdc4e902ab7454203e5cc407e1c468828fd201ebb987c4ac73ce56625fb2589866ff9c3ab66b42e64b77af7c0229a9ba7d1b4eb14ee2b5";
   };
   inlinegraphicx = {
-    revision = 80492;
+    revision = 81536;
     shortdesc = "Insert inline images, with automatic size/positioning";
     stripPrefix = 0;
-    sha512.doc = "f49f83502f49675be04c6f47e200949b04913bb8bf3d2b15334594e7a7ed072506f271d7e01d0b9515d84a270f1bbe18183672df71e947dc4f3de1502bb2442c";
+    sha512.doc = "aef39d80724dac1ab81e6ceb0d26bd4e1f868fa012446fd89d700d1d80bf01990f2a20cebb4369eb7925a84d9daaa476e401d9c965dbc4d24e7fb7007b7c1a00";
     license = [ "lppl13c" ];
-    version = "0.20d";
-    sha512.run = "79f490bb256b934903db97d196fd5e35c04ee0032be9fbfa77a55d4e8e5d79806f312223f51fcbd66b81f6e79a12a27d26330281332aad3235ee8683ec8adcbc";
+    version = "0.21a";
+    sha512.run = "41c2486caa5a7cae4aba693e2131e0a717ce4d7c6c83cd86e30fbdf09ba98f4ca0f5f05d4468b529118d8adfde72cbdca2d4866895cc3691566f5a89e22d95de";
   };
   inlinelabel = {
     revision = 63853;
@@ -28458,12 +29017,12 @@
     sha512.run = "7886984eac6eb10695d9fbbf25254cb77218a220dbb829a775d8456c3b63ce809ee0959e21a605caa58840a9a748e0277ae293e70ade91d426c684b08d4b5821";
   };
   install-latex-guide-zh-cn = {
-    revision = 80463;
+    revision = 81382;
     shortdesc = "A short introduction to LaTeX installation written in Chinese";
     stripPrefix = 0;
-    sha512.doc = "23b2662304a324e23f6693abe3c10bcedd3525583ae8ee5ab73147d3654a80404c5c2231ebf2f7b8412cfc8700253a30c35eea85fa7fe5d0c5e74d9e8d6bcae9";
+    sha512.doc = "2a046d87627fd1a064add98d029bce9e3079e65842ea03962f9afbc4801f7ed9f5583b47bb24f96e37b26ce9d647d005d4eb973cbafca90f55827c2fbe20a146";
     license = [ "lppl13c" ];
-    version = "2026.10.1";
+    version = "2026.12.1";
   };
   installfont = {
     revision = 79618;
@@ -28476,6 +29035,15 @@
   installfont.binfiles = [
     "installfont-tl"
   ];
+  instituto-federal-logomaker = {
+    revision = 81449;
+    shortdesc = "TikZ drawings of the Instituto Federal brand mark";
+    stripPrefix = 0;
+    sha512.doc = "3dfcc3016f76599516add0e3e6c60a782190e25f5ee33bf3199ea4dc6e149f0219f11fa770ba9e54df4097e9d236de3b3ea64be16e18222635a288ba07f5bc4c";
+    license = [ "lppl13c" ];
+    version = "1.0.0";
+    sha512.run = "ff5224393550f00a6f3df0626f1adf2396735fd8da248fe1c0dab357298874f7bb7be6f13dcdb0b173f4a4a70993b6cec957b93f83fd5fe09a270483a8674b05";
+  };
   intcalc = {
     revision = 79461;
     shortdesc = "Expandable arithmetic operations with integers";
@@ -28903,14 +29471,48 @@
     license = [ "publicDomain" ];
     sha512.run = "40fb96443b2194adf8477a68d9d435101dfa42471d02ec48a37968d21e12802ff1feffa830484642b457562392b6ea147d394734acdffd735a8a5db421d0eefd";
   };
+  jacellmid = {
+    revision = 81608;
+    shortdesc = "Center Japanese text vertically in table cells";
+    stripPrefix = 0;
+    sha512.doc = "5865807ce2295e4def329d5f3a43244fb0f7a9240548f8242e0c8cad628e46fd02fe1b4baa905cdb799a22c09213ccd10ad492028791644594e4ec67ab2e0b44";
+    license = [ "mit" ];
+    version = "20261217.0";
+    sha512.run = "50e7a69631d44c461ab2902184f6deee281ebeea703e8a7a080373bcd5ec337fa28948f016c3a26c2ba88c4626ce1656a1398fb95d8d575a930f853fea51b70a";
+  };
   jacow = {
-    revision = 63060;
+    revision = 81492;
     shortdesc = "A class for submissions to the proceedings of conferences on JACoW.org";
     stripPrefix = 0;
-    sha512.doc = "b53a0cdf5c3fe1eedeacbb438fbb453f844eff9c669946963e18c0c787aac744307d51804327dfbfebba1f88332dc01c40c43d3a4a50b5d2c9c8a0bf67840dd9";
+    deps = [
+      "amsmath"
+      "booktabs"
+      "caption"
+      "cite"
+      "csquotes"
+      "enumitem"
+      "etoolbox"
+      "footmisc"
+      "geometry"
+      "graphics"
+      "hyperref"
+      "iftex"
+      "lm"
+      "microtype"
+      "newtx"
+      "newtxtt"
+      "preprint"
+      "siunitx"
+      "sttools"
+      "tex-gyre"
+      "tex-gyre-math"
+      "unicode-math"
+      "url"
+    ];
+    sha512.doc = "32717235e7578e7de1a4e4d86be7fead97969ea7e60efce74ed19b54ef4f806c8af5bf0f622e9f2c646eb6fb52121e4468c34f3a4f29b73c41a92b068f5f78d2";
     license = [ "lppl13c" ];
-    version = "2.7";
-    sha512.run = "7482562b56521fbb70325ad3b633ebfc82165d65149dd85b89697ff9b5941f580f43e42da9775c659fa4fceb8a2908a200258dc31162b013ad8a207b88a5152f";
+    version = "3.01";
+    sha512.run = "cc5f9a93cf1f1423920ac9c0b8af0f7c8e5f49527f071a6aa86449778a8e59f5d37b75330c89fd7589e81398de3a08a1ab53ff4c44064c41358a17b68e15a75d";
   };
   jadetex = {
     revision = 80015;
@@ -29591,6 +30193,23 @@
     version = "1.0";
     sha512.run = "a9db1fc66330bafc5fc26ed600f1779dce328d6234ebe930aaff65a02a0d740188e73c5f73a9c75d69926323a610dca4b37044e7357a141eae9bb3231fd3e272";
   };
+  kanban-board = {
+    revision = 81026;
+    shortdesc = "Write Kanban boards in LaTeX";
+    stripPrefix = 0;
+    deps = [
+      "etoolbox"
+      "paracol"
+      "pgf"
+      "tcolorbox"
+      "xcolor"
+    ];
+    sha512.doc = "8a23fcdc39560255804085f5bcc4f25c907657500de9cc26b9240f62a23c44431d68a444ad71a57910d1bb5920f35feb3d82c73ec9370c4b406aeab3b28c80d9";
+    sha512.source = "266efb462d00a3cb816668c8dd8ef36906a427c19a09dfcfa3ee35bc70adfb44217b50372344cec27d370386e9cba7b670bc3bf9c8d7a6c6e3b2971441d215c6";
+    license = [ "lppl13c" ];
+    version = "1.0.0";
+    sha512.run = "7b37c136a5827d7641ad740120643c270ed52734003c49fc3c468f926e517481d96a24bf40743ca89ff5ba177182dbf728c960ba41a393ff09648d40cbfc48c9";
+  };
   kanbun = {
     revision = 77682;
     shortdesc = "Typeset kanbun-kundoku with support for kanbun annotation";
@@ -29599,6 +30218,15 @@
     license = [ "lppl13c" ];
     version = "1.3";
     sha512.run = "642c4407d8c3f9de970864b96aa3aade68f0d01c30c7b209f196625bd45ddf4d3af6452be6fbf5cf68626493db05536ab29dd04f8285ee2c8b729619467d52d1";
+  };
+  kanruby = {
+    revision = 81115;
+    shortdesc = "Typeset kunten reading marks in Kanbun (Classical Chinese) texts";
+    stripPrefix = 0;
+    sha512.doc = "203f5635b3d23c2db5652c02c773ec03d2b2fce0de8e767ba8f3b6b407129184db93ec0c346969c03f07e7cf893bf33c76f1e87b8e4f1a9fe9884fdd72d0c564";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "3c5e0b5d14bc0e9b7ef94062f07e21c0a8e5d181e2fb51d49bf60f4b8ce76d35df12abff160378f092aadf10c66240c74774e468e6fb3bffc9620b9a80f78601";
   };
   kantlipsum = {
     revision = 77682;
@@ -29648,6 +30276,18 @@
     license = [ "free" ];
     sha512.run = "d7cbd22ead6633284e9d114d90b2cb47924bfeb10c15eb350e4c2f82b883930c953410362313cdf8ac476a68cfa3a9b020217097909504b97a8ecd7addbc8d97";
   };
+  katibmath = {
+    revision = 81139;
+    shortdesc = "Arabic mathematical notation for XeLaTeX and LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "4eddfafa76585591ef2377e31f18f1290c5043d7510c008a2b1c1eeb97edf0d5cc3f4a7170f015a00c43fa68e42fe83d6613077ec8043455c16ba7035510b3e4";
+    license = [
+      "lppl13c"
+      "ofl"
+    ];
+    version = "0.1.0";
+    sha512.run = "809f8421f53d70fa2e7d969024367fa3e9404f47ea37f7ce323bdaddc2eb4eaebfb1425477891186964812b326178373278a8cb64425dab4bc7c158694743e51";
+  };
   kaytannollista-latexia = {
     revision = 79894;
     shortdesc = "Practical manual for LaTeX (Finnish)";
@@ -29685,26 +30325,28 @@
     sha512.run = "79b64f2f20b9da908fd9acee1033fdef290c30e99794c37f5020f33dc5fdbb670383463bc17614f4ecaa1d5d4c03b4ffd3aa4f2b7c53f27455740adda9d0545a";
   };
   kdpcover = {
-    revision = 79193;
+    revision = 80744;
     shortdesc = "Covers for books published by Kindle Direct Publishing";
     stripPrefix = 0;
     deps = [
       "anyfontsize"
       "etoolbox"
       "geometry"
+      "graphics"
       "iexec"
       "microtype"
       "pgf"
       "pgfopts"
       "setspace"
       "textpos"
+      "tools"
       "xcolor"
     ];
-    sha512.doc = "d5e74a3ef554396ef0a06a3ed7dc967a1221ec3237ad9723f0c716702f539ec9e24614aa375085bb319ff79d87ecb5a0af03b2c9d4e4aeb06027324f13b09231";
-    sha512.source = "4f0c75186498b0766d1605695a86a7b4611baef0464ae48232d37124c6ccb266d46fe6524b4e9d8edd1f907bc59e9345e21587a0496b414dccb52787779f5230";
+    sha512.doc = "20019ffc84b79e8575fb8c3e6bbfb6e7f0ce49fb7477b9f8bbd9a003a65f96e8e54ab2534ecb6bdf1d8463dd3e1178f1ad5d1d2836f57c2816c470fdf66a29e7";
+    sha512.source = "68bea2a433461c06000a240e012e2bc556d782d614fc3c1fddd0a6c57f67316bd4ed00f6cc0925d2d2d059293f3acb58f38db3d72367b591fa44f04c19d97abd";
     license = [ "mit" ];
-    version = "0.7.0";
-    sha512.run = "b5da3723c40908a3ebf98c931be0aeeb4008c264d1b0be9bfc7a95864e68dd9f6db68ff162a0a93c095fa00abda4088f8f2555031abf3d3670c50a63fc6b9e81";
+    version = "0.7.1";
+    sha512.run = "8c2508114796e69bd99fcc9821b028f743955c6000a1a7d405a249e75d8a31cf0e03b107fcc39cbdbfbf5d5e2bf3057f2153decff08510cd573426bf3c412ad2";
   };
   keisennote = {
     revision = 79940;
@@ -29763,14 +30405,14 @@
     sha512.run = "4d76e0f74e2fe443405b724c6c5d95b791b10d7bdac74cf862d38145ac92f194cf01e51c665a4e4f43e5d5929e8f62904d5b4d5a31c670166155036e5f4ba7b0";
   };
   keyfloat = {
-    revision = 77682;
+    revision = 81571;
     shortdesc = "Provides a key/value interface for generating floats";
     stripPrefix = 0;
-    sha512.doc = "a420b86561b6303801104c3d6317a99c2c6e982066ec553bd83af9f06a23c46db896345181126a9b293241451d07a965e5d8aa6c6a01eebd11dab81f441f4e4c";
-    sha512.source = "d5decd1c774d24038b89ad76f870a134d3159c7aea2cdebb8db29794dc0b6c87b0ebd4d72386ff056922c445019e36ba61d433df8d82006e31f6b6d112dcf0a4";
+    sha512.doc = "07101e71335e885538dc6bfc7932a78af7cf65d65b89fbfcfb2134e7911ed01de6a7cb97fcf63386156f213aa5b473ca7cc2acbe57796c4b3221a24f1ef3407c";
+    sha512.source = "e6c57ded3aa9cdd8031dae240bf178d847d0b62336becf43158715183c3947db8870dc899dac525f961a73d845cbc27beeeabb19b5779059e382018d6034572f";
     license = [ "lppl13c" ];
-    version = "2.09";
-    sha512.run = "b701e8a62321514cccccecaf16b0c1ffc69386d9be7bf2d98699c1ccdf191aec142ad6edd54d717492adbe3d6193873a962a850fda2c9a773ab67c82a5d3d313";
+    version = "2.10";
+    sha512.run = "2ecf7df0bc374798b7d97245b10c3d1154af70cbda6c09df8a1005f3e3b3d262e233cdd1ae20c369c3a4893c8690d227b15b0659c701174156062f79f894c290";
   };
   keyindex = {
     revision = 50828;
@@ -29811,13 +30453,19 @@
     sha512.run = "fe474263c64ff4546a83c3952899b56344ff3cb61b61690821b337b251980c0af76ad722bed1c54b805dfcc353deae3bb1fc8c7b150f15951537a578c84af407";
   };
   keytheorems = {
-    revision = 80491;
+    revision = 81487;
     shortdesc = "An l3keys interface to amsthm";
     stripPrefix = 0;
-    sha512.doc = "94b295a4e884cc21c8f8a58d350a0192770df01e74d20ddfde0907d6745d0e69bafbd14268f9c7821f73bbda1e00445b3f387e50506115f8cebb3eb131de5c2e";
+    deps = [
+      "amscls"
+      "refcount"
+      "rerunfilecheck"
+      "translations"
+    ];
+    sha512.doc = "a540061e76101517093e07d6449ec375afea436912b3b7d2bfc8a985883f7e13ca214923bf0d7c4fd77b9d07ce4d4e8e1d0f895b0f0196b660fcf3f90a9e7666";
     license = [ "lppl13c" ];
-    version = "0.4.2";
-    sha512.run = "e69662a7f2588b521716f61181f737cda2e0ce082d04b85447dee00c384ec73dc03ae64f86797b7261d5d4cb634a814bb2f0f43ac63ef65946480a082571fab1";
+    version = "0.4.3";
+    sha512.run = "7ff9e53cbd4e64087c8e7239fa16df44e4b84449da99d1d7c944e23b5c3393dd2612e1fd739c02e3d6c7f7059266e150ddc292cbf457a144ece0ce9c39731541";
   };
   keyval2e = {
     revision = 23698;
@@ -29912,6 +30560,15 @@
     version = "2.3.1";
     sha512.run = "4455c74e830ef9556bde87840e3fc9a7fc1f6410ea776b0e44da56794dc65c592bd3b310c0f8e98737ba219591dff8560920d4b3392036ee7bc2be08a8d95d9d";
   };
+  kleinbottle = {
+    revision = 81383;
+    shortdesc = "Customizable Klein bottle miniatures using TikZ";
+    stripPrefix = 0;
+    sha512.doc = "bb3d87cd0c304fd959ac7c4c9e58296bebaa78478577466c1b21b5bdf66fb48c2d4a9a6005d9d9b48c08b180ee435d029c24c098c3910a41d202ede6f6282d65";
+    license = [ "lppl13c" ];
+    version = "1.01";
+    sha512.run = "fda1494a493c3712f2734c78ba625e267412b520517d0f5c4933adf95cfa4298ba5944a0bbe38d7819030b09b72b3114ffbc217c32276981acd3f93ce21459ad";
+  };
   kluwer = {
     revision = 54074;
     shortdesc = "Kluwer publication support";
@@ -29991,6 +30648,15 @@
     license = [ "publicDomain" ];
     version = "2.7";
   };
+  kolam-tikz = {
+    revision = 81367;
+    shortdesc = "Coordinate-first TikZ grammar for pulli kolam";
+    stripPrefix = 0;
+    sha512.doc = "e1425eb7365823b2aa1dd5edac9768d738b6f8039a1e429d1eb1354e6c36b03a2f791fd5719ca2d4749281a5b31e49fce9872492f52dcddcfa1f57a81bb2ec6c";
+    license = [ "mit" ];
+    version = "0.2.0";
+    sha512.run = "73acd0b3d14f2539dbfc21425e27aa619c3d85ae414818e97f7d3f793e437492b5145c23865bcaade815798e450a3f2773b7dd90195f3670f8a6c7a2a4f1631e";
+  };
   koma-moderncvclassic = {
     revision = 78632;
     shortdesc = "Makes the style and command of moderncv (style classic) available for KOMA-classes and thus compatible with BibLaTeX";
@@ -30001,7 +30667,7 @@
     sha512.run = "0d820d963c5d3072e4184bf2229591543c0efd8566adfa545ae4361f79dc82239ab3e1c5be8fb316347933c1b66a9584228a1cba6f5c0082117888bb51a57de9";
   };
   koma-script = {
-    revision = 77575;
+    revision = 80700;
     shortdesc = "A bundle of versatile classes and packages";
     stripPrefix = 0;
     deps = [
@@ -30009,8 +30675,8 @@
       "xpatch"
     ];
     license = [ "lppl13c" ];
-    version = "3.49.2";
-    sha512.run = "aee13d29a7d7c386f9baa5bb2d39ff9ccbde011c6a321f07de09926c88959e3f3ae28d17eae3f7d75d548e5c84771ce2aedfd680781dfc5087d5a51c89cfbdc3";
+    version = "3.49.3";
+    sha512.run = "cbe01be931e22bf626d370d7f219b59caaae4b0b3ed2e462df8e5a8ff5135eb1304405c45b0103a49048c990193efaf000f3eb94a2e9f803b9bfed92768fa479";
   };
   koma-script-examples = {
     revision = 63833;
@@ -30149,6 +30815,15 @@
     version = "0.75";
     sha512.run = "612276c447ae075837b9294d3926a701fe172f4830dd628f6b36f7a647e9adc2313ab8f65ca9a512aa7b57ac1293fd21f343456a5eb0694f8c9983b6b47aecf8";
   };
+  kpi-thesis = {
+    revision = 81283;
+    shortdesc = "Thesis class for Kyiv Polytechnic Institute per DSTU 3008:2015";
+    stripPrefix = 0;
+    sha512.doc = "dd1083870b272eda7105f8c24ccc8abcf42e653560ed5ed39bbf236f5ac028cdb025dc6ecd3b668a5be8956f0b0b6d9b6fa5f4a7f7631dd361ff5439c86c5d8d";
+    license = [ "mit" ];
+    version = "2.1.2";
+    sha512.run = "7d17ac3dc20384cbceaefc5079b1b337718f9e95d8f20779188cbc58176e494f80b133fd4334d5e558ece20bc4bf67fcc49b9174a8db98546866a75d8b0af83f";
+  };
   ksfh_nat = {
     revision = 76790;
     catalogue = "ksfh-nat";
@@ -30242,14 +30917,14 @@
     sha512.run = "ea3659bf10ca08945ade08c52b4eba46fa01e28443bffd672a1614f917fe71f68a63d98568e23266d7becf6f6a4fed48f2d2367256a39e956bd2f1d40aff6f71";
   };
   kvoptions = {
-    revision = 79461;
+    revision = 81194;
     shortdesc = "Key value format for package options";
     stripPrefix = 0;
-    sha512.doc = "feaa9ddf224b64676d5ae8d8d5a8a4698ad7f8e2a8a389a7c9752e04922a06e703af38f4dfd0ac52bc88ecb918ecd6977220a215b83c4c17383ee227f48ae54e";
-    sha512.source = "45287bed8460453fd8d8d7a0435ed06c32c9d343553c6182d4ce7231a13610f89219fcb5d7723226d5db2a0436fd0b9c0eb0ef3f4b626bd697cdd94092b2bf20";
+    sha512.doc = "4e1aebdd2c76641b1f2a8df0e9773c23556323cc3a2ad6483350546a46eb367a6e97a8000e731a22cbd485aafb4b231e11a1ef62ac29648ca41a2892201f2779";
+    sha512.source = "bd3f99891249e472748bf6361bda63b2986c163df242be8a4f4ff5d773a3dacc048b0d7cdea8ec3239730575c41d39f6f932927cbb006ae1fb5546276b3c31dc";
     license = [ "lppl13c" ];
-    version = "3.15";
-    sha512.run = "57b7e13f9750526835a381f58f745ab37c1fff32971deb4185a83df94942a54ad4f5bc949610e548a1e817456fe1339c0160455fd94b99e9c1f1a661fbbb353a";
+    version = "3.17";
+    sha512.run = "6d62817dd3fde31212a589cadf6009bc5001e1ecb840f801a62ce0ae4a794be17823e51e1ac64797eeeb1ffdf1df6452c6d727363eb77f0d5a2deb2d8a8b1059";
   };
   kvsetkeys = {
     revision = 79461;
@@ -30310,58 +30985,58 @@
     version = "1.1";
   };
   l3build = {
-    revision = 80222;
+    revision = 81363;
     shortdesc = "A testing and building system for (La)TeX";
     deps = [
       "luatex"
     ];
-    sha512.doc = "8fec80db14ca0b4eca5334fe60c0c5045a0593391c3e637d26f34dc476ca7ed9976b552e858865518b97dfe5e4e5ad2b8736b22e76f9dd13bd427a62d701dc4e";
+    sha512.doc = "5f671da929320009a52a51e5c295c88399abd6e95fa56ae90fbb7de20082acb4be25ad0f8753b336e2ddbfdd88d751cf1e41e3e49800c294da55b05141798a8e";
     hasManpages = true;
-    sha512.source = "968391e97b878027a96b9ac265dd2f67a390bf226c27f257786fda0e6cdf409aad033da136795c92af1a8911219229669c0094f521fb748792d97a01c07f99a4";
+    sha512.source = "4200de0cb8d159e71e391e96e45187a2aa2d286a3bda8809e5448d0e708fcd36bfbd4159efdcb0b3791404c6070056f247788212b0b5c21f01c4bda3b0e65f35";
     scriptExts = [
       "lua"
     ];
     license = [ "lppl13c" ];
-    sha512.run = "12d4653133f662cc87ea867467bee9b78bd72c7dac6bac1cd4cb8d7d4d52e44928d8ffd41c6bd9887c52de6d888b82805a3d59565d16d44e007f91df417c3e4c";
+    sha512.run = "41d464ec3c50c78ab8b2c51444eaacb883c60258f87710aa5c84d24c5d617223fa0a1749d58728f7a2d6b41284235d0987403b6138c66832904761995bdb820e";
   };
   l3build.binfiles = [
     "l3build"
   ];
   l3experimental = {
-    revision = 79407;
+    revision = 81461;
     shortdesc = "Experimental LaTeX3 concepts";
     stripPrefix = 0;
     deps = [
       "l3kernel"
     ];
-    sha512.doc = "742400ed6bb4698478bdf09b25fc15c9bc976fecafa3643cbf19fed13a6e97dcaa7992299af5f51cf753df84b4f4d26ed505caca6dda1fe29e258a3cf3906ab7";
-    sha512.source = "c38144b2339e472e105dbe77865b07a3b84bd6898c750cedd779d8a831484599610095ab74705f1d42b462dc3cc7e06e03cb1c02bdaa2169f9255a0f1e8f363d";
+    sha512.doc = "f98400f9304c8bd494c2802fbdc9b2a3d9beb7dc3ca8b4a19d3fc287129a724895343ecfdf01592dfe19f5b02d8c7795e2fa2eae039a4200099cda024781e9a7";
+    sha512.source = "9b1c0bbfae80f3ddfbc7ae3865cbceea48fa33edc8037b9354cb274dafeb485633da00469e849933eb878fc6e16a7a6925636eba8b469d0265161195d52986de";
     license = [ "lppl13c" ];
-    sha512.run = "5b866cabbb568ac09687cf4dbc0a1f455d7d6a2e334511cdbae28aa3982576e50bbb951578962a6d5c230d99f6327351d8b5a8c50cd2c08dc02c461f302b8799";
+    sha512.run = "35bbdf2f3d9c6bfaa4e4eb83b885d760429af627490f92d5bdf3ceac0057a1d4f4c8a87b88314bc66df8478c35d84662357354e02fca461c1b5b5be0f7f81470";
   };
   l3kernel = {
-    revision = 80334;
+    revision = 81580;
     shortdesc = "LaTeX3 programming conventions";
     stripPrefix = 0;
     deps = [
       "lua-uni-algos"
     ];
-    sha512.doc = "cbf063f1f821761f44c2262d829b284965f680a1b36382e7b44da64d79476570507dd1a68f89961eb1ec2d0c85052f051ee186a8b7b8e22a3d4cb875b43a5456";
-    sha512.source = "f8e7799ddb51661f0f30f711b43705fb369a8e6e752f2eee999501b9f18b069f0207ea9f520b171ed2afd7ad2ef1c839cd362589b095cb5245801cad26f0b91f";
+    sha512.doc = "276db5587891cec9972f5010b649567c4af30d06f5e973460a357e12382f8dc3304062f9bf0c2ad5c969676781c746c309c4a5530d1b6a1db6b6c16a47591563";
+    sha512.source = "e1df8868e765a96f69e8bc14f5a863f903e7c9283277bfa3f7e359b21696a095978694dc62e314435e2ad5cb6fe6b5978b15261510da052af88bc257a985dfa3";
     license = [ "lppl13c" ];
-    sha512.run = "fbf78865f81a7da8884a72ce564fbc73ecde366532c8d46e47cbc4336c83f6264926093f0c48de20bdfbbc576671f543f7bd5e96744ff996a9da63daa49ac9a3";
+    sha512.run = "19168c9cdf290df36791fc0913e30e73ca9d52cccfe8b65f0abe596a205649bb1ebe5536a802c1215dce59acccfcaac9d0c85a9302d261a9d6af3c263424bfdb";
   };
   l3kernel-dev = {
-    revision = 80220;
+    revision = 81488;
     shortdesc = "Development pre-release of l3kernel";
     stripPrefix = 0;
     deps = [
       "lua-uni-algos"
     ];
-    sha512.doc = "cdfd73dcaef62acbd4fdd36b7e773828f59d64fc36a994a28aa1dbd4d9204136e084065c79b1e7cc68c24290b1a9c55d71db6a5ae39666606ff848aa28f82328";
-    sha512.source = "99ec0083de9b268a4e16a72452438047a91253cb35632f69cdeb82b86640040bb1ee40cf996b2231fc4e975b20a5d5a2783693370fb8f707a2fcc96724195e17";
+    sha512.doc = "7685383687e9f6928669064e8fb6ac1c08303fa4b9819dd64830552dc32dc22e3f66e015b13edeffcb29ee9d8c78647dc1198a9d59e3ea188770f52eacfe91bd";
+    sha512.source = "316a863301f0a8152fdd64b35a36c8bf48d7c847d78456f7201791b2e2fffe089023f38900f59491273a1b843a6aa4d9989c70988732e99a517855826bc0eb21";
     license = [ "lppl13c" ];
-    sha512.run = "b86785f966bd2b289de9a12848dcce0544903c02b064207ee6c0890b3ba0fa05b84066c2b6eb84bdecc368adeec702f7c540120195635b164574e2d2180683ef";
+    sha512.run = "50b644bfe61415adda32d93317b7db6d5b9124af6a438355490290b0f512be29a5cf40ec3e170f0e923d312b3bbdeaa502f09fafb32157b224a3b7dd86b40b9f";
   };
   l3packages = {
     revision = 76637;
@@ -30559,33 +31234,33 @@
     sha512.run = "11dabad848e1d7412f475893a0d615c207bb7fa280e09bf9325dd2aa942a5a15a0b19045a0cef9b3ea37e234fb3cf0b585c35f7c775634d143e7aba48cf17ec4";
   };
   latex = {
-    revision = 79618;
+    revision = 80868;
     shortdesc = "A TeX macro package that defines LaTeX";
     stripPrefix = 0;
-    sha512.doc = "22d9659d0c69649a93b2b5386f9502e5b4cfedd71042f0b312e04f4757b3849630b3bc92c787a0ca3a0853ea4ca90a1983e9001484ae85ab7e691777eab993f1";
-    sha512.source = "cde635a3602c5de04292e053c0f375074992ca51cb2e82efd534be6f975f7788599d5cd45091049181ca448a1369d59d5adbc2b8a919f8af690fc630f32efcd2";
+    sha512.doc = "27a773d5f238f70709d09e6c9f4b60527d9d65dd499dd09f58ac2680f8b1fa3e9e9e6efa765513b8a38d91372246b8137fe357eae92cd1056973feedac1e88e5";
+    sha512.source = "1411f19e129285e8c7745d80ce1d5545cc788b68b40378dba6b5afbd4aecd1936b85abda74459c92e84465999347851506c2d0c2d0e4a7a1c99e5d52aad8c054";
     license = [ "lppl13c" ];
-    sha512.run = "04d6380ef7c023f63192749080c15e6e47b873aa151e838a946439f5de4455cce1a872e688cf8a366363d09ddcf03cf6b588f3db0573160486afe9cbe0f514e1";
+    sha512.run = "325f77d78d93be245e53943808a2020ef926688527e36151f45f3c7dc7087ad251c2dd1db0096cd58f049bd5df972b2303aa92d6bb5ed396572430c02813f341";
   };
   latex-amsmath-dev = {
-    revision = 80282;
+    revision = 80885;
     shortdesc = "Development pre-release of the LaTeX amsmath bundle";
     stripPrefix = 0;
-    sha512.doc = "37fd3e80a3b5eed48b0a0e02ebff8fc4068c22f91a4762b482c527dc442564217fd95886464f23c4e4a9330ce6ee5fe88e2463135062afc40078f9bf4a4d7d91";
-    sha512.source = "5ee276ab203bdb07a48a33869b6853af6609115c6647c6f621dc9b977c085e0671a8c4596a9540d55ddc02bdec82566d9f329f8111f71f792f733a964fc404a1";
+    sha512.doc = "b7b6590b3efeb467f2f1c12c17811fc34516130e9dbdf8c823134be9326c2829cb804af9749cfbee51333bb88c07e604627bb01e6bf9754c8a30298f58346b21";
+    sha512.source = "e505bbfc56162a2703d90aae7431c20fc02f7af53fdfa10adc6c9bfc82d8803148ca08a63169e6288cf8deee2026077946751ff6cee13bb92293f06b193cab2b";
     license = [ "lppl13c" ];
-    version = "pre-release_2";
-    sha512.run = "8bb642a2afa89a750945dd233adcc1fdd13c996df14a70d8ace38c8f15abf9a8b8e374e31b101fe9fdc855cc97c9e4d7fbf11d653f99dde3c56a84021f00beaa";
+    version = "pre-release_0";
+    sha512.run = "9243b555edfaa76b50b2f0e132b380c09d726fedfebbe3bf9fcbbf637409ecdde7edb6ac725f9727ded9279f02f9ec5b11f2961c3baa7f36eac7a37d1f99c37b";
   };
   latex-base-dev = {
-    revision = 80282;
+    revision = 80885;
     shortdesc = "Development pre-release of the LaTeX kernel";
     stripPrefix = 0;
-    sha512.doc = "9ea37b269a1ee257f584b0bba5c8f4fbb3af2ecd9161a7b8bdef42780ed2de930fa1b6811693d62b07ffd0692cee3aee52398fcb1b74aab22b691cb652e30347";
-    sha512.source = "87505cfc797b06cf8ef5aac710053cce789669b661af53f6bc0c3e74beec5c61c88b1ebb982b16df6d58edd1b7256669cf67e6ec417b644456c5f31537a1a3a5";
+    sha512.doc = "a8618063d5c99504f7c3f1ae43f09803b15887f52b507efa37a709ef2f31a6942a4153672395b222e6880a2f9dbb5baceb4efe4a04b9b1ef9c771d49e68bedd3";
+    sha512.source = "9ba00b4b96712dcc18fe7c817889a2590a0a8f233c255f20c8802cf4dbf89e66628f2b23ff9299a3797882e1b951d1f40e00b4c74bc59978f60c7253f3debff2";
     license = [ "lppl13c" ];
-    version = "pre-release_2";
-    sha512.run = "a56ce0ad5d7f3c311610cda38e0538b930fa046d66ffde43aa4341c5c6223afe760706a305d4fdd99bf06b755536cafe9486b110f77255349b4a60ed6b5274ce";
+    version = "pre-release_0";
+    sha512.run = "4480abcf3a6be5847becfc07fe1a2ed1603507535feec6cc01781e07a5278e51d9f16eadd4e8923b7761fdaf1c4417411fcd86f963c92cbc25b3a0519d8c51be";
   };
   latex-bin = {
     revision = 80015;
@@ -30869,14 +31544,14 @@
     license = [ "publicDomain" ];
   };
   latex-firstaid-dev = {
-    revision = 80291;
+    revision = 80885;
     shortdesc = "Development pre-release of the LaTeX firstaid package";
     stripPrefix = 0;
-    sha512.doc = "5600f958005d4555743d7d7e44467acd26ca31fcf6566826006747fbb6d41fed94b6bbb014709f76399fd8f1c2ba918850de800b93cc43fad07e6293643603d0";
-    sha512.source = "8a7d02785f29338cfa99bc9202e913374f0627ccd0749e15b8983e92a6938b7c2d7134c015abefec6e86fc0dd2026525f605f112b239a7ee2750b5bfe5821a28";
+    sha512.doc = "c53d6f9d0b7251e42c396e398586564b068b75aeea7143f60dc0e473bf609ac2e1c52dc3cfb4d63afede1eb20793980558a4d325f67f1295d141d6222226ffc6";
+    sha512.source = "a0c368e5915b520ce15642d16d43be8ed90a2fd90e30b6dcc2ce543271fdc532b0f87d47794523957d47a26459a94a1dc322c5f3d69a72fd5d47a975e8711072";
     license = [ "lppl13c" ];
-    version = "pre-release_2";
-    sha512.run = "8704a3e728634f5a31a8b7580878ad1a504ecaf096c87fb3e97cf843e930816f9e00c7cfc725d42f74d306cc7ca9f79f4baf30f3d7f8a3c4b8c45357cd714f68";
+    version = "pre-release_0";
+    sha512.run = "3d39e659a99e6e1b2b1ee7ec4357b7db9ca017d9f91a3341312e5f1a8bc50d12c91b5d51d6bf80814e1798ade35aee781d9f5e635074b00b564b36f6599f2ec3";
   };
   latex-fonts = {
     revision = 79618;
@@ -30915,41 +31590,40 @@
     license = [ "lppl13c" ];
   };
   latex-graphics-dev = {
-    revision = 80282;
+    revision = 80885;
     shortdesc = "Development pre-release of the LaTeX graphics bundle";
     stripPrefix = 0;
     deps = [
       "graphics-cfg"
     ];
-    sha512.doc = "2b4ebcf14e61efe5ab8c4f64244c43719278d1f23ade0bad029e32097ba7d47519554365db57c9715c03f6c3338387906ebcfe5da3a5558955d062a7c0719b2b";
-    sha512.source = "8db9f8dcfa773dc9846c9af762b968ccb4196def68cd22cf935452de08152cbcb5cc05dd797216d13c76c4c9cc51ffc7f71c8d5a84519adc69bc1ea017b88017";
+    sha512.doc = "3b64638bf074464dc4b7dccabec6ec9417edc6c3924f37bba23fb30d9bebddeddf5cac90d8a7e67ab7bf5663d5254fff23c939d57f9c5a11ef3da50e3e9924d6";
+    sha512.source = "006f061ac0c2038700be023fe0cd23c2877dc82616daf67a2f9dbab7966bcc0784de3bbdc7ac51524a1f259d4f28906bc6db11c9b8123511c5e75f6e2dba548b";
     license = [ "lppl13c" ];
-    version = "pre-release_2";
-    sha512.run = "cf734fa54a62aa57db80b559c1de4cdfd038c4d1b5c03c75b9310141d616183be3fb556856997273d5f33e41e293d05f48649f3557ae877dec5d28a03c6ebaae";
+    version = "pre-release_0";
+    sha512.run = "6a42dd8f9efb8810aceb17705df3fe7c64bd04f4ae9811936509c5868418e0d6e4dcbc6b83b5b079a08816e5b1428d4f9ce951d00af4024d9a4aaccb3e6e99fa";
   };
   latex-lab = {
-    revision = 80377;
+    revision = 80868;
     shortdesc = "LaTeX laboratory";
     stripPrefix = 0;
     deps = [
       "luamml"
       "pdfmanagement"
     ];
-    sha512.doc = "7e7b3697c4bc52ca4494c6a59030ae303b43783994c1d9a11cf988d2f6ae29b080533b2b4cd46c4bc076492c9bc17d9c74e80c982b4bfa6a5abb8979a3909244";
-    sha512.source = "b482c2ef539b82c49931a8003f00f43701db4e5b2982426a1ba02e80943df22a92003f61e5109b98c30a9f25760abedd4098bdea614319f4b7b0784369c0d3bd";
+    sha512.doc = "5464924392195cef197d4b3592f28dd06c4880da34cc8c957bd26c683436dcdb753608890e66cf4a390d6aee8960458226175435cfcf6d520c564b8388d4e05a";
+    sha512.source = "0dec5d1681666ec9629ec1ac6f58db56e6f1511375bd2f615c8303cacd79bcec600d95ae469ded8b74dcf171c2b4a3f30ba6138f122ddeae9f746a2144eb14d0";
     license = [ "lppl13c" ];
-    version = "2026-06-01a";
-    sha512.run = "f5014fb534b9552792eb9af4d201c6103e32f3fe2939120bb591d101fc5027cb6ab9f03b42babbac035825ab5647a003d64327fae83c06d707b7084dfe5b4861";
+    sha512.run = "b99bacbe843f247e67aafea06bc55585bc70a2679cce70dabb79177e38caac7910556488b65c511be7be9907d042b614d02d40e66fac040fc410449108b2c7a8";
   };
   latex-lab-dev = {
-    revision = 80369;
+    revision = 80885;
     shortdesc = "LaTeX laboratory: Development pre-release";
     stripPrefix = 0;
-    sha512.doc = "ddaf52213d53065a9dc620e9760846c6e05cfab051b37133f272c52e0558655d43ee1037e6622ff60baed0b28cf211b2aec9ae611d3114e3d9bb617da8e3c463";
-    sha512.source = "3adf238463450c627ea448f624c9c994f0c4b55fa39fc9c04e1649bafca656ed9fcfa987896c06c5a8b6915e28ea720b395c83cf20880c425299cb322aaf34fa";
+    sha512.doc = "609caf2cdb18515976b4560e56317c58e2163d04923255fc399b452a8c886de3b4b738f75b84eaca87d1197bb767e9a577e850ff6856c31e93f2fb60c36f2141";
+    sha512.source = "a2aeb71b7d0878fe54b92cf332bda838ffc65cdb6485d216581d6e549a238851f35e221c12d2b1dd5e8a9632a8bf39022ea3196928e4820293bc2d951731de79";
     license = [ "lppl13c" ];
-    version = "pre-release_2a";
-    sha512.run = "9dcde54a1a360c12be3d6fe47bea217dc903c3825679ce85daa537dbc35be95cbde67d656b3157f3f2d1e0e44b334b512f4211b52859809c4e4af393ea57585f";
+    version = "pre-release_0";
+    sha512.run = "a7ade6cb45e967d619bb887ac67f1119001ba47af840db88986d7b800c07f85cd38bc481d69da4e1851725f01c90027c901367736498e40508d5dcc3549c2d3e";
   };
   latex-make = {
     revision = 79369;
@@ -31000,22 +31674,22 @@
     version = "1.2";
   };
   latex-tagging-status = {
-    revision = 80400;
+    revision = 81235;
     shortdesc = "The LaTeX Tagging Status data";
     stripPrefix = 0;
-    sha512.doc = "f1365599093043d645b45468eb3ed8530c6d7bf08a6208426ec7003faaecdeead8f7614690f69837892168838d89483844c130420bc59b5f21773d63e8b018a6";
+    sha512.doc = "6e0dbb9a93f6844c117483f23450076e9411a6e61e5e42117c2de74bc1ad04531811c81f8c62d10fd670b55acb3ecbb744832fe8bb42278284f23615a18fc260";
     license = [ "lppl13c" ];
-    sha512.run = "e5dc400cebaa2470d6516462bd7cb86dd5e5e86fb8823aacf9734107e70b29bd001cc9f8c1cfa0d50e71ea5ee2433e2b333e35b6cc524d294ed50af6ce1312a8";
+    sha512.run = "2843008038a6695e01d8090c927d59e14ebb0737757e734f66138a3604642a526729256a09a639719e60a68cf5ed738bf3c0b287c75dc71b8a50c0600e71f7e3";
   };
   latex-tools-dev = {
-    revision = 80282;
+    revision = 80885;
     shortdesc = "Development pre-release of the LaTeX tools bundle";
     stripPrefix = 0;
-    sha512.doc = "ca2dc34b69b2cdae59041058975bb7d3b17d976bc7bfd059d12e7010fb9d86b4db01626213c42e452b973b5f8029d8a614a373d86f26194762f3504a58a37c38";
-    sha512.source = "0524e4b9b3299313ea1ddbffd0a16093914cda3a622f06f6cb5044259a26774fa45cd36b4f83656678e309c6bbf66d50c3c46d5d548f5532bdefb62fff9de1ef";
+    sha512.doc = "94f324aba757c9f0fdbe10375fc661269e33ecc5502c5d147d30af0ae711a967a54a6baac2835c0f91ad1e0c140fe0554ef69895f980b78363c900982181e028";
+    sha512.source = "9a533aa9bc797fa5f14f832a41534b23a66613f18f03e35eb73ac99e5dcb25856830f8cf2d3887133f9d1856f30d507efbb52cdff5ace85a6a41a837b50a1b4a";
     license = [ "lppl13c" ];
-    version = "pre-release_2";
-    sha512.run = "4cdf4aaaf0be462ee68d8e3a6ab13557f6f1ca898b8dd754e1f499254ea5e9b16831018c336cdfbaea30717137680df5bbded8d08df83c12d3b73d6030be87cf";
+    version = "pre-release_0";
+    sha512.run = "6b4bc8514d7b54f880119e96e83755f81afa592a0e0d60715c7aaca3f1b26b2c3f899b7a7239347b06253a81e534a78f79826d53cc63496ff05aea2a7bce95ee";
   };
   latex-uni8 = {
     revision = 49729;
@@ -31035,10 +31709,10 @@
     version = "0.7";
   };
   latex-via-exemplos = {
-    revision = 80001;
+    revision = 80987;
     shortdesc = "A LaTeX course written in Brazilian Portuguese language";
     stripPrefix = 0;
-    sha512.doc = "b3aa1b8cd8342d20b5223ae9b733e776d79dc5f1eabe2a1612ca86ab00dc8c8b9bec136be2ee7228186bcbd516dddf7af132bfe871cd4958408a8f3dcafd9992";
+    sha512.doc = "185c2d1d0831d0bffdb418566a987d3b53f0c6ba516b82adc160ec71a06911fa908e70bf23755a948bb80bc8c6718789f0fae79c84d909a14f10cea480e46053";
     license = [ "lppl13c" ];
   };
   latex-web-companion = {
@@ -31137,23 +31811,23 @@
     version = "1.0.10";
   };
   latexbangla = {
-    revision = 55475;
-    shortdesc = "Enhanced LaTeX integration for Bangla";
+    revision = 80816;
+    shortdesc = "Writing Bangla and Assamese with ordinary LaTeX";
     stripPrefix = 0;
-    sha512.doc = "8d8c686edbf3e70e70fa577c7d09f2e3d3f1ab938253ed01892ba030be0ba948bba48d67503a6f215628e03160bb32878f868d8a72b5a0d65ce3400fb9011ac9";
+    sha512.doc = "ef99371327d5fd7305cd74e2a6c9c1cff48e119c8b2d41b3c567eb2190c0e4412c5eb496660d467196774f8fc45f45fff9b2f5127f671f3f05c827af7ef4641a";
     license = [ "lppl13c" ];
-    version = "0.2";
-    sha512.run = "8b61b8aee0e95339b356fa85b9bb7ad3833ccf410267eb31a84a811c25c4e34ac350952fa26ed6461468bfeca37121e809ba560fbed7a0d8e747613708ff7795";
+    version = "2.1";
+    sha512.run = "33a566ce14a0e63e04e4edc7bd2c69fd064a1cb2c0f352c9aa523c2c37210895a0194909e35785ef025eb8eff875610399a1a7ee2669c16afbf0497d2fadca29";
   };
   latexbug = {
-    revision = 79083;
+    revision = 80641;
     shortdesc = "Bug classification for LaTeX related bugs";
     stripPrefix = 0;
-    sha512.doc = "bc1b4fad7c049d7d3f48bc08be885afc4b8b697b289f2dde94273ba41a23e5ac95061232f295ddb6b34c0d77bea4e97b1e5b0ad95c5eb8c0ace9c9fa88560e8c";
-    sha512.source = "02812988991263a9e0f8b0e91863d35ff3a23d51907394fa0c3a50ca592522e306df9c3d81551ec189fd9a3dba0cb4504a0d344d4bbc4cc7cdc1972283ed9477";
+    sha512.doc = "6a3a1531aedee02be9df21c8ee6e8903ff75241ad0ed972b8f70b6f98d9f7a4f0e0b9367433c7897d8b5b73e87ebb45b0719ee50c1d14612c8031f0cbaba915e";
+    sha512.source = "8e511777f97ed93fab37d3a055a9509f98f5095dc00c094cb644180592634d6a6547f413a1f41a9e04d1988e8398120ce2babbad98d45932797c4fe662c216ff";
     license = [ "lppl13c" ];
-    version = "1.0s";
-    sha512.run = "606488aaf31cfe26e7d5eed3173e6c3a4f3111734db4778dd59043b082a85a998d97a94a35b740d4ddc79ce625e26520ee671160eecfcf46657e87d52f9d08ec";
+    version = "1.0t";
+    sha512.run = "fc3208717fefa75a15b7eea478d4b8370fd50451450b17caf4e4309a5a23707d61138a7c7bb58f7f64e66ca3aa38604573dfa0d31353ee6c9f3c4d772de15f84";
   };
   latexcheat = {
     revision = 15878;
@@ -31276,13 +31950,13 @@
     "latexindent"
   ];
   latexmk = {
-    revision = 78335;
+    revision = 81297;
     shortdesc = "Fully automated LaTeX document generation";
-    sha512.doc = "2e87c86f3e7b1d2553cf8b3ebd6cdd32a0b8bf38c90e3d79ec8c35e02e0e52081b849dc807327b9fd2bf3b4f7ec081152a53a06a652322f95314b001d9c6c868";
+    sha512.doc = "9aebfe692b4b7c80ec8b9bf67a7f9526f26a5c5dcb82b3434daa0db1441de5a90d323c56519301df2cd321b3011a44a70fb3e4c25dd284797266e93f0534ad96";
     hasManpages = true;
     license = [ "gpl2Only" ];
-    version = "4.88";
-    sha512.run = "6c81b6c490ce931518ad49cd4e2876c40c38c20ef0897f580eb5b7f2af7bfd0a16c25beb283ce8e9c0128948339d321a2a03cfffee4d1937ae33487fca60ce88";
+    version = "4.90";
+    sha512.run = "ac3b559457f7d5f5fcabf78176e492d523557a4b2877f98134c353734d6da0026cbaa4f0f63a272b0abeb3f157eb46a69911bed1f3ee655f1dc91c91e0d43e6c";
   };
   latexmk.binfiles = [
     "latexmk"
@@ -31342,14 +32016,14 @@
     sha512.run = "849b0e0fbd15b45cb31ed4856b0eaa190c26437a1965da2c860af62b65cbb000b590320611e96c5a6c4cc63c029c31fb352ec44d96e0704eb52c70ee460abcd3";
   };
   layouts = {
-    revision = 79461;
+    revision = 81063;
     shortdesc = "Display various elements of a document's layout";
     stripPrefix = 0;
-    sha512.doc = "1e6017d9a8d7d0c3e94cf4062ab828f452a761d021dee258bab5a8565236cb42bd57d8c27977b9acb7301a71b2abdce723345a03877093110a2a9a607947f503";
-    sha512.source = "0e3df446c3f0e777ef3c8114a63beb0f360e077440eeeb53a6cdd806927c44373e09be43dab8332fd895f611ec7db1f2abe9fcd5da901a564d8bc88ce837f6b2";
+    sha512.doc = "0bd11b50715af088477d17da9aa5658bb448a03b453991bff8a3ad3af5bf6f6bb5699e0b2e8354c1c0192f54a6cb37cdaf9234f047eb17f3270373e2f0f6a981";
+    sha512.source = "60ff7cd64ee574f5e8b7e732cb75eb8662d8e35be37fc2ae8cf16597f9d1fd580a5108940f38a7d69966f3076a21052ffea1b90a4a1018b9f18a3a6b9cbace3c";
     license = [ "lppl13c" ];
-    version = "2.6d";
-    sha512.run = "f900f988e8e0c4ceec17457258e7c1be794ff2217664ce6ebc3cef3effe118721a7a1a3fe8a4c7498eb0a68f623e765cb39cf32c8afe6d43e8540b2f0bd74eb5";
+    version = "2.6f";
+    sha512.run = "d62bdde70a8846461538bbf847cc11c8a846517962c708f5dec8a2add3b89d9c3ad6fe0ff8be789c1eac164b2fa7e8712d78035d99143eb3cf05f9ccedc2ab7a";
   };
   lazylist = {
     revision = 17691;
@@ -31359,6 +32033,15 @@
     license = [ "lppl12" ];
     version = "1.0a";
     sha512.run = "5ceccebce9cf3ff0574c471141f94b919d14a7faf1b5c7b5e09eb079aee11cb95bdfa7d8b26fb83e99875818d842cbd64733ab7cf7b7024f04f661f732a3fb04";
+  };
+  lc-visualizer = {
+    revision = 81220;
+    shortdesc = "Visualize and reduce lambda calculus terms";
+    stripPrefix = 0;
+    sha512.doc = "006be441ac12f993b1adf2c388565eaaae00031d28fc546e5f4362316f299a39fdff91bfc89df5ea8f11660b3264b33e9ea3d09643638fccd1f53d1fe56deed0";
+    license = [ "mit" ];
+    version = "1.0.0";
+    sha512.run = "ea754d102d05167c7373bfe423bbca3fbbdbf3a7e330d482849001499c0c6c176402a925bca069349032f852320ffc21bba0a426540e6b84e40c1d26d378394f";
   };
   lccaps = {
     revision = 46432;
@@ -31452,6 +32135,15 @@
     license = [ "lppl13c" ];
     version = "2.1c";
     sha512.run = "cf1b4a05a2cfb112488caa86076ad89024163c85962e4444860760aed380bf4c692ffde134b76f70496d7afc0a9c78052aae6eed5f90c6839d419b1ce778813e";
+  };
+  leanify = {
+    revision = 81545;
+    shortdesc = "A LaTeX article checked by the Lean proof assistant";
+    stripPrefix = 0;
+    sha512.doc = "6fa40300d24cafa1ec5871fd2c1149a4e8de9234e4999934f18f73b91268dfdc44d3a59560adcbfe6b7f829e38c6608d7ee6ccccdd06b53631875dc71577c113";
+    license = [ "asl20" ];
+    version = "0.11.3";
+    sha512.run = "25e6fdb4bd7830c255ef95f11107b272eb07372845a25bf911514561d6320ee0cb123136d21409c0ac97aa0c3edc479f921a98ac297c4e5c92f41df130bd278c";
   };
   lebhart = {
     revision = 78004;
@@ -31782,13 +32474,13 @@
     sha512.run = "234dc32fa5b1f1c7a974444b264a1c258b7a12e1658f45146135d3f75ea8e94b4860282da79b5cdeb587c65f12d7476006d8546505c2842c306be72f51ee21df";
   };
   libertinus-otf = {
-    revision = 77682;
+    revision = 80844;
     shortdesc = "Support for Libertinus OpenType";
     stripPrefix = 0;
-    sha512.doc = "7506295e99cfc9462f18c9023f6993782e54d1b76bc77def2d20a705f72eb4e9f8e5ab6239969f9b60019233cc8b4494bbd8fcca99bd34623cb8a0911cb43349";
+    sha512.doc = "01dcc7f6e8c53250e913e84cad168aa4437409d7b1cb1211b51df4bb634c6194b545de49b6c3f8fadf68475816d87635e4ed33f93977066c6d4e0cded0382aed";
     license = [ "lppl13c" ];
-    version = "0.34";
-    sha512.run = "8361f8306968b7f159507a2a6b20775c9294d97f98d14f91cb550eacc86c4d804c7ac29eeab642d89c8317238aff5df340e1014e092bd5c546d0054db7a70e8f";
+    version = "0.35";
+    sha512.run = "f2be2564338a6631058a955967b3b9127ea8997bd4b7e615b7c571d46b10126d1e996294f3f247736fa3a2e7f9fbd88b936b6cde5d6286a821e1d6208d7e74be";
   };
   libertinus-type1 = {
     revision = 76891;
@@ -31896,20 +32588,20 @@
     sha512.run = "6cdc7919b24c8672fbefe810620ec2ae34bc42498c1d3570411c8215c4698bb40e5f4e39301a01e77741e7476c92b4ddb206b53085a95cfdc0d637490cd6c460";
   };
   libris = {
-    revision = 79618;
-    shortdesc = "Libris ADF fonts, with LaTeX support";
+    revision = 81011;
+    shortdesc = "LaTeX support for the Libris ADF font family";
     stripPrefix = 0;
     fontMaps = [
       "Map yly.map"
     ];
-    sha512.doc = "81ffc725583993f9d4738c9f76c9e4715f88477a7973c5ea2fbaec3ef14e2765a9e04f9db5ba1843bdae3219995521469dc4d83fc8b289cf331c156cfacae0ed";
-    sha512.source = "e3143c4a47dd7b9a27698e9a06d38771d0dbe0d1ffadeddf7a0c618b8fc68675d6f0f546f823b3695c867f7cfa555736d2ab9c7a7c3a7b983db360966f722416";
+    sha512.doc = "05b7032e9eda148ec0b7513356d4a36170896f49eb6125ff079db3a79b810439012b3a22a09d77063710d6b2d87881c632733466335d4b299165d374484f603e";
+    sha512.source = "d927648302fa2ed9f291f28555450f793c29e0ce66171989997fd0ed2b48a67e84f76b50734c2caa385abb2c98e167f82778884386680367d69e6286494f90b7";
     license = [
       "lppl13c"
       "gpl2Only"
     ];
     version = "1.1";
-    sha512.run = "ca4e960af3c532eedb8255fc6be27095d85e8106c12544db74195aa1fae194080fb8f5f567051270eb947934886e2c1eff8d0090089e824c8902ca9f19674448";
+    sha512.run = "4c80395059d8d3ee6b64862f0c3879695af8ceca2129e6f401b516b78576150b1266a9c55586350a119ead3f601c5bbf49ffd7c6053a423b6f4eaf4e09c7f398";
   };
   lie-hasse = {
     revision = 75301;
@@ -31939,16 +32631,16 @@
     sha512.run = "ee886f200f3d41f2f4ff53afcaf20507c872860f0f4d43759a15695099c46d98ad59cb84ab2e711b0d2afbad310aa8ae10b24db6e9d003983974d4b5a09f7a8d";
   };
   light-latex-make = {
-    revision = 66473;
+    revision = 81099;
     shortdesc = "llmk: A build tool for LaTeX documents";
-    sha512.doc = "f5bb10465cf3dd983f59b101f6c631e202ce655282319c773cd0d83c0a9a8a3b9cee7790ef1f803b0c68215b553a2668d861a51dd9ec35b2dfe4b07ef0cf3a08";
+    sha512.doc = "ffac32fb458f53e3d85ec975a0f928825c88615a9c9696d7cc2ae3574fdfe0359b76c5608ada2045120d2e907f50dc03898268717036955f73be4808e9b19017";
     hasManpages = true;
     scriptExts = [
       "lua"
     ];
     license = [ "mit" ];
-    version = "1.2.0";
-    sha512.run = "1ede05b31d3b7acdd0f38b19e83b4258f05ddb184343dd36a46f142adca9f4081631d687411a1370be880dba5e3c6ad3f1c21108232e8b8f4fd03fdc1f3ad60e";
+    version = "1.3.0";
+    sha512.run = "5c87c7d967a05ac83f9e66d16661f333214b1db143ff2a01b7dde0bf8d43f73b5e4787bb6a8fd26b8221468bfdd9232edfb69f793c1652a49f8bfc4a50bc801e";
   };
   light-latex-make.binfiles = [
     "llmk"
@@ -32021,13 +32713,13 @@
     sha512.run = "351256b573ac4999e5e203deb11c6762c917001eae2b9d7c8561070826cc55cc0ad669b9261062f7fdfbe2b3f3e9448083122a6f176cc5b14875a307a18613a5";
   };
   linebreaker = {
-    revision = 77682;
+    revision = 80709;
     shortdesc = "Prevent overflow boxes with LuaLaTeX";
     stripPrefix = 0;
-    sha512.doc = "02fa43505a99717d4c738aeb64fc94973508ce6674bff48874e526cf45c0e7d1b261f367189f7ad364dcade21232d54799696dfea38b6267ae61b147f793d5ba";
+    sha512.doc = "dfd4a009820b5ee9e02918b166d4433f3385f4a7111f7071a9bfa98e6b624b4053a0d4ba062d71a661f20233edba240eab9373ec0253550b894b7a5b4c9e9dec";
     license = [ "lppl13c" ];
-    version = "0.1c";
-    sha512.run = "3fb817722464b3d292ac331b9bfb5fd94c4a666bcb1dabbcddb809dc157b089399c9c3df2291f212307a8e3d5a7392a7321485cfdf0a3e1b0dcb23bff8a90490";
+    version = "0.1d";
+    sha512.run = "4caa705b7b6df903c94b889dec0089c0b5c8669d855db58682ff333e6fd93c50293e6e0c1ec51ac541fc0534073bc06a3c907a17e51bcabad4be0bd12368cdd2";
   };
   linegoal = {
     revision = 79461;
@@ -32049,13 +32741,13 @@
     sha512.run = "316f18f9c432690dd9d0d3cd6031f5d6efb244f878f02fa6b57113683207f669fa945d1df0f618b9f1e1efd26c7daf259687b692fa0342d8704ffaf608685573";
   };
   linesys = {
-    revision = 80591;
+    revision = 81570;
     shortdesc = "Typeset linear systems and expressions from matrix-like input";
     stripPrefix = 0;
-    sha512.doc = "102e2c6a3b4e49aa044602fffd333589b09fc3314544d4ed0aea8fb1c207f452507a4df46a35397c0c3c0e020fb89f07b93557b2753294941d3e401fe684e31a";
+    sha512.doc = "f94bec6fe412cb17b712bdb98665b48c55517792c9c27a06a79fe6c20558c43cb5f97619f433469a1cf38025bf56ba5b4b3e48039984062c96f3b8ee12030fd5";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "54e3d37dacc3acc8913fa3d3083bfcbd520d6ebd7bb470615269143e1018576852c4a98912d90ca480805bd4da2fa8ef31e08b04d20eb6275ee2e249782b54c9";
+    version = "1.0.1";
+    sha512.run = "ab639d884a2a46bbdb68b1e05bfa953e30a5190f2355f88c891e9f5f57a569226791597767d04494a3d5ff5c980d38c9a5bbd8d36b10151544c5529405663a9f";
   };
   ling-macros = {
     revision = 42268;
@@ -32075,13 +32767,13 @@
     sha512.run = "449cffd6dd9cb9e6b91434788c051b21b0bfc74d8203de777f08307c7cb883472c436a146fbc16b1c10e42389ce9a961a3c3b9d20fac9563bc7edad7dd6d5b4b";
   };
   linguexx = {
-    revision = 80508;
+    revision = 80950;
     shortdesc = "A tagging-aware package for typesetting linguistic examples and glosses";
     stripPrefix = 0;
-    sha512.doc = "bba880bd21993f988f7aa5a59bce859b278d8b4c5194e9da7abfae951fa92a562cebb3998ee15f959b2b7f3be7754912be21f9348a10b474160291241f4fdecb";
+    sha512.doc = "e4954edda06eb9835258c985e1c28e4807e2229d5b354472e9ed63fad5a6beb57a38e11ddd23ee8d7d3cd8e325d56cb293e9cdd37b00927420491889dba2d61b";
     license = [ "lppl13c" ];
-    version = "1.4";
-    sha512.run = "5e88b33db26fa7a280a6512693d26e1c737e84a42f5379d4298c12e52c7cda2abb5f196a1e1b5101846c307d70f48d44c33f0ffd6f8e9d01a2aebdda0f7fbb1a";
+    version = "1.5";
+    sha512.run = "0ae89fcb6a55c8535d53838dc62fcb6ddeb8764dec77f99a8ab73b52ae83a06d74bbb357781a0af394faca76d0949a16c811f72716b2167fd419c9daa8f29bf7";
   };
   linguisticspro = {
     revision = 77682;
@@ -32098,14 +32790,14 @@
     sha512.run = "50f319a39918335fff0584af9458d78f4de0dae44038e643d00e51408e79e0f445548e3d4cbaae92431d263485eb2fa329b4c149e90f51f51ed8c7a5919a33cc";
   };
   linguistix = {
-    revision = 79010;
+    revision = 80905;
     shortdesc = "Enhanced support for linguistics";
     stripPrefix = 0;
-    sha512.doc = "9049df1119fe10f90e4ae230279ec2828d06aee13987977c77745e7752462d54c35cd1426c9745108bf10ec170cf4e9fedddadcb1740735b31555609c5480546";
-    sha512.source = "bbd8c5ed34ff6c28b4b11d2d80c4f2c55b959ba45f8dab5bee803ac37696e2860a185dc4753117f0ba40ef2dc3c01b6c374b1c2b9d456ce880b2597bb6bfd599";
+    sha512.doc = "a238a49e42cac15803abbdf821828ed095b756d4c1d049cee2c4badab4d85a291aea84cbb2c14a57dd3b509b5daf893b5d85c8da86589eb1c8fc01b91b95a54e";
+    sha512.source = "8038aff9638c81e12c6bd78bbd152a05fab2e9e134e3f34c1cb9881ad4523881aa0110a3ddbfaab70440c2425473e56ecff36c202ce3ed327839463ffedf234d";
     license = [ "gpl3Plus" ];
-    version = "1.0";
-    sha512.run = "a1ae1dd7e25701c8d2e703d3eec317d0e318226bb2500e2791ddc65cd9407f3a323b765b1681fa1ec662ae0aacda787c9dcffd178e8937103c638980db19e1b0";
+    version = "1.1";
+    sha512.run = "1b779bae92aec6e776c15d037bcafbb3f20a0fc4ed296082168da3e85ccbc191c96e7615063d00f2e9a673240262b782bc9bccb6dc1286f78e0b15dd4df25db3";
   };
   linkedthm = {
     revision = 75860;
@@ -32143,6 +32835,18 @@
     license = [ "lppl13c" ];
     version = "2.7";
     sha512.run = "a9849a0f6c291f87308827a096f1e20129776c5f5487ed49b07bb76cb96204b99c19e0dbd02f3c7405fcdc8fd34ee6da402ae7b600505e967c6d64c44434d359";
+  };
+  lisnoti = {
+    revision = 81556;
+    shortdesc = "A sans serif font for text and maths";
+    stripPrefix = 0;
+    sha512.doc = "52bb642bd127a952c719e848e9915ba486aadb107d4cf1879049818d2d3eb9fc4e14e72ed8da0462d373bf7edcb4ac0b0fabd6af9450ecd65cb82525486f70f8";
+    license = [
+      "ofl"
+      "lppl13c"
+    ];
+    version = "2.012";
+    sha512.run = "d19bd41979df4536b217aee216e1c6c5d38d6d1a1005f3e6a8fe26325cce2cced795c6bed951f69a80945c04bf837910267ccbf902f3a3b07a02654a5306e0b1";
   };
   lisp-on-tex = {
     revision = 79842;
@@ -32321,6 +33025,15 @@
     license = [ "lppl13c" ];
     version = "1.2.0";
     sha512.run = "ded1d0ad62120e6665653575e6641a9bacb1fdd18b168f7c4389e2d8bbca6afa8cf15bbb7cf087f2ba502f85bb492dfd5d79862e03d909227666af7d8860d47f";
+  };
+  lltgetpos = {
+    revision = 81566;
+    shortdesc = "\\pdfsetmatrix-aware alternative of \\savepos (and co.) primitive";
+    stripPrefix = 0;
+    sha512.doc = "e9858a38e128bfafa65b8286ca3b86d0af588b4364cbcdd0326484779a4c1c8d6513f0225cab8fb224cc5814fcc9843f560c6d29f176efe4583b3a55800ba0f7";
+    license = [ "mit" ];
+    version = "20261214.0";
+    sha512.run = "778833753b5902d637cdd9eb291a7dd71ea48c7c12e2d03aeb005ca767464feda8e70b4b9934c3bee4525535263360217bbdb03a292956287ecde89cfce6ab6f";
   };
   lm = {
     revision = 77682;
@@ -32901,6 +33614,16 @@
     version = "2.2.3";
     sha512.run = "11b6e9cd22967fcaeb03a6da95a5d516b43bb14292d85540e41f555a281a4f08d9994a84373650f159ea53b1f37d51ca0c09f0667123f6271aa3ed0ffbf95f76";
   };
+  lt3matrix = {
+    revision = 81278;
+    shortdesc = "Lightweight matrices based on l3fparray";
+    stripPrefix = 0;
+    sha512.doc = "1468d8810c75f4c2f1116af5c1195b9beb19ad6f04b0b37a046270087f71631a54e57cc498f7423ef428110390dccd15d2e2d730304e54909fb7d9778b2f1e13";
+    sha512.source = "e4567707f7afbfe90f47fce3064d870eb6e5e43d990208c38d5c0c3fed080d8d6c124d6b3a53013482003b9292f427132a25fc9590d0bb18e33c3cf671517f31";
+    license = [ "lppl13c" ];
+    version = "0.2";
+    sha512.run = "23dce17f34db6af02108722a023d056861a17098e4d6d2f68a05e12ad7902dcb4d04ecf306581ced99244b388bd529bb4fa4330c34441f18f21dc8210461cbce";
+  };
   lt3rawobjects = {
     revision = 76924;
     shortdesc = "Objects and proxies in LaTeX3";
@@ -32940,23 +33663,32 @@
     sha512.run = "42e634e7c3018b87825e2bae40513eeb757520e1dba1b1b20244bee2d0fadc4663cbfa0dfdf74fa71f7821f47c41bb7c873a64cc68e153f9b7207f6a8bf3f8a9";
   };
   ltmermaid = {
-    revision = 79002;
+    revision = 81425;
     shortdesc = "Embed Mermaid diagrams in LaTeX";
     stripPrefix = 0;
-    sha512.doc = "3fbe9dd0b77e6efe6202128b5a1fb9efe83d39cb7aa45977d22b527697a6d360784c84de663d8c22199220f82ffa378d31ab8eabf00e2f01415f0229ed84f12a";
+    sha512.doc = "d6d692964011005c088c601ed0547c21bc123ac760972b685c3d1ab4bee71ed60346f896477a8e9286f752d1dd33b6a9fb38f6b760503f029947413dfa8306ed";
     license = [ "lppl13c" ];
-    version = "1.0c";
-    sha512.run = "198801e925f9be43a9bda785b520d85fa8d16f68827aeaedaaadf2bbc366225a5124a8d9856c56699c30d7e69c977dbcb40a4d07687f405fcb3815b8f32f0352";
+    version = "1.2.1";
+    sha512.run = "8e790f4591c20512c07df6ff0bd5614e8df5d82ebb2eaf42582adace2685991262f9926628c0b65c0561234c25894d617fb65db850dc570cf2178adb9bdaed91";
+  };
+  ltsaskaita = {
+    revision = 81038;
+    shortdesc = "Invoices in Lithuanian with the total in words";
+    stripPrefix = 0;
+    sha512.doc = "cc7f39d0546869cd637c87794a6936e07758c7670a663b8894697552f810b923e43aeed9b967eba5f4f2deb265be8634ac552fc4441575cbef601189f58b7eba";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "3c5f981dbc53dfe2b9025ad2f5e3b0fe00ee2b8d6db7029b90f0c32745af48f54428219e9fa4714804fd3019e103882c7726083b3506848edbe26a33e045fe82";
   };
   ltx-talk = {
-    revision = 80620;
+    revision = 81594;
     shortdesc = "A class for typesetting (accessible) presentations";
     stripPrefix = 0;
-    sha512.doc = "e03d571b1b5454c2f07e696d9c0517a754e9b7cc3f8fbc6a217d4413cc29eaa7f217ff1eb95122f89f4fcf90ed35ff6106b8b7bfa29ad1f4b9732b9212961dcf";
-    sha512.source = "08658764a41ea9fb25ff70f4b3e14028a76436b868b274bd70ce8aaae9502f1f42e779f50add9ee4ea21c0bb5ac2e841ff6f93138fccf232ec29d78bf733e667";
+    sha512.doc = "fbacefca827321084333d18913210600e3fd7987a9e7309cb8a1f975444ccf4f25bbc30f0c028e4054154acfe03630df00cc35c0ef3f105ec2898daf925b6328";
+    sha512.source = "6b93e226d473f455cc257b314e7c0f0e73482d09afb01a95695dd175c2f495dc90edd90697928b931b755537f6ea65575bcf2f6a1685be05c5a3690f91e895f1";
     license = [ "lppl13c" ];
-    version = "0.6.10";
-    sha512.run = "38604e0b9f70b492ef326083a4b42bf963dc937349c982df773fa651452677ed01c9b96c2fa20ef8d17a610caa18351d51fb00bf3cbe3f98c618554a80dc26db";
+    version = "0.6.17";
+    sha512.run = "a568ad39a40bc2fe872ea64f8edd94ee36c877635412c1fe0ce53c3d5ac2190f38a1c466f0e524ac823e448353a0c708312a7925256f52d85f496751322999fa";
   };
   ltxcmds = {
     revision = 79461;
@@ -32998,13 +33730,13 @@
     sha512.run = "bb808c7fc1d3fdc7a4d065822a5ff67113bd9fa47a60762b5674040c52149cad14ecd2d0612216b15bcb9684e65e9b51312f83f14030e66de37ee30dabbad434";
   };
   ltximg = {
-    revision = 59335;
-    shortdesc = "Extract LaTeX environments into separate image files";
-    sha512.doc = "05f9639a0224c779276a3b7f19450c93e255c70680fd54292e1ad41b3c89aa15dc187d58a73475ed9a8f7279faa0f3a0ec15042e75a52c70d78416ec46255b44";
+    revision = 81332;
+    shortdesc = "Extract LaTeX environments to image format and standalone files";
+    sha512.doc = "2afec3aab7b33f252ed355268a1cf182f2d93cec50e9b87e04549e9ed950a2d57af39f389c580bfdf2365bf1140de709262fea3cf87ee36899d101c86263ec26";
     hasManpages = true;
     license = [ "gpl3Plus" ];
-    version = "2.1";
-    sha512.run = "0c91f46da529823a96ef441ec88d6d3c077a8bd5997bc291f55012e0d227cc24f00081f846ae127a364cba26498a74f2769d401e6d5fe0057afdb2a76a875f4a";
+    version = "2.2";
+    sha512.run = "6c3eb9d1d150bce0e5e1df072ecee69214e0882753e62a6eafc18bb0b7b3828124411ba206a8ee5735dd4ebd95339a290c5934f8175b19d543c442d6a728f120";
   };
   ltximg.binfiles = [
     "ltximg"
@@ -33054,13 +33786,13 @@
     sha512.run = "2acee2480197b0cac8cb98f27c1fa37faec6a011ca8159a554bce7c3b72b18d8c708ea63d3553f43ec35181e1da1a9b184e16c3dc7663f574fedcdfab1e9c73b";
   };
   lua-calendrica = {
-    revision = 79730;
+    revision = 80661;
     shortdesc = "Lua implementation of Calendrical Calculations by Dershowitz & Reingold";
     stripPrefix = 0;
-    sha512.doc = "e07f811c08a33793dddde60b8ecdbfceeffcce37a9df825e56513d3e5cef778023b079a84770355f4e11d6656687b66dfd0e6e4b627a4dcb0fd02ee86294489c";
+    sha512.doc = "9e090c6d9f13e9c6e928f8115631feb1c30041c98adba10371eeac5ee7e582bcd3562ebc8f7ade0b47cc899535fa4ae8d844bc6a5af44ef3bcf2b7264eebcb86";
     license = [ "asl20" ];
-    version = "0.1";
-    sha512.run = "c6294f287aa893ca5ccd0242b2399f6d139771b8bea4c4d21efb5f3e8f9d01276b109aee2be5fa244fd0ac2259061f0915778fd9f44ba5a43575a2a1a5bb093a";
+    version = "0.2";
+    sha512.run = "196ee8bcdd6cc188c4e2dbad44d25137bfb5c93cf98469188257c8f390284acc93fa53290a827f2f75c350144671b90a3ffee740cd4423f10c2953425e32c897";
   };
   lua-check-hyphen = {
     revision = 77682;
@@ -33071,6 +33803,19 @@
     version = "0.7a";
     sha512.run = "a01fc37c0f85e480cb5566f395f611e876d4deb5af060095bc6b7552741202e8693ee291c897791574bb0df384713a3b7f4240b9e6a346899ac24e54619ab87c";
   };
+  lua-font-config = {
+    revision = 81565;
+    shortdesc = "Lua-based OpenType font configuration for LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "58e6910dd90b801661a862e7bf27b60b16f317d0e52b3417b3054228f677890368265facb5a5b03249e6b9e17226c1c9b32435b29afe69d552f3a55f8184cd2a";
+    sha512.source = "55403d067a370079030d340b5642b73e86e9172d5ff23058c73d983179740fce985f230753caf17d71cc921fd902710b1facc9f21a1a393bee5908711b4069f2";
+    license = [
+      "lppl13c"
+      "gpl2Only"
+    ];
+    version = "0.4";
+    sha512.run = "630d00fa38f560f58bd7dac2d68003479b9e45f97924373ea50f6c34643bfe7ca539b7ac7e131488d09e0cf50983a532d50f4c6c536c26e8c6f0ed8670b999d9";
+  };
   lua-list-hyphen = {
     revision = 80068;
     shortdesc = "Per-language checking and listing of hyphenated words for LuaLaTeX";
@@ -33080,6 +33825,19 @@
     license = [ "lppl13c" ];
     version = "0.43.2";
     sha512.run = "d368625d4ab3cf741ebc9addf57ec54451a198890493425950f2a219db456e80410ec788ae2be34b53c75b78fcb79a840d843b84cd0fc6575cb41a44d5f4801e";
+  };
+  lua-otf-translit = {
+    revision = 81597;
+    shortdesc = "Transliteration through OpenType GSUB features in LuaLaTeX, preserving source-language hyphenation and source text";
+    stripPrefix = 0;
+    sha512.doc = "fc38bb334dcd38da313b5f772ca93bbfd2021f51ef65729d3690b9ab15e3e29046964ad02a6c49454e83b069f7cd9a11fb32696ff0da462915edac3429ab9306";
+    sha512.source = "d924ae05d0c56096ef98d6b8397f25bf626c63af7839130cdda3a9fa80dc7f89be9d6ae43341999d3866715e76843f3bbd62b0463583fd24efd46f082939427d";
+    license = [
+      "bsd2"
+      "lppl13c"
+    ];
+    version = "0.1";
+    sha512.run = "8c4c780e52886301f8cd58f78540e3b39ce4cf59761ba0ea42302c36d776e5e39700c60922007e275993ad0036eb3de4d44b79216eb527d0262683dfc97ae2c5";
   };
   lua-physical = {
     revision = 59138;
@@ -33213,6 +33971,16 @@
     version = "1.0a";
     sha512.run = "859ca0bfd6c9c3dfb3feb406d6371c42ee336f1166db3e6401a7ee75f824e3c764a6251f4427b59c51eddfe24e6cdfcbbf3e4e943e7a594c0ff4cae77449f4bc";
   };
+  luaalignstate = {
+    revision = 81151;
+    shortdesc = "Access the alignment counter in LuaTeX";
+    stripPrefix = 0;
+    sha512.doc = "8a3f4fc92344c08636fb48a956d195fbb26dbe20d385b5176d1de61297f829576ff8557747f1f2a2b62b23bdf893912d59fa69bd3cbd81d0c2b4153506149d2f";
+    sha512.source = "dded05f49c16869a6577c251298efda8a4d04bf32f9264e95431b2589ea590bf0955bca6f60ff1e423cc0f26da53878eec2a0b1bab5c8362f327067dd7f4019a";
+    license = [ "mit" ];
+    version = "1.0";
+    sha512.run = "1274a5c0c9921d8b59c762b82d6022360ab9e39eb4e2792b8b3ceec54837bdb6e22be2b2fd1ef3d79981c03bd10edfdd39cc7eed464da6c9321d08838c77afa1";
+  };
   luabibentry = {
     revision = 55777;
     shortdesc = "Repeat BibTeX entries in a LuaLaTeX document body";
@@ -33224,16 +33992,16 @@
     sha512.run = "ea46242da727c40f24fa232e1cd1db4bdaa7391aa372ae7dcb0210e2755fdfa2155de5c80a61b0c4554ab1c23a14bf286d00f07b34aef5edf416ac6b06f031ac";
   };
   luabidi = {
-    revision = 79256;
+    revision = 80908;
     shortdesc = "Bidi functions for LuaTeX";
     stripPrefix = 0;
-    sha512.doc = "c758b54d0c97c715c0ce2dff07ab7c85144bf782c515b553414505811ce0413f979a34201df5b6b7cc4e9c0a7a0d0e7cb1b7e742a8ebf4174cdacfd2f1ed84d3";
+    sha512.doc = "9b48e688c0a21b0246d015ae4071515ef6b01fc770603771f545007ee14e4b0c1e1fbd8c0541375ab9be4498cc9883f153145662073d741342ec2a8b84b1ead5";
     license = [
       "lppl13c"
       "mit"
     ];
-    version = "1.1";
-    sha512.run = "f363ae3399fa129cdb34825c81df24458468aa3a3bc629223c12e0b13894e5662d1d3774a48049f64a5a55edeb957b7a5da5cf033da9fbd4c733467dcdcacb62";
+    version = "1.2";
+    sha512.run = "f4f77c29625e266aae1f677c24b48fd6f33faefe8d47b54e1edf4a306e3d87dcd880778b4325a6284069d48daed7730dd6f1e09a1271a3c4f2fbf2ac6c5da9e1";
   };
   luabreakurl = {
     revision = 79728;
@@ -33266,6 +34034,16 @@
     version = "1.1.1";
     sha512.run = "ba7d901acdde27026a02dee4574980a1a2d7ecde818b6ea903154565511d0ce021db11c1d27ac8e7480f309b362476dda274cda8ff71e1a71b557f611cdc6dc7";
   };
+  luacjk = {
+    revision = 81542;
+    shortdesc = "A LuaTeX CJK typesetting package";
+    stripPrefix = 0;
+    sha512.doc = "a0843fb32109f33feb6fd095e82c2cdfac04795bc2a08560c94c9a0318674d20048faa80b2d999c58986a00275eb7a70799950e00a2d75aa0d336e49f17c5a8f";
+    sha512.source = "7b7e1aba3c309fe2f93906c1b605cafe99c9841211d8ea5f46bdb1c450c517b90e60003e55111ce29988d88fd49db2462ec5aecfb5e6512e507026052d3d0cee";
+    license = [ "lppl13c" ];
+    version = "0.2.0";
+    sha512.run = "1b37c4352eb68e1f4175f7d199baf58a3796e642ee02bfefa8e4d1291e4a9c5e9c8148adca7fd00233b5765dfc8716ff1757e48479a2e4dff749f4058bdee123";
+  };
   luacode = {
     revision = 78415;
     shortdesc = "Helper for executing Lua code from within TeX";
@@ -33296,25 +34074,25 @@
     sha512.run = "dcbb87d1c5776f20aeebf0748d348ab748e98fdc95427404f252f55fd1df9dc607aace2f6b4bfa086016eec7c4bae295979773d3a70d20a9e32da47974911949";
   };
   luacoolprop = {
-    revision = 80329;
+    revision = 81350;
     shortdesc = "Thermodynamic calculations and diagrams in LuaTeX via the CoolProp shared library";
     stripPrefix = 0;
     deps = [
       "pgf"
     ];
-    sha512.doc = "12d56318d233ee89da88774dd3ce675fcc63594109e745176c27a64ccc41f037286904708604ab97c689fe7228c4f9fc57817720fd2b9ae0ed3c8101a2bcb619";
+    sha512.doc = "be2a8598d1fedf27287f2461e4523c477d7335017d080b5ea9f1af108ead55474929dda759d974e54a4297c05defc3167d91fb3ea07d4e25f08835e717fe848e";
     license = [ "lppl13c" ];
     version = "1.1.1";
-    sha512.run = "1464da6f9d3652d499379f859a3f30e6e5d7c4acbaa31622f13fc9438f39e9d2faf10aac5013e3237b7673ef819af539e133bbabdd6e6d75e0cc30d4d0d9e181";
+    sha512.run = "b490369b2c27688202c478583fd3fae974e34c8687fe6b702b81725c7330df4ebcbf8ea3396194e7f422a7d9e01b0e150bacbaab5c4cbc07d031855c28c08902";
   };
   luadraw = {
-    revision = 80574;
+    revision = 81447;
     shortdesc = "Lua-based mathematical graphs for LuaLaTeX";
     stripPrefix = 0;
-    sha512.doc = "626ab737facdaf400143bffbd343a2c130fcb4ea2117b858a1bfccdd5a5aad0da19fd7adfdfe81d0c9b8c98fa9c6695c4eb07e8977f0d60433eb3bdb7837b1c7";
+    sha512.doc = "1dc9ed64b022a69927f63ab4570a0f4cdc351f852c91437ef2021d4bb5417d9fd5c7769b7a17f336ed18be0e2c21aacf012250551a4e998fced2a276a2561fd9";
     license = [ "lppl13c" ];
-    version = "3.6";
-    sha512.run = "95f689d648341a55a31328346ddd4f23afe2964d7d070445476feddc2d1ac7bc657cc00c5022f617eb9667c0d2ed1deb64e438866b4cd6f66bc7b7c5a0db7fa2";
+    version = "3.8";
+    sha512.run = "263be5963e476bf09f7c2c56e9c09bb4c51905234cf4736b37e4cd54d2f98c36361240bdb355ca5619baaf27acab23a2c386be9ad3d7496b5a771cfcb2a10059";
   };
   luafindfont = {
     revision = 75679;
@@ -33392,12 +34170,12 @@
     sha512.run = "ec1ce2020efcfa3288c70d79756fd221a2cbcfc873b4f7f77d23bb18ce16764873c30a6d24a36dfd86af5ffbd8563c0c9e863cbeb78b8487725fac7f6c153bc9";
   };
   luahyperbolic = {
-    revision = 78431;
+    revision = 81110;
     shortdesc = "Hyperbolic geometry in the Poincare disk model";
     stripPrefix = 0;
-    sha512.doc = "72a5cb99a5f677ed86bf6efdde7ce6098ddcd790b3fe3b6c2d85299adeb8a4c0d226dce5fc95a13cfb24bd7d0c0ac3dc6380ddbedc5e467e793c51475e99bd5a";
+    sha512.doc = "5cf7eedbd3e468d090a33ec50ffa4b828141ec0bb8e01d589d88c22995cc2ba5d3dd09830458b051e2e7cafa6e3acc876f70355a2ddcaa11c191ae91049ebcf5";
     license = [ "cc0" ];
-    sha512.run = "70fd12356387d114f97db6579973a8c72fb1bc7b831747e944ce4e6e9dc151e03947e7f4b3dee838b053c21e354347a69c4776fe37b62d7c2ca1b240c7414bb5";
+    sha512.run = "4a2c00c46872851700b257e7a0ec16820ebf4b18f4d68cbac76ac8a13215dd72c51f144622e9f5788b1555aad1805a33a87945620b274081a135dbbfcdbfb1c2";
   };
   luahyphenrules = {
     revision = 78101;
@@ -33582,13 +34360,13 @@
     sha512.run = "21865a68cc360f6c0eb86e64f6efbbcd287475497f02ad43de6944984dc5c8c376664ed2d9bc1b17fc110288181bb72d5d0223d8e1c8d46ae59b3d9d9852776b";
   };
   luamathaccents = {
-    revision = 79805;
+    revision = 80876;
     shortdesc = "Use Unicode combining accents in math input with LuaLaTeX";
     stripPrefix = 0;
-    sha512.doc = "79b4c1ac0554391ef04c8e2a33f2c80dbf36ff3763dd7654ba8425cd5eaa393acf6839d407e09f096886d04d53d0d5bbe956a939311c6211f4a4ed94353ad811";
+    sha512.doc = "4b6c34090e9c5e5a683f53283204fbb02e033f2c5f3124a0816d8544e4012d546e07661a7a0a12b223c0a2906c3ad640bc6618d7dc5e08678eabb849335a8765";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "e568204e8856857cb4f60d006b2f992911fe311a4e19a1a8ef30a3b0e0e38d64fcd2c244edac2eea04d18c6b28d32cd8ce14cf75509da6c2b52a87da332a8d8f";
+    version = "1.1";
+    sha512.run = "da062b2573fe8b46e1042dee1701759695b75901000ae4051a7a9be6807f8aac4056b37f4535285cc35d925855dbcbd435e3be69b30320a451e19604af014476";
   };
   luamathalign = {
     revision = 77682;
@@ -33619,14 +34397,14 @@
     sha512.run = "d271413813b4827380605212a9c3c80eb5098972e99d5b56e6c639340f4b8c3c8262112b0d1b08c6fd635f08ffdd2c80723275bf033ba5731aeb53b17ef1af7c";
   };
   luamml = {
-    revision = 79442;
+    revision = 80875;
     shortdesc = "Automatically generate MathML from LuaLaTeX math mode material";
     stripPrefix = 0;
-    sha512.doc = "6084d2c8a9aaee02815448559927b43b5cb733080cf5411ab49553198aae7178c41dd52d1e98e9cffbd19241389d15850a6b6e1aaeda315a2bcdf2fd35e5f80b";
-    sha512.source = "dc4596109f270a0a02b5d2a3cf1b63d299c7e649256eb56a74bcb548fa1cbd45fb8581425bed8d06f8df37157ae51890c335d690ce1430ccefbf36c2d7764cea";
+    sha512.doc = "c75dfd7e4d46e29f872dec6224008a815a8ba9ffbb468ed88f65e8d07db122cff1a76db952a8c94eac2c2ad2b73ae59fc36f8ad29bdca40e9ab84f5bcec1bf3e";
+    sha512.source = "4d0cfdee5362eaa5760a88d64bda556e44cbed756a3da80fd2aa0a6e77b8bf94be66a480a844e0a7eadb4ce1454797a4850ffe6bfc09af9ad005a0ff2097252f";
     license = [ "lppl13c" ];
-    version = "0.9.2";
-    sha512.run = "fbede1efc6c7a0e0c86396cba3efd5425fcb36fde44ed757332bed81bc0bf94650aab7841242b61db75184109d1af8bdde5d8e2180a4982f505ef540d7e58d86";
+    version = "0.9.3";
+    sha512.run = "fd8778d41be583e21c34906f5e4defdaddbedeae947b7c12b0bae3e5ad9220e095015f29cb66b34f8c971967c81a8e4a302a00b5255caa8e77a866578cba0cac";
   };
   luamodulartables = {
     revision = 68893;
@@ -33638,14 +34416,14 @@
     sha512.run = "0b390717c538a8c44cc7e8214908149c3705d5cb453d7776015eed27638ed0c0d16ea0b5be5abf2b6bec6e410b849f35796f574923303ebc883c75f7221f7634";
   };
   luamplib = {
-    revision = 80552;
+    revision = 80726;
     shortdesc = "Use LuaTeX's built-in MetaPost interpreter";
     stripPrefix = 0;
-    sha512.doc = "c02bfb5f24de6c877d21ac00b561cd665789452d8f92e59f2aa6da80c5cb8551144fb90e0d66ad8c25310998ec619abc62551a212c27abc7e1ddff815967107b";
-    sha512.source = "22f4c5e1e2d0183c954137fff0ccdd9e99dcf77fc0895e7f783ea6c75761884fecf2e573cbeb00df90b230e0a3da463171ebe2bb8b4a1a5ece5611a9a770cae6";
+    sha512.doc = "06afce203ae2c09787459b55e6ed0d19033c752469852068e35d0e487f4a2d2dde17b5cfa0c2d66471d2217b8ba55ea85bb7d93ca04ad51a4dc6508a923467fb";
+    sha512.source = "292e8618a288407ac71150bb1821d37aed06b082b273d3eea7b687ed4e98f396ac1893856e9a538a343c50f198cd67e7c20bc2b468c75c01f65340f25daf9524";
     license = [ "gpl2Only" ];
-    version = "2.44.2";
-    sha512.run = "7d2ea7bce6fd985d5143e88c350ee964b07281b3c0f076419fe9cddd99589e38889993c967f1773d98dbbdde98809912faf0c03d66f5dceb4acfffa3dbcb5c73";
+    version = "2.44.3";
+    sha512.run = "b75af945babbd94f4953450939db2027d91413c64642e499f18821a588f47f44fd60fe247ba3d8f5ff31a50b35605e48345a7a2e69e1aaf8f283d05cb0f762ff";
   };
   luanumbers = {
     revision = 79335;
@@ -33766,6 +34544,15 @@
     version = "1.1";
     sha512.run = "f45cb11b7a3fefa5581e9db406722fd97a6610962f81262867480138177dd9dd314c9f97162d3cb0e1dd2ab4948f1e7aafdff8df0cd4a9bc6b0bc818705b4a16";
   };
+  luasinhala = {
+    revision = 81499;
+    shortdesc = "Phonetic input for Sinhala in LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "828ed97b202213063cc95e2992e6610425ca0c695ddc3c015d25d7e6537ce17b095da46cbde8455a3e43365bac3091321704f27443c3dc782c3b76d8efad8815";
+    license = [ "lppl13c" ];
+    version = "0.4.1";
+    sha512.run = "1a085a2cdc6197702da71f98162a1cdc54ab67be1fdf34f26538fb8e48a09c4f4cc5ff88a482d000529c3d1601328d92448fa602259fcfcf297be0eef88010c5";
+  };
   luasseq = {
     revision = 65511;
     shortdesc = "Drawing spectral sequences in LuaLaTeX";
@@ -33775,15 +34562,24 @@
     license = [ "lppl13c" ];
     sha512.run = "b77936a1b92ec8b3889ec9ba8b356fa235da6eeca98d6a86f315723c64b4c0a7d8db2213cd9fdad4d2b38cfa8af1bc00c7861f15a9f4f1a809ec86bab8a16f77";
   };
+  luastats = {
+    revision = 81498;
+    shortdesc = "Statistical computations and visualizations in LaTeX documents using Lua";
+    stripPrefix = 0;
+    sha512.doc = "437ace4b9d6ab0fb5cdb0bd3de20be69310e0fbc58bd6c1d1c7b0fd6426acd099814c619d1421e9152f67bb55851b7b5fe6a938feba4068a932ae5963848765f";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "92b38e6bf5a26e1c53e0774eac1123a406d7d906b563c884de19bae18889446437f3a1f923e1a9f91eb33bc79ca335641d1d085dd1ea5bb85307dfa067b3f11f";
+  };
   luatagging = {
-    revision = 80470;
+    revision = 80693;
     shortdesc = "Faster compile times for LuaLaTeX documents using tagging";
     stripPrefix = 0;
-    sha512.doc = "2c327471444df2ae4b79d8958c28f707a48700ed724b4ccaf8207c4f49b3e0d3071e00802bfa76c82953646bebc9ed6a70973446f6d69bc33c596499f350c843";
-    sha512.source = "5fc16c6600b9db6b6fa5355180b0a9ebca46ec6169ab80cf6e0f12855e76a83b89179ee205c343c1c0b822fc6546e82034a3564f616070efee3c937c70ab0faf";
+    sha512.doc = "e026761f7cab5f5687ebab82bbf2e99707e3b7924f0e10dfd0ba9fd032322ba0ee81ba198bc4e6a82b7582afe3d59e8bbd0047ec02a6249fd4ea76ba638b77f3";
+    sha512.source = "00217d450aac4368523302216a33395ebe160b00e289bae3bfc4bf5eafe18a240c6e9208563a1c8cf914b46dd7a363fdb4aac8722600ce8330dc741402a2bba6";
     license = [ "lppl13c" ];
-    version = "0.2a";
-    sha512.run = "2367627a0c72d5bc00816985737bf7ce0478cb57ea19b9bbc09a5cabdd0e67888166f74f6e5c4060bd32d90d97e314569c10707eee7dab9dfe7e6a7a1c980ce9";
+    version = "0.2b";
+    sha512.run = "5dfddcedd5013d07091b606312062b978d636565b7f49fcc1ece706cd527e7e5a7e34871bad2450366dd4309fa7e42db04f3fe0f20659cd9993b96a47cb72373";
   };
   luatbls = {
     revision = 73999;
@@ -33852,13 +34648,13 @@
     sha512.run = "958355b105ff2f603dfd682555aef27c9a7794e6a69f2fce4a6363cc0f835bc884ef60db114b3664e76d26965d41b0516264daf0fcbcdb618022a7a3680f9118";
   };
   luatex-cn = {
-    revision = 79914;
+    revision = 81273;
     shortdesc = "A LuaTeX based package to handle Chinese text typesetting";
     stripPrefix = 0;
-    sha512.doc = "8948bdfd0f33801e58ed83384388e5bdcfcb585f7ceb1e0738a169e0406fe1436ece645e940ceb6f8021d76fd0cb72f5b0a6419c8de0c1af3a745bccc9b83fa1";
+    sha512.doc = "4cca43e0811eab67dcc0d10e959e643e88e4349cfaa2c897a47fee3b34febbe36f5b5313eb58c69d59dbc5f90e7ebd301053d35c8b938e4befcc6225ba5e13dd";
     license = [ "asl20" ];
-    version = "0.4.1";
-    sha512.run = "bdd395fe3ee9e24cb8abd40758454f1631f1036c34f9fe55feaf0b5fc6cdecace161843f9841b3fc07953537c1bd7e562c926b5c1ee1e63c0e26dbc3178497c1";
+    version = "0.4.5";
+    sha512.run = "170446008c975092672ed66a108ec3b603468e43b74270eeb40d85e6e0a8ab230692a845dbdbc52c7ed003243c73e53c8156027428ab8600eb4d6a069943948c";
   };
   luatex-type-definitions = {
     revision = 75890;
@@ -33899,26 +34695,26 @@
     sha512.run = "bec9026e8e32b3204df841f3d7ab25135f1c5e112cfc8b24ebea48def74e0ce49e446a4d45332b5e266002b83a096d901dfa78af4b4d86d7f4123986a9ef1edb";
   };
   luatexja = {
-    revision = 80498;
+    revision = 81233;
     shortdesc = "Typeset Japanese with Lua(La)TeX";
     stripPrefix = 0;
     deps = [
       "luatexbase"
     ];
-    sha512.doc = "82dbd6de2fa4ff48dbf142f94b6c5e8c62463422d84b50b6951e02e47ce2414e29de96e10cbd8fee809711c242d9d09f393abf0f0665591fab4537629cc68d11";
-    sha512.source = "43428f08971b36e7603dfd9e675263cd33e791df45e0e51882c7d25a598e98615f6b33a44134ff43ec7417f17b7ef3b5e5252e56ad30e9d55dffff1eb5ed3cf7";
+    sha512.doc = "e299938a81ccf741578ce54ba4e529b3511697b42f772af9acb31b8342229f82e5fd5d8defdb855d287ab650f98dcabada7a59d9378477edde9db7a46c210c23";
+    sha512.source = "4d5eb3bbcd678fb6efa00faee1a146b93b8d191beddec1bbb7c220c62ca149021c833836beabef9e8f8fa293822c625468b9efcc6350543a1d24b3aa2aa49830";
     license = [ "bsd3" ];
-    version = "20261004.0";
-    sha512.run = "4e2c4e897767d7cfbf17083c5c59e1d5df868c1788b90d684592f0b10d46c316486b01cb688692d11f33a1af640abce0d73bd0c61b7d4c7fb480ebd2191991a4";
+    version = "20261122.0";
+    sha512.run = "084621416b0c2e8de05092a2a0c3f0beb15dc2f0b6a949fef8b61391d34757162a9ec322a7804f291973389cdd4e321a0cf01137b472da2785cc1c4d3d648add";
   };
   luatexko = {
-    revision = 80118;
+    revision = 81519;
     shortdesc = "Typeset Korean with Lua(La)TeX";
     stripPrefix = 0;
-    sha512.doc = "486abdc035eaafc7c67f73d382a526268324425585b7b60a6423fcd4edf582a50559b3306b85ab97fc278e2da7d4880303e36f5488854766b5369e12872673da";
+    sha512.doc = "eefd76f3c39bcdc1b65e0f9f8ad35d474302e61488926cf8af8d83d59eef77880fcea44a879651a5132fc038548a86b3f8dfcc1c79d145b7eae97aff2c095ecb";
     license = [ "lppl13c" ];
-    version = "5.8";
-    sha512.run = "de3332a906afc9fb32bbd854e2d175b292d1333921cf98327f6743009a70721fb36419c9bb193d78394bfe6d0a7bfbc5db830543e863708d545ace54b6593fa0";
+    version = "5.9";
+    sha512.run = "b58c0029c70ac50b5ee3bf42f9d052cdf3e0c067fda388d463e71733c404fd4a870441ddc72a59c56c3c80d2e72a848dc3d4de476f877061e0d442102ace78c8";
   };
   luatextra = {
     revision = 77682;
@@ -33961,6 +34757,16 @@
     version = "1.3";
     sha512.run = "7c790580f95e6449418139d0392e9dc217587e734e0ff3c6cf7522e7307bfa2af3bdbdd8e6de7e04b04dba59e5733d1b6a47b95599671d7e5f7dc779f5a5b991";
   };
+  luatufte = {
+    revision = 81484;
+    shortdesc = "A LuaLaTeX book class for scientific writing with a wide margin";
+    stripPrefix = 0;
+    sha512.doc = "9a90bf6a4cc664b7377b8c27b0e8655470ef61a7ebeebb854cfb27d95639fcea659022fd00bf2242cab685c00e54ea6594551b55c550c350ec305c1d2f0e36a4";
+    sha512.source = "2856c7205a7df645932bf799afb85c11b1c3099bfa9257a714523ccd6ed14f88fb8f4152f0ac123032cf90721578d96f22d963e1c3ca9d66d54ca3abb7e70850";
+    license = [ "lppl13c" ];
+    version = "0.1.0";
+    sha512.run = "651677a4a075d64e6f87bc8429ddd5c0d11c9b7f00e817133835b6bf10e385b0d705dadee23f08085186459c865307e2feb86d9f4e4998f0260cb2346d778960";
+  };
   luavlna = {
     revision = 77682;
     shortdesc = "Prevent line breaks after single letter words, units, or academic titles";
@@ -33980,17 +34786,17 @@
     sha512.run = "d18f10e7441077951f0e6591967e0d9bb07db220d6c4be181da8e213d84964eb07535765cfaba548481532389046fb847bc9c32ed1ef12f80b6c0028bd1e0e9c";
   };
   lucidcv = {
-    revision = 80538;
+    revision = 80907;
     shortdesc = "ATS-safe customizable LuaLaTeX template for modern resumes/CVs";
     stripPrefix = 0;
-    sha512.doc = "3924fddfd0a6d053455bb632112c8498ea9d216382c38568e70af399fbf740df708091c48c5736d4d3d2033620afc227a59e7d378cb6e965508b4c6d67e46fc2";
+    sha512.doc = "a33e8d4ab471ea5660bcdeb717bdfeeac51be190aca082e47e99d9076be1eb65162cd0830207ba77e4b2155133d4730f721b30c7977b65d7ee13a3dfe736ea77";
     license = [
       "lppl13c"
       "ofl"
       "mit"
     ];
-    version = "1.0.0";
-    sha512.run = "9da6872dc977b0f9b793cb0aa6b4e15b78036d73cd54441d575e615dca90dad438c23cb3406aa651fd3f8544db59aca662cbe4ba5bda281393a42e1990316a74";
+    version = "1.1.0";
+    sha512.run = "5907fa0fa20f66ac825cb794461bce7dbee05b1f47c911394133e0248c90e8186b7ce3f7bfdc5c57d97406d9b86a5b4979598e39d86a1fca0f2192413efe1f7d";
   };
   lucide-admonitions = {
     revision = 78847;
@@ -34002,16 +34808,16 @@
     sha512.run = "2ef1fd9aea1e6f5a27f352ef1140032776cd517a4fdb6f3ccca4b830f210035f6c7423871c001b68221f40b878f77010e3d89b31782f58809efd58ab5c296df2";
   };
   lucide-icons = {
-    revision = 79596;
+    revision = 81593;
     shortdesc = "Use lucide-icons through LaTeX commands";
     stripPrefix = 0;
-    sha512.doc = "fdf4446e0f2067613bb1931fecbd942c2c8754497efd9b812b74f3bb8ccd8b119233fcfe430a94860ce39b86110be3991fdbec30ecdaedf8ff7fa9de0185dd85";
+    sha512.doc = "5eebe9f5d257b7c199605c16f45690bcbfbde08414a6926fb83d4c05dd3f5bc8203f5aa0bd24c679dd9b587df0d5dbf7a4b9fb6d6e26610a9eb4f146772f40b3";
     license = [
       "lppl13c"
       "isc"
     ];
-    version = "1.23.0";
-    sha512.run = "1c043c22e4eec2ea825e1e618f4722707779491911ece7fc607e41e22b0a3e64f470934ad116933ea9b11501caa600262250790ba2662a63d83581fe5d7ebbd5";
+    version = "1.91.0";
+    sha512.run = "a39feae4ddf5e23851b29caeee73f1ab68c893b4389471348593fa1b47f77267b4fe45dfed798e7cda89d4acfdefe891d663f519ad310504e98f0369fead989f";
   };
   luciole = {
     revision = 80312;
@@ -34084,14 +34890,14 @@
     sha512.run = "a2541a36bcfdeceb341bc371f8284d13bceb995b87896811482036431e74a5a22b8b2eb7a40495bf1dd8a52efe1c7333d35186168ecae6e473887995dc3a6896";
   };
   lxgw-fonts = {
-    revision = 79609;
+    revision = 80753;
     shortdesc = "A CJK font family with a comprehensive character set";
     stripPrefix = 0;
-    sha512.doc = "d5e415438d7c8a0d1a6d395f0c191ede468a4c86d6426c533af4f909fe6c479ed22483ed910d1d2cdac2e3a190fd7c1ed87eaa0cbe43784cae9fac7b1709bd4a";
-    sha512.source = "2eff947457e4577a7f2118c17b8912b4171d4e762b1f6a4d3099812732210f63a05cb031b5f800cca3ee8f1669eca11f1f59d606529c0d8d3da71495304fba35";
+    sha512.doc = "d2be1c6a33b514d79520a7193f68b6e3d936b3a738b7ec6f2b05b82d7f3ca50f97384231dea231226d13289d29c9d7e7c66ffe79621ee005e4e329b69ed73312";
+    sha512.source = "2650eaacbae813e8e9d91703f110ae839df58f2fc9ef94f20507e880c73a1635d7b5550bf16f011e2e35fbc341f475a161c09e734718fa09f41f45814eebe35a";
     license = [ "ofl" ];
-    version = "1.522G";
-    sha512.run = "a399e026e7f2436e80213dce2b30ae5f39ec2501a40e4485b36f45344f05b0726b2622bbe690532faa57e8185e176da1598ec4ffcf3c409410635e301c7dd743";
+    version = "1.530A";
+    sha512.run = "454139e58d3f8ec8beb87b37f8d2dedcfe1351ce446bf23f429fcffd84a4f403103644d8b58140f7f8d37c3e1a19f13ff8ed618a7f83b9250937c8daa490a656";
   };
   ly1 = {
     revision = 79618;
@@ -34114,13 +34920,13 @@
     sha512.run = "a59a782d21cec333306fa62aa08d628dc617d1c30fa99df6352895f22ec522052d1adb2d3ed3ede8147016f7f4d5ca85df8711295a172e66bf4ee42627b878b3";
   };
   lyluatex = {
-    revision = 80321;
+    revision = 81261;
     shortdesc = "Commands to include lilypond scores within a (Lua)LaTeX document";
     stripPrefix = 0;
-    sha512.doc = "047a7f64d8c6b33272c7310104e23455f3a638426686af359c50735daa37aaf561212d522fc9764cedb7df30b2f3d512ae2d2d6d32c098fda3c303103833845a";
+    sha512.doc = "3a338797246997ecc58e085e937bd9e0acc6e23abda13af2125b260e93d43344b64b6c363c0dcfcad5d65cfb40ec66812b46fcac938db16537274280842c8042";
     license = [ "mit" ];
-    version = "1.1.7";
-    sha512.run = "e91bfdfe2003cd1f7df347b2643752c4ccddf57ff910a0b44701ee5b5b9e5015aa88d0ff7f3aa19bf14e62fc70d09ec22a0de2d0110b1aabd07c780d76861103";
+    version = "1.1.8";
+    sha512.run = "ea52cadce28f0169c0290de613e42be8f3fbfc662aa3aff284e1f090162fa5c07772f38abe74fadb4a635db73e974d1aecc4efa6de578d22d044b9ec877a0653";
   };
   m-tx = {
     revision = 79618;
@@ -34351,13 +35157,14 @@
     sha512.run = "9bba91e5139b90201e232aa3fa21254c5bf8d989aedaec8310209ae6b772d24d7b8c3be379909f04c2c7ff079cca10f43a1f74091a77bb1b8ca637a0743a2ef2";
   };
   makecmds = {
-    revision = 79618;
+    revision = 81062;
     shortdesc = "The new \\makecommand command always (re)defines a command";
     stripPrefix = 0;
-    sha512.doc = "e71632ff0f93450512e2ba4e3b4db52f2bc7015b8736cc1a7f6ae2d09b016cdff5e3e7af7000f5a2f504af6e9ed21420988224064cfc5b2ebfd7f6f1b96e2ae7";
-    sha512.source = "0b7e5d0f89a1dc1900be76e3afb0083332d80dc93c205ffa2cf209e9157d194411aa3123d1fe2e49de00bb244ad546b70ed66291b927c5cbb800d0d96525d8a5";
+    sha512.doc = "45844505ee18da4676a38cb50821879deeb80868a0a56a749ada69277036c6e4ea8d4f52109b4ec87ffe601b2dde349c9da06c85b4c060e743681a8ffb355ad1";
+    sha512.source = "f51282261f11418d81e62e928bd0e8801fd3612668b5be638b9ff922e1c40b8dae277b3f430bcdf5457b3d8fa322a50e54a1113a6d966ced1a9ef49dca0d9912";
     license = [ "lppl13c" ];
-    sha512.run = "1af6eeaab78147530894c05c08eb35dfdf7674d532eba3cf657250fd71a32759e687420ebef2e1f1f73e3d59e388354cb70d90018197d267e1b85480ea2b2b3e";
+    version = "1.0b";
+    sha512.run = "4cdd9676be28503708b1f60bafa9a6c7d0437f5d0172f4566c0943f0db76731ddf3fc00ecc85cf8fe1e27ca175966b2c3ffc0942317f6d1e63607b5707345781";
   };
   makecookbook = {
     revision = 49311;
@@ -34546,6 +35353,18 @@
     ];
     sha512.run = "e6e26b8106cde8be832310e8be444f22ac7585ed555c4770441750f8d37904da2e898c53d732028fdb4ab08d228d1cb45a15c336065373552b5f61962d293a90";
   };
+  margazhi = {
+    revision = 81369;
+    shortdesc = "Kolam letters drawn with TikZ, and the Margazhi fonts";
+    stripPrefix = 0;
+    sha512.doc = "cc15b7d3fcfeb9354a48d3f4249790d19ef8965b3a190e7ed53e89f2815dbb578ca6f6a1e2dd8c3f0053638c5fa2b6a611cb3183bebf7c80085a60e704fb4cfb";
+    license = [
+      "mit"
+      "ofl"
+    ];
+    version = "2.000";
+    sha512.run = "528755f9da2a895aba92b64ab1767a0d6855d148cf6ed2f1a161ed8e31ab58dbb6d0991586d9efaa438946d54cbb73e642d509cc31bdf57ef1604e8632b95651";
+  };
   margbib = {
     revision = 15878;
     shortdesc = "Display bibitem tags in the margins";
@@ -34606,22 +35425,22 @@
     sha512.run = "4403613f0a2f27f09600a146987e90f7af57ccb6059e3904ca6d852caee2226666f91f8fea5531967f906690805f99535971bc2f17d72b587da130e6a2f5abfe";
   };
   markdown = {
-    revision = 80441;
+    revision = 81324;
     shortdesc = "Converting and rendering markdown documents inside TeX";
     deps = [
       "l3kernel"
       "lt3luabridge"
       "lua-tinyyaml"
     ];
-    sha512.doc = "700381736f3c64e7c06aad7075fc654302e24f9addae9cb308cdcad5e54f92ba4a475ed65c529a6892ea7ba1c1c47640d1bb2f41aaa507922d69098d526155e8";
+    sha512.doc = "9c85916e3170cfb4d1a20676a00523030f055cf8a77f225220bb26cff975f5e9173455e053335e6aa1653becd7e533b7bed917b01802267bcfc72cd037edd49d";
     hasManpages = true;
-    sha512.source = "41b09987bf078dc406fb06c3b4df763490ff7528d9263b26298b8eb2f1c17ec0e8a73a1228728a5c9f490f226803a0870c4b886c3d92397045b6b1d7570ceef6";
+    sha512.source = "089fe6564d0aa527a4b18930c1c73dbb6db8bd5ee7fc0b2cb84107227de00262aea4fed73786b7f85a4204c6aa272b019fdc501d45408e7b27dc16a6fb231462";
     scriptExts = [
       "lua"
     ];
     license = [ "lppl13c" ];
-    version = "3.16.2-0-gdb771a1b";
-    sha512.run = "27a99cad020e1ffaad261b1efb557584e788c3e4444d90075796317524fdb708f191c6b0e8afdf734fdf6693d33621fbc76939d1ba635442fec7d93892b01ec9";
+    version = "3.16.4-0-g50ab7075";
+    sha512.run = "b8883426db4f2f322e7be6ce6406925ab4868eb4345e4e1e461cf78f33879a38c3ba32f1a27f7ba843c4fd46969a530a3b118c851820c1b15925618f03e835d3";
   };
   markdown.binfiles = [
     "markdown2tex"
@@ -34680,6 +35499,15 @@
   match_parens.binfiles = [
     "match_parens"
   ];
+  matchedsplit = {
+    revision = 80855;
+    shortdesc = "Matched delimiters across manually broken equations";
+    stripPrefix = 0;
+    sha512.doc = "3f248a57a97a0b8bcc494e55f26f0b701eed441fa77e27562727c33ffed42952b37b72ed2afdf9a0ae6aa5561d07f85dc10366d537118480e67160fa7b1b89f6";
+    license = [ "lppl13c" ];
+    version = "0.8.1";
+    sha512.run = "53356a748cd0b4a31009d5e61263f515263a6160eb6b2f4e68f525512c2eab0e15520875232c23ddcd4953ab593e6cfa3d6b91bc3d86286d7d5a76d9a3fe55dd";
+  };
   math-into-latex-4 = {
     revision = 44131;
     shortdesc = "Samples from Math into LaTeX, 4th Edition";
@@ -34696,6 +35524,15 @@
     license = [ "lppl13c" ];
     version = "1.3a";
     sha512.run = "255d8b4c53895ddedb2777926855ca2f04f53dc73f139b21d2ca0556b7936938ee6cce2f0723761025826442288a1d21ed923448724c124c50013dd0665dfe29";
+  };
+  math-shorthandz = {
+    revision = 81279;
+    shortdesc = "Smart shorthands for typesetting math in LaTeX";
+    stripPrefix = 0;
+    sha512.doc = "728b64fbc9047f82accf33c586438ffcbd20e802741eef4429d447e6636d7b0d2c4a62865199f1fba388a4b41fcd6a0766acc021f0fece2980825f9ca3cb8de1";
+    license = [ "lppl13c" ];
+    version = "1.1.0";
+    sha512.run = "72ab56c346328674e7d2d55731bf3057871a7a9825cf08758aa43e1790013802c005736548fb22c459b727acf623b3c2789c28f837f32448ad956b8e7e0502a4";
   };
   mathabx = {
     revision = 77682;
@@ -34741,16 +35578,16 @@
     sha512.run = "2a2a95efae6286bffdb2ef410e2a41d7c1e066e1bdd9925e3d705ff820ea2669d124fc3a6e1e23d176b28cc0678b1186008d81f038c670e3eb055dd757fa97b7";
   };
   mathalpha = {
-    revision = 77682;
+    revision = 81280;
     shortdesc = "General package for loading maths alphabets in LaTeX";
     stripPrefix = 0;
     fontMaps = [
       "Map mathalpha.map"
     ];
-    sha512.doc = "8a838d74f15adcac0bf2f6aa0167319fb024d78fe1458722a74a57413348211ef964e4c67eb6716c9b3ebe5736fe32a156ef914627f9a4384d9f8c4991c06259";
+    sha512.doc = "2b8c1f609528f55b95e09240e3ad43575a59972be704024a2904c19212553eeef9126c04664fbba872606515853f68a1492f45aa84f0b823c77bfe7c1c950cee";
     license = [ "lppl13c" ];
-    version = "1.145";
-    sha512.run = "6536eb0cf020e1c6b6189e06382141199a8ec690002181c0775f06dd6f20d3b9c13aa42924184b55f39a63441b46c8fef44b232e8880dce505fc88af688f6245";
+    version = "1.150";
+    sha512.run = "a41d949be747c6cb33677eace297f0b46f72287843788801d15128c3c77bfdfe518c9da40fa6794d0c034914a54d395d4855f4754ba0a90b13379d6ee28329a6";
   };
   mathastext = {
     revision = 77682;
@@ -34761,6 +35598,21 @@
     license = [ "lppl13c" ];
     version = "1.4e";
     sha512.run = "118946fc94f76c175f356ccbe5f1918a19c70698910de1376696b168beffee2ea8b61ae0ce8c055d9daf21e83fe155a7256413ac1514361d23fc0b4fc85feb26";
+  };
+  mathbb-one = {
+    revision = 80988;
+    shortdesc = "Blackboard-bold 1 for amssymb's \\mathbb, as a vector font";
+    stripPrefix = 0;
+    fontMaps = [
+      "Map mathbb-one.map"
+    ];
+    sha512.doc = "810585e4a7c7f938e858ec2946e893b9b3f69f3720c44df418c12a12c04fca4c67c28ddacc7543b5646519e0dff620a8f6b7a1e932c0a79ef3cbaeebafcbe8ed";
+    license = [
+      "lppl13c"
+      "free"
+    ];
+    version = "1.0";
+    sha512.run = "c11197dccede57653bb19a20fbb0e18b0493a477c5a82658c6ac06a585161f1397390079b987c7dd0a9270cf7abdc78844aece3ca0e4456d3d51d9e133c23bd1";
   };
   mathcommand = {
     revision = 76924;
@@ -34810,6 +35662,15 @@
     version = "0.9";
     sha512.run = "c659e278f03cdf68d8ed7a5469a0c0e70bfa1512898f2c39fb38642368aabeb026584387ab8cf2fa1318e0d4e53ff2d66b5ae29ae09678aa929a3a3b99bf99d2";
   };
+  mathdraw = {
+    revision = 81506;
+    shortdesc = "General-purpose mathematical drawing macros for LaTeX";
+    stripPrefix = 0;
+    sha512.doc = "a09a2c79183bb06045709ec95764bab32927fae0fff58e1f3c69837c33e12eb19b3ecfdd85348702f9782499df48639b6c16fac7a5f545ad0e71b47f10710ce2";
+    license = [ "lppl13c" ];
+    version = "3.42";
+    sha512.run = "2782fc12742d6f680ae81ccfe91e227556320ce92e4d151bd2ca1e7f562f997170bb76ad1057d39a5a0e1bc955f779eea2acb4dd648a5c3f833c0143f526c468";
+  };
   mathexam = {
     revision = 79618;
     shortdesc = "Package for typesetting exams";
@@ -34830,14 +35691,14 @@
     sha512.run = "20912d6df0f287c14300e4598400cc2da676f7e484757e3a9a0c41ef6861d7180cf7110fbc7b5668ba8a713cb66b9120736b64a1f5098df25379ebc7b14e44f5";
   };
   mathfixs = {
-    revision = 78635;
+    revision = 81320;
     shortdesc = "Fix various layout issues in math mode";
     stripPrefix = 0;
-    sha512.doc = "776e323e56ec0e6505c420d3ed56f26e9fa5a84d22eff670955dd51745759a8251419b47c56f011ee27422d2145497461bd8953a776b290876ece16f25129d83";
-    sha512.source = "6eea4edfe1ac4d9fd494c6626ef10ead32cbb6d7d2fd866134cd8025a55b42cdbe76e4f6be10c96a6fd743dffe07bd607ea759a4e9e8ab505888bb91c08ca1ef";
+    sha512.doc = "b2de71c6c15aacbb726d6b0ba65d0badd5ad8fea6d6e49eaa3979a823cfcbc90d90b8ef8650fd9ed94a931d469f721f8df9dd3d8d2700a9cb2d408c61e87e79c";
+    sha512.source = "fd308d927a7eb2716efe00371ba0165afec1eda527f8803c5b5f911226ec9838de26d399851853a88113bc109ec9cafdfa88d1019dcf0012a0ff410119714183";
     license = [ "lppl13c" ];
-    version = "1.2.1";
-    sha512.run = "c0d372c85093c9c386f18103de951c9fb49ae6f80bf462fbce1528900c93d4d8a273e682c1bd9f15f04ef5e6939c82b598b4772b2991ad1c405b1d34e31e8455";
+    version = "1.2.2";
+    sha512.run = "869a6a32f757baeb82e6f2608b3acc3f8a6dfe9febcf3fb15ef0388c83f661d783d0005bff2e5c49dd96d18727a78a371bc35f57c2db9a87d5342272790cf025";
   };
   mathfont = {
     revision = 77682;
@@ -34948,18 +35809,27 @@
     "mathspic"
   ];
   mathtools = {
-    revision = 78251;
+    revision = 81118;
     shortdesc = "Mathematical tools to use with amsmath";
     stripPrefix = 0;
     deps = [
       "amsmath"
       "tools"
     ];
-    sha512.doc = "9e384a03db00763c06e09751230b30854f3f86bbdfb7428360b414bbe8bdaae62604daa2b90809998a9d9abfba3d464ce946e7a4540ef92dab85f218a0b59dc7";
-    sha512.source = "c64a635aab8bee4d5305bb910b971f6a6682b25a6e15d3aae1340cf514660dcb73dcebb8bfc4bb558b27f029e1048b6cd1d142deecc21da08314f97dff0de842";
+    sha512.doc = "b4241c3ee446d17b183234b786005dc73dd075a304c4000aea189c1493457cfbff79cffa366704feaf921f467e2f0a4041a78af4871a2248a88edac36a3cb6b7";
+    sha512.source = "95fda0c5eb2f7fedf04cddf91ad82578c2bdb2844cae2045ca793bbfaf9f3c8f77d46a64e7d93e58fc5e9e8857ad719945a2a227499852c72141e297ab21b60b";
     license = [ "lppl13c" ];
-    version = "1.31";
-    sha512.run = "a321e1279b6cb4ae2b6a751916b289dd5117a368578e9dfd2627d49b4446227ae35438578363a27aed8a6325f01fe1d72abe811562b146dfc156e279045aaa5b";
+    version = "1.32";
+    sha512.run = "5c24276e2a85e6b1494f00cc710f0aac72617fc9d120e92d05a91582a7e2b239e3c5ada4703e528cb1843932c928a33c9f3506f5445bea1aa82ed61c91726b73";
+  };
+  mathwrap = {
+    revision = 81269;
+    shortdesc = "Automatic line breaking in inline math";
+    stripPrefix = 0;
+    sha512.doc = "7aad6296e02969ad0127ed3851d25d85100eeb1aa2c1952635a41af9cc8ca7188e205cca967acce9b0de7d5110f293650c6f10dde59b5821a7131ba0ec53843e";
+    license = [ "lppl13c" ];
+    version = "1.3";
+    sha512.run = "7f5a8404cf87c78248fda862c09acc573b6882ff47af69da300eb782b8bd2b7f871dd646288ae0a742b7f74645c8b936e9c88667c9a3c4ce184a8989191419e2";
   };
   matlab-prettifier = {
     revision = 34323;
@@ -34981,14 +35851,14 @@
     sha512.run = "55a7bc16ea6afd1e9e623b2fe9e8eea8e7db2a98be58432a296500a246dba7556bb5f79c062b72c0ae957822760ee2494cc3bb2ceba7ab54860f96e87dea53ec";
   };
   matrixdiagrams = {
-    revision = 80610;
+    revision = 80697;
     shortdesc = "Create structured matrix diagrams using TikZ";
     stripPrefix = 0;
-    sha512.doc = "7243082f41f9a0fd19aa0e52b49ce96c5b66026703d0e069093ea79d93d6d2360f30e20c952a3ab8698f81865935b0a50ab933b26fdcb0bd35834e9af7794bd5";
-    sha512.source = "d3d8719900c1b61d51da17ba073a55d77389e92c60255e817393eb625d46d2dca95cb50b721d36b376615bfa06f4256c06675fba8881676121c5ac26e99853d4";
+    sha512.doc = "094ca3a5bce65093c40eb2f7d5749e86d3dfe45d9f7313a8ffcfffc7e8e93bf792b41164f5c548befc885ea42374f6960202060d3de58213faf62b5f50d7ee5d";
+    sha512.source = "5b21dc58c574aad5f73287681c5d78640dc430c532b1600a7562f723c1c41964a0501e9b75d4ac1af8369631691fce00770bf1b9767d4901f98bd8174e2f9bea";
     license = [ "lppl13c" ];
-    version = "1.3";
-    sha512.run = "de6967bcb7f5c0f49e0b207aa35d9c76bb0e7d74afba2c8424b5151043967157e1f429b922d10fed9e646b599fef2885728583c15fa457775652bbfb5154b7b1";
+    version = "1.4";
+    sha512.run = "5ec25733a1fc8a76b96735fcf1391779d499d3be50c7aaaae90c1d19fc6bf666014332711cb0b3baae0678705615766f017c21eeadc515677bf3cf439f0f2739";
   };
   mattens = {
     revision = 77682;
@@ -35170,6 +36040,15 @@
     version = "1.30";
     sha512.run = "a10a871c476fcfc63723b1b07ff6ac5bf52b1eb6e79e05ffc34a999e988b897123e7eda6d2471f37c4b22a710c84ca90113aa11a70c243d8d4214492c459e006";
   };
+  media9nf = {
+    revision = 81453;
+    shortdesc = "Embed video and audio in PDF with the media9 interface, without Flash";
+    stripPrefix = 0;
+    sha512.doc = "7145b0b38aa0a678faf8ba14f2e69303391457b1810483867818329c0b12dd5fcd3d26bdcc0d3893e9f1999f4e5f4737319c910a746cabec968363bd75937deb";
+    license = [ "lppl13c" ];
+    version = "0.2.1";
+    sha512.run = "b7210af23864a80d6b6a7bd5982efc2a993d9c72af83aae35135d0b6a1b0d313fd0293b1b7c395e035e74b3ca480f0b38697d8020ff9b593737ce08687ea6ce6";
+  };
   medmath = {
     revision = 74208;
     shortdesc = "Better medium-size math commands";
@@ -35180,12 +36059,12 @@
     sha512.run = "58241c8a1a818013d7c74331d5842182402416363e9ea2440c50f257b2c12d20f023ae485f5fd960362e38ba06be0296e724381d9f5c1031be980efc078f9706";
   };
   medstarbeamer = {
-    revision = 38828;
+    revision = 81242;
     shortdesc = "Beamer document class for MedStar Health Research Institute";
     stripPrefix = 0;
-    sha512.doc = "1605cf9ac4eba56059b6e90e6a6e7f3cba9a924df1cf3dcfed300e218bbb71d79bd69b47a5e376da209490a8869061d6de8415e1670b4ac5b0fa977f74d7c035";
+    sha512.doc = "dde9e182af13c7b19a499985240c821625304b909ab5893e4dd1841181af2b7b10f910b6802268df21e0c89a31511845b1988eae36339a2eaeb65dcc77cf5cef";
     license = [ "lppl13c" ];
-    sha512.run = "731eb6f78875aa38a90a228626d7cb5b7129c60085418d7ddadff056c9b82f8db95ee17f20ec8cd4611aa90bec391868f6b0b16fa0eae518358a869b576c150b";
+    sha512.run = "333546895ed14667646e91b5e5fc5c67276c8c1490ea8b4a8d4d02723c25f265fad2ed5691e3de26651ab25652e70be0a376e58d11273a1974812c20c481f741";
   };
   meetingmins = {
     revision = 31878;
@@ -35213,24 +36092,30 @@
     sha512.doc = "f4dfa00676379ce33857cc0fdeae867d1ae5c99e6767884a029285a94d2197926a68cd85c574bd876a2eeb85f0453520ef5efcb7f2a71a77c725f8066e7adf8d";
     license = [ "lppl13c" ];
   };
-  memexsupp = {
-    revision = 79618;
-    shortdesc = "Experimental memoir support";
-    stripPrefix = 0;
-    sha512.doc = "6815fe8a45533a0852f80a0fc6ad88b32e5a3d777ea883a1c3790ac1d278697926255b0accc4920341a87a64aad2824cfe3d4e9b1163fe6dcb3e770d022923e6";
-    license = [ "lppl13c" ];
-    version = "0.1";
-    sha512.run = "a71343180ab573dd86aa1c6a67e03edc687bd11aefa056d773f9c1e88a2b8117c3393c9a91fffa8d1b3dc6f2a41797498e80ec6e105d2b61c58854669a56cb41";
-  };
   memoir = {
-    revision = 77682;
+    revision = 81521;
     shortdesc = "Typeset fiction, non-fiction and mathematical books";
     stripPrefix = 0;
-    sha512.doc = "bfba7f6781667e977116350077ad1ba2fac52da0b4f8380aa3ca9e06bc9e9eb835c7aedc9a7803034db9ad468cdec63ca8d6a94d662dbbdaf2deb55fffe4f4d7";
-    sha512.source = "481ed8002cece0d37ac8b304933bad0f9a6943a8a5363880dac0ef26c8d52651dc87a45940b1e96c1bd7bfc172738a88faeb85c00170705e381d6780cf9a8975";
+    deps = [
+      "booktabs"
+      "etoolbox"
+      "gettitlestring"
+      "graphics"
+      "iftex"
+      "infwarerr"
+      "kvoptions"
+      "kvsetkeys"
+      "ltxcmds"
+      "nameref"
+      "refcount"
+      "tools"
+      "xpatch"
+    ];
+    sha512.doc = "21c62cf1c2a4766fdb10f63f547ec40d8cad728c86c2bcd7523626a4eb421c4b6fc6fc1371dbe7ce70b43a007cd5f2f744765a3a547ac46bf412b5f2a59b1bdd";
+    sha512.source = "5320e3e81a87b7af9e4bc8b14ce2114c0a8517e8d877a2543edc6c77003d63f6a0627aa85170f13fb77baad9e4c6b86b8eeb57fbffbe449a63e71fad8f8a954f";
     license = [ "lppl13c" ];
-    version = "3.8.4b";
-    sha512.run = "1ec05145469a1ca8a6114bfe7b685cda6c9483efd4e76ed416cb52a0c32834fc18d0aa2d0173628293e6bc2120f5a6166254dcb17c0d192d6eb308bea15d3577";
+    version = "3.9.0";
+    sha512.run = "0a22ac10b647e00982868fe4780f0bad4ce4a24c291a4fde5d701ac15fcd23120fdfef9414e1e515bf78ce2c743f6db4e98fa2fe75c7d9fad4eddbf23509ec7f";
   };
   memoirchapterstyles = {
     revision = 79618;
@@ -35354,6 +36239,16 @@
     version = "1.3.1";
     sha512.run = "e70eeabfe05545cf3e48527d383daf852dd69f877ceec3fc77e103b4e2b83c1eab924b9a3aa3d2f8358c3777f7e125e8dac434b4e4d17a2091e67817b7b84d81";
   };
+  mermin-equations = {
+    revision = 81193;
+    shortdesc = "Label equations by noun phrases and cite them by phrase";
+    stripPrefix = 0;
+    sha512.doc = "768d3585a20b651946445996376face7a6562c1de793baf3158f38f9f0c4f157740bb937947e4a21177cabfef88129d754a911e5e11a2d22da2b6093dab58f3e";
+    sha512.source = "23330c47f9b34621cb681af13206f3120a42d6adccb00efb08bfac22c4ec4579d965f2a6b6944a63015d5e097ff66f128ab10596045aee7dda385df95b0d4d1b";
+    license = [ "lppl13c" ];
+    version = "0.1.1";
+    sha512.run = "c3e5c78c6e1d0cff7515f1e17c47a2ad88b2695190d463290d6280a045d5e40253be83550855cff6ef6b917482f97f69b16b9c460517aeb863095c099a7c4cba";
+  };
   merriweather = {
     revision = 77682;
     shortdesc = "Merriweather and MerriweatherSans fonts, with LaTeX support";
@@ -35379,13 +36274,13 @@
     sha512.run = "8a2243bb9b788a4dbb1caf14368fdd4df3919d9d407b65f2d4f49af16a341a030bd9114f86078623760dc3ee5db060060c58c6f675f4e8bdbc3c1c7c9b7a1d3e";
   };
   metacapture = {
-    revision = 77812;
+    revision = 81025;
     shortdesc = "A package for the capture of author-supplied metadata";
     stripPrefix = 0;
-    sha512.doc = "f2ef63cd96e276225c8441e70a626b1fc5c771a32311cad6f590a1545f2091bc4f094668a4ad46afa0eee4d7fd3f256c1767b4adde1e580e560d2d2ea1267f07";
+    sha512.doc = "f4870fe7827a747b01fea4a3544ec42401113c45bb1b85017718d91e8bf33acc8873bf4df01a7c979950a685fa8da538147c94967e47e333822c710bae13ec1f";
     license = [ "lppl13c" ];
-    version = "0.9.1";
-    sha512.run = "e8b4caa57c1309fdcaa76908ebf637450e017992c100412fda40b9d028fa59837c3c426cbf42dbb67d784f4b9fa676dac892b5658aa3ec33881fbfbd56a20abe";
+    version = "0.9.2";
+    sha512.run = "2ad4c9f684c7819ab437c3a7705a6532aa35142a726445226fe96c6ff1837f3614b093e6042ab757f03a138d00ea83213d3c99ef1cef2408eff6c6e334c3c4e8";
   };
   metafont = {
     revision = 77830;
@@ -35688,16 +36583,16 @@
     "mf2pt1"
   ];
   mfb-oldstyle = {
-    revision = 80637;
+    revision = 80958;
     shortdesc = "MFB Oldstyle serif fonts";
     stripPrefix = 0;
     fontMaps = [
       "Map MFBOldstyle.map"
     ];
-    sha512.doc = "5d432a09dd1760aac753f0f14520dcd15895e6ebe4d38f6b8f0b3f9ef0e4db0aa462c0fd9bccb0999cf759689484342f192a9125af2ce9c62d5ea2a9c4802418";
+    sha512.doc = "e4a1bafd3f384d93376b0243395a509b91658def4a0b815bfe79eeecb0d7961ca8731a08dca9cd7ab09cc0f261fda86a388a6bd30ce667d3b449c232dd9259f5";
     license = [ "cc0" ];
-    version = "2.0";
-    sha512.run = "8690f6d5c09fc30e4d96e2f834e46bfbcde110279f5d6b9e98db33b6186d194ca7b5d4c872263df815850f2ea5e36b9da0638ba78530169634b482292c226b86";
+    version = "2.2";
+    sha512.run = "ada7b4589663bfb2338980f39b0946cd2d1f1d2035baf6e2deefb417e834a0799df5667a635eccbec7e85c41e8ca6fc1f315bd71c61edf8caafe905b76745a75";
   };
   mfirstuc = {
     revision = 77682;
@@ -35883,6 +36778,18 @@
     version = "1.2";
     sha512.run = "d584003f40b6f5a2d1a92d0da48cf053e640be942ec87c7ad3b816b4572b2fac4f51e91a99488c6a2d41ba4986865e6855e8af7e678ea90aa3313f6ee8d1199a";
   };
+  micfong-sans-math = {
+    revision = 81224;
+    shortdesc = "An OpenType math font designed to pair with IBM Plex Sans";
+    stripPrefix = 0;
+    sha512.doc = "936490eaf5194e24b23a73f726d017db94946277f6316e72e625473d3e9a870df6870b6314bd456e466d6411920a007de9de2c56c7d2888696abc5ecfd6ae3fb";
+    license = [
+      "mit"
+      "ofl"
+    ];
+    version = "0.10";
+    sha512.run = "2235de6d62f37e2eb5e835d73db80d4fc1a277eeeaf41f61191612a24be3e52b15b247243364ba8fb756d19f5ec55ab1590e469db25c2c12b900828b528a4b21";
+  };
   microtype = {
     revision = 78228;
     shortdesc = "Subliminal refinements towards typographical perfection";
@@ -35913,13 +36820,13 @@
     sha512.run = "8f8bf1d8d3c5c12147dd61a4d65d311552877a9f5eb7ebcce71602dc69ed5459187134d3a1e346a15255f2c4ba57f054c3d020817df0d5d89c7fc2f216b19cc3";
   };
   midpage = {
-    revision = 79618;
+    revision = 81146;
     shortdesc = "Environment for vertical centring";
     stripPrefix = 0;
-    sha512.doc = "bcb078db09f5e4760cdfae662ab997b94833c4e22de3a06190dae74d94b0442646be954c22ac635a8a786c8259c60eb1b0686f8b60ed08c5c4171359f93f5df5";
-    license = [ "lppl11" ];
-    version = "1.1a";
-    sha512.run = "93200d6a5f616d4aea582e00542335d736cb30a1ef581181d2e4f191aa99eabb6c61ce8709e616189345d5e0548c25391b692ccb15a93b209100e7fa1be547b4";
+    sha512.doc = "eadbb22949e4ffb71536355ea0da77036db4f3ccbbd0bdb173255bd799615a94474ef5fe4dcd1d37e9705bcddc5e5f1e88b440ba4879e81211513158ecb505a4";
+    license = [ "lppl13c" ];
+    version = "1.1b";
+    sha512.run = "56fef6c4e003a0e751b990412c75e5add37ec234e9014538ded4804899d122e4f48c0ab1db1a8db6a9a3e7531543a9fc36d3f969f906e19b071771ac16ca7a4d";
   };
   milestonetimeline = {
     revision = 78165;
@@ -36166,14 +37073,14 @@
     sha512.run = "3abd6c4963ceec3cf073048c21d2abc236d58f522000195fd459c554c10d2af9afaf772b0fd1545fdf72decbc7e1c62a0bb12d7bc1dfd9d5b025f5131ca5f145";
   };
   mismath = {
-    revision = 80012;
+    revision = 80931;
     shortdesc = "Miscellaneous mathematical macros";
     stripPrefix = 0;
-    sha512.doc = "57b458ecb935f92515dceaedbdc2e3bb35103a4b6d906a9e8a2caf632c7477451c74840c14db1dd48250396eaa35feb0b85ae928b6aade6ca5be732ed56c444a";
-    sha512.source = "1ae5577455f6c1cd005617a12db9cbc4578a2487e413f8114b9430ba123d6cec88e55ea1d84c42603a4077e7b9af4009ffe50ca03711477c44855d8a6bee4bd3";
+    sha512.doc = "7a3af195d7927865eedc7ecd1befd5041655dd08014caac09bb0441f560a1fa31b2b77550311a6410458d4a550163f8302b5e4ec0c25934acb40c5288af2be95";
+    sha512.source = "0c74b2b93c62a353826f1aefe13f96eb7611d2e30e3629fbbd47615bc2a5c9f6e55b24b372ea295a0564503eacc4027100fae234343a7f8f2676ccd92ed242fc";
     license = [ "lppl13c" ];
-    version = "3.3";
-    sha512.run = "85c36a31c8c8688dc360383e1e533a167460ba510c0450e5073363ff24fb567505078e2359d0c7f5f94723b08676a41695e288da8a1ca8c8de6294989a99619d";
+    version = "3.4";
+    sha512.run = "0175c74de2ad6215659f4e7e80a215ecc6e08879e68c29b733e9f1d013ec791296bed8bc00c3c02f3755ac6a6136a7daea0d9aa2701a85a043c64b0339b64715";
   };
   missaali = {
     revision = 61719;
@@ -36188,13 +37095,13 @@
     sha512.run = "552f53302060b3f4c764a669feea4fe1dbadfa3abf53c226f9fde2d0e876bc8992ff2dbd4be6cd3e261ab0e01ed4d1ad2b5a38c2cfb780c4fc099a79ae52b46f";
   };
   mitthesis = {
-    revision = 80046;
+    revision = 81268;
     shortdesc = "A LaTeX template for an MIT thesis";
     stripPrefix = 0;
-    sha512.doc = "4cd33771062d44436ec250122eb5ec8c0d1df8324763d5dee5cc90f5b1c6d4d63547808e9ef4ef3a32bc80c6ff5f1866e173c5dd3186c99ac5473110536e6089";
+    sha512.doc = "aad557495672a59946e94a95b1874de700554dfd7b1e563eaca75dee2144bf188cc85a2c8ca159655b0715f9310681c9036c62416401b98989a3e801ff5f2887";
     license = [ "mit" ];
-    version = "1.24";
-    sha512.run = "eb3e16b1d49b832c46964465a3a4b0cb282af65fa4a5882726510fe21b0c3a4245f8b4d55a049a6b8e21f23f8be44f3ca8ba77f81f69901dda363bc75a6c6be7";
+    version = "1.25";
+    sha512.run = "b08c97b19cef4d2d9ce8aa4cef9c0be7831bfe86c46850aa06d61e75ecd69dc48c06b6bc00dcab582d6f619b4896db6cd068608a691a63c8a38bfba95fdf0040";
   };
   mkgrkindex = {
     revision = 26313;
@@ -36290,16 +37197,16 @@
     sha512.run = "a66f58fb8a3c1209f58eac52b58bdd8c964e67b032c93bc6345b8ccdac2f2a3752e900f6e9c097d6264bb3023c1f49e5b1a7aa7255b689342a2498f07daabe04";
   };
   mlmodern = {
-    revision = 80625;
+    revision = 80802;
     shortdesc = "A blacker Type 1 version of Computer Modern, with multilingual support";
     stripPrefix = 0;
     fontMaps = [
       "Map mlm.map"
     ];
-    sha512.doc = "939c89a3da70db95755cdc20236e99a6e88947b9a75c62f63dd688be61e9a5ad81d3e3a07627c5e2a9ef226ee03e06ddf296b143a375292ae5d55c7121b3657a";
+    sha512.doc = "a264791cc997098dce041eaeb1cc8fc5e5eab19ec7c472c964633cff324dbaa026eb36de478762d482e587327c4b2295fd866117f8a70f6a3026dce6988aed86";
     license = [ "lppl13c" ];
-    version = "2.0";
-    sha512.run = "c1f1b00111d23b1d3a406107c70dc2a8c227c2c42767cfd5cd21eefd138c69de766221b67a0442df948b1996030cc9230389b5f71f006a75256b421bf1b07caf";
+    version = "2.0a";
+    sha512.run = "a46de2059e15c759c03dbd810a323ab91e74e917f7f15576c953e465167006c34719556fd58772719a21425ab10bd304241090315732a16ccd9205982d1bf783";
   };
   mltex = {
     revision = 80015;
@@ -36537,14 +37444,14 @@
     sha512.run = "f6a8cb9624fbdff246448c62dcd8fe739f58067ff3a418af817966fdfade151089dd257efd15710764126e65e46d4d4d42a7aebaabb0f3e60e87cdd11843d709";
   };
   modroman = {
-    revision = 79618;
+    revision = 81592;
     shortdesc = "Write numbers in lower case roman numerals";
     stripPrefix = 0;
-    sha512.doc = "eb54f97ba9182d2c4da168bc7742eb417779972e75edc6ddbc7ab7298ece5c6fc1b0af349fc069e706077223c882c2f3414d1d9ba316fc0573a933bc7b99b6af";
-    sha512.source = "bd9f7af845a2da2c68a7f3d1a9750d908455754e7f6faf897c64f9c348080b660bbea82211641457cc7a7642f01aa7c9b4067faa426d214246ac600658166d2c";
+    sha512.doc = "f87137ee641bee4664d3b44f18c49d9e435c026eac299c681b88278534dd0f99772ee393e8a8dd69e9b5eb647b636ae4914bbe64905d952aebd3d6d75253eda9";
+    sha512.source = "8ed292a3215da4fa9777dc4f40a4900d50f3d198c03a5f902172bee9952a03ec839292b75b9f65cbec8bc2f05e6942c5cf80d456dbc1f5f4655b07f0da80bb05";
     license = [ "lppl12" ];
-    version = "1";
-    sha512.run = "62a90b43ac143bc90ed7477bdf547804242949452b1d90d259f15ad93f334b2ebb4ccdbe6fab9b9a27c2a400d481e5a612a1c1262cac60af1b1f363efbe953bb";
+    version = "1.2";
+    sha512.run = "22c9b4b88fb01b7635a5d006d3f31a9bfc954c3ea116ba754a963fba2e20271d1eac14ea1c9e4eaba5c1ba6711c18b3ab5cfcdd7334cca8df7aaed071d09dba7";
   };
   modular = {
     revision = 44142;
@@ -36563,6 +37470,16 @@
     license = [ "lppl13c" ];
     version = "1.0";
     sha512.run = "e5dde62c2e0730befb63612bfd6ea3626463db85b74291df5937d8f7e1995f6b63c8bc6d7e08536ae761457ab1e9a0ddeccf11afa4108910561075dcc03201f6";
+  };
+  moeptikz = {
+    revision = 81145;
+    shortdesc = "TikZ shapes for computer network diagrams";
+    stripPrefix = 0;
+    sha512.doc = "7f81e06d9a355fc7fd8ba25ae2edcbe934164b5d7c5c3315f991b729c21284df0e8f3773b507f48629c18716755c30c94919731d947322e41e3d1f2950592f03";
+    sha512.source = "14bd1e3c96f1b9edd5bc74323193bdf00632d46f104a20297a771a3a4d3a19d250de21756d6e3a3cb197fc419f4f6568484af7ee630359e3d6a14e2baa16cdab";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "6ad8b7f443954c8dbd56182db1ce4bad306b32dbc187d9c43b1fd7d7fef5868282d0ef25ab88e4d12dac18fbdac2163b5a941fc11b2b86c2ce4313f5043de0dc";
   };
   mohe-book = {
     revision = 74912;
@@ -36583,14 +37500,14 @@
     sha512.run = "afd3dd3dfce3c201a01f692c820af4970e7f61d70a8f7df1c442a6dd9f5600fe4c55e142e5eb09d842b0d6cc2aec4c4fbf7cd2f9a89a2fe638268ec73a28d930";
   };
   moloch = {
-    revision = 77913;
-    shortdesc = "Beamer theme based on Metropolis";
+    revision = 80803;
+    shortdesc = "Minimalist, feature-rich theme for beamer and ltx-talk";
     stripPrefix = 0;
-    sha512.doc = "ccc61bef6096977ae576dce80a572ec8ee5cd810bbbf98165dd5a85ad48022a0e7da2a051ed75489262c29280acfd84906f11b0d28b470ada09bb27d7308d375";
-    sha512.source = "79d570f87ea4cd0b38edeb8e793598750efe093381ccae2b01cfa2057ec27c90f80b66aa672f7c18c5d0362133b9762dab04f77239a6e9072321ef7dbc7f3fe3";
+    sha512.doc = "4ce9d46da9a3cec649e8166d1e3f33f7f26c6e65d91d3693d73bab3c4d31f78c73b67a716c13352ac18ba115da8ef6fa8060404558e4835c1bcfdaf28d5b85b7";
+    sha512.source = "76557ff8bdff50f2264a9f96e100259200842b022503efe4fb2eb6e8b05e3c3ceef3ad92783fc0638ffec5f2d0d9f9b883b84bc8f753e5c2529caeb58c07d4e2";
     license = [ "cc-by-sa-40" ];
-    version = "2.2.0";
-    sha512.run = "fa11a57f1a43f6842abaaa6442b18a1dc3b0b41b317b456973e4dc04db23d0c70a0992a8c76ca970a4c3d494dcff5068b456196946d30c9e15db7eb3d270d04f";
+    version = "2.3.1";
+    sha512.run = "6e02a6d30f94f563f84eecd4e18c5a30d757494261c5ca327cef842666fd16a21dbfa62b4237657dcfeaa58b70b62f9c1d7c0d2a856087e4a5a23be1a5fd7908";
   };
   monaspace-otf = {
     revision = 80073;
@@ -36724,14 +37641,14 @@
     sha512.run = "a7c68072cc91194e5064f5cf8eba2ad021e76f0f53e173ce3683c471700dac2e5cfb978c908999f36bd49e411bb5dbf09e373ad94403d65f9132f639bab9e1a7";
   };
   moreverb = {
-    revision = 79618;
+    revision = 80949;
     shortdesc = "Extended verbatim";
     stripPrefix = 0;
-    sha512.doc = "a634c6a29e83b8c33522d31f296fbffc1abbf5e7d972d097875832c3d89c84cc7f7d1e374dafa0a2b153431c85a862203b8e70949228da43946afeb8d35bd4d0";
-    sha512.source = "504ba18400200d991c15e9891f1f08044e87750d72f7d1cbb907c8493d32ab806cc7e164d64ed197ceb660fd0fc5b976f287a19c3c7b8fba433082a5db37210c";
+    sha512.doc = "0e208d52047cc6d6d321bf1eda91765d1e38b743df2f8c1bd4af73dedd932b538e7a52947f8dcfd15ac2446fa06a08d39e719726a7c02cb87c368d2f0c711e40";
+    sha512.source = "29344003ba950f4927928f439374c4574e90a402322f777dd92415a3da4574165e6817553da688b5e9c5e4b21325aa44decc02d9e30799c077d0a0f4509a9945";
     license = [ "lppl13c" ];
-    version = "2.3a";
-    sha512.run = "4aa721d4b13016c974114f0f34ef683c77022fc375484d7e9016569f50281c359cb4b5a7695ae34d61b7cb3c2c841f1493a770f506ba44880b0933813250664e";
+    version = "2026-10-26_2.3b";
+    sha512.run = "0876a0157a4c5503b9fda28a7b4e2b8a91afc5b734a26e818638a5a3f34ce46fd654ca2a490782d92130e52d67ed793d2b8c77765721ecaf981b517d2e86931c";
   };
   morewrites = {
     revision = 77682;
@@ -37431,13 +38348,13 @@
     sha512.run = "3880dfa70afc6c9688a92e02b8cb87fa030f960a453ba1d780e97c388ab23332cf31ca85a08631c14762b6664cb8788165f952e45212675bde3451da9a0dcfd5";
   };
   mystyletau = {
-    revision = 78620;
+    revision = 81289;
     shortdesc = "Custom Tau glyphs for topology using vector fonts";
     stripPrefix = 0;
-    sha512.doc = "077b0405397128bb578762e835b3acd3fba82d597bb66a5efec2d71b5b6b49399e2b60aac8d77253d24a9cc25da6e47273846c9dae5b824ceed7ac29f91b57bc";
+    sha512.doc = "0101b2e8a6006f95c554635fbebf4e854fd160d7740f854218446bb4c8727afbc2a2bdd07ac5e5c182aa11751cc3c52606985c926eed0c1188cb66368fe13137";
     license = [ "lppl13c" ];
-    version = "2.0";
-    sha512.run = "4232c9f973044872ff2155220a9e206513d44a654c0af66d5c81dc956a4f334a85d1a1ffa5c71e3c959738e3168747a179be31f907b5a2392e0bec2c870cc4ad";
+    version = "2.3";
+    sha512.run = "749d07a0595009729b478d7cc0cad498b84542e58933b31e245077f266c5b6ac7c0b60bcffda06698fef18a878122aa0a4b343a7f21b8aa42c6861249343232e";
   };
   na-box = {
     revision = 45130;
@@ -37521,19 +38438,18 @@
     sha512.run = "ef094b10c412197da31c4c2dfa22b5c52f1d2b8146cf70e8d7a6c27a954f7df348fbff9c80d3af56a1ad0de8994daefaa74084fd381a36e04d58cd3048362cd2";
   };
   naive-ebnf = {
-    revision = 72843;
+    revision = 80663;
     shortdesc = "EBNF in plain text";
     stripPrefix = 0;
     deps = [
-      "filecontentsdef"
-      "l3kernel"
       "pgfopts"
+      "xcolor"
     ];
-    sha512.doc = "06f8b69dc76f7c497b9c0647c966997c4c9724913882e20b3d6df4092df1423f57d4fbd90089c07a59b0bbc0bd2b3e5806e53e64e85ed11dba2eb575fed6561e";
-    sha512.source = "a67d51de98cb2ea920812f304b507d9c4304013eb69e012da779e469f1d44394b1d9bde1fb0cc5f2191634ea1fb7f8c93712b7e6371b1bf91d485c8732b5679e";
+    sha512.doc = "4cef1385d409771bb56a68ea3a4b09dda38f6dafe6291fcbd2043ce74584167789828095accd44ad792a083f02ed569e036c84cdc3358c9f56cfd37cccb7615b";
+    sha512.source = "60133537938c71bcde5770f3f05690c6f514783d62a96031c93e204628dd7a8d17eaf701c93dd2b7620ce7a1bf3c60dcb04b63171c3ad2fd8b0ce5a603c5761a";
     license = [ "mit" ];
-    version = "0.0.18";
-    sha512.run = "d4765a03de5504bcb32a24d34dae7b5f7c517add2c519ad90b3f7bbd5446c8776940b5a18195fffecf35bde29cff12fcd16dff76a6b0e1807ca3270d139e8278";
+    version = "0.1.0";
+    sha512.run = "21c26211025b4ec14d8921a25654225a002a7cde06993667ae2f5bc2a32a1c4af7959482baa2ecab1f474c743f1a65de20743bf4321696ce7944f2dcc6345e24";
   };
   nameauth = {
     revision = 76172;
@@ -37558,6 +38474,15 @@
     version = "1.0";
     sha512.run = "8962f0c59b5f6b194a62bae4ac145481057b84fd15f4113d94ee875b775dfae3b3a75f3354947d77290b310b7b635468b90931cb36878ddc17e7f479468b68ff";
   };
+  namedoverlays = {
+    revision = 81525;
+    shortdesc = "Named overlay specifications for Beamer";
+    stripPrefix = 0;
+    sha512.doc = "fd006f2f4e35a4323bc77110a1627da5bb3fe4387a13aca0f2ef352879e02aabe2244845a571d0c2d1a1435c7d5b12513dc2a43c2b1f1f0d83127a620138b96a";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "f1d790372007f575f022bf7c3eb1320f6a05aacdef0409378dc08f34f704216af1a1775ec97c0a361db2d58bbba25bce2d4790d22663f914ed40d2765d58eccd";
+  };
   namedtensor = {
     revision = 65346;
     shortdesc = "Macros for named tensor notation";
@@ -37566,6 +38491,16 @@
     license = [ "mit" ];
     version = "0.4";
     sha512.run = "0925bc8a0a9f0cfee910470318fe00972d604e815aceaacc358fc412f3382c5cb5a4f9b1a337b9f609f0060fbd82bf1a7579ff611685a992b68eddd5348a8dac";
+  };
+  nameref = {
+    revision = 80948;
+    shortdesc = "Make reference to section names, etc.";
+    stripPrefix = 0;
+    sha512.doc = "9c311de26938361d3dcf1793693beeba1e3dc9dd98a49d54e1c7090239602acb3b291c11d5f6ca6bf9a346101808f4756029ff451c153f49a8d4b8f2641fd85a";
+    sha512.source = "24cf9876746c91a2f6aee8fff5eca589baaa2ca0775aa45ccb4ca3a4540ad36f2c79f76b6b8d4e3d96ec9d09aa10a98abb1129d640b2505c685714097df25523";
+    license = [ "lppl13c" ];
+    version = "2.60";
+    sha512.run = "97d7174b09c07b207704063107fc2282b7b2533f14cf3ffc24db02e1d173084f238eb3b840fff81c952f3ba212913074aebae42dc1bf98c707930dc42a47f91a";
   };
   namespc = {
     revision = 79618;
@@ -37616,13 +38551,13 @@
     sha512.run = "0527994cc2d6c24595ade08021400126fb9d08abbc19f6e6252d0c56dad3daf7343e92014753b31b064c9cedc452fc2c6cb57b71f213e1ba429e89ce17347c9d";
   };
   natded = {
-    revision = 32693;
+    revision = 81591;
     shortdesc = "Typeset natural deduction proofs";
     stripPrefix = 0;
-    sha512.doc = "5cc23aaaf6006c1f77d676ad1f20d3a62d9ac8d8be6f41e68085844f6060d570baa04000bf3108c975add502c7ad62086509464753474a74c43d045122b28294";
+    sha512.doc = "a4f285596ffc069d076d6beb3d7f1f4e1850b977cf42e9806e4fdb7f2569a59f36a27dab2eb0409096503e431f600b479d98dc5b7f20e5c25aafb9b195a9ff43";
     license = [ "lppl13c" ];
-    version = "0.1";
-    sha512.run = "85568d2bd3b729cda5e4512a2e3309353e7abdcd6a02ee3f86e07bf65cd74ca9581d7b2746d582b704a116313b77cc5ea94f19fe0d233a3b41c4ae88a8704f12";
+    version = "0.2";
+    sha512.run = "70843a8da3621b22bc8dd9ab2a9c62054f3d578a8129ee0dfa581fddf8e81e38aee6664c3847d63910a4f0d955592b726ee68752e8ef22e4659faf7a602a50ec";
   };
   nath = {
     revision = 77682;
@@ -37700,6 +38635,15 @@
     license = [ "gpl1Only" ];
     sha512.run = "10c48ada91cd503a7e5e89f35b2fb17011c91aca38666c15c0ffee72e685aaef9a384e6bacfb25106051350fb7f8d962f2b254fdb0f6ae2f8c09498ee40888e9";
   };
+  ncolumn = {
+    revision = 81423;
+    shortdesc = "N columns in the way of twocolumn, with spanning material";
+    stripPrefix = 0;
+    sha512.doc = "5edb28207401c5a9db0fd8932193f04832d180fb8d4252a4a6b01548052d11b43afc450367c529d6fb505560ee1b26a6a23fe4cfee5c232400d28ee5afee960d";
+    license = [ "lppl13c" ];
+    version = "0.4";
+    sha512.run = "f04521bc91edf89db4cbacc53045dc6f04c7c4c75244f5042d4b6fd00ea7d73587397296e73b9e20de77ba868e48b6f7bb87b9b0f22e1999840b3a8e3a6b6e4a";
+  };
   nddiss = {
     revision = 45107;
     shortdesc = "Notre Dame Dissertation format class";
@@ -37727,14 +38671,14 @@
     sha512.run = "98f01d4d37fc1661c117027c7dd83e4c74001cc7d03adc854c6f869503e5700512186585b15d1b7dd7a40ec6a526f1e6eaeed1332ba9531850e6506ce2feaf47";
   };
   needspace = {
-    revision = 77682;
+    revision = 81061;
     shortdesc = "Insert pagebreak if not enough space";
     stripPrefix = 0;
-    sha512.doc = "6e3f4e74d401fecc36ca0be05b9d68faf54cc1b3590f1e54976f0d17717ec7885a9de4e1cd006d7019108d876909ceff62cae7bacaad940dbfc618d6405a08e6";
-    sha512.source = "28e1c19932f13d9b3e9d58d427f89adc1e941b5160b4812b14eeb5ade956392e80ca48c1e4c6f4b00dc18f3b190e30439a015ba998afd2058cdead1908f906a5";
+    sha512.doc = "3c2304c26b8741a61bdddf9405643361c1f240be3fab17c4df3a2a464bca50cba0384c1d151420081c4600a037f961ba9f188ae56471cd0332a93ff264849c63";
+    sha512.source = "69205801dbd8138e8fc37fd3870fd36330800182559ca656eb77432ab81f24595b1b65576a0a9442a1c5458250e36cee34271ecf3afec01e59a865682c80694d";
     license = [ "lppl13c" ];
-    version = "1.3e";
-    sha512.run = "e77a8261444cde90394b4de0e53702f09420ea869c68b30c12f27db2f5ed2aaa1a9b5e8e0bd94bb1592b567d3176f5a37a5e60516c837433277f224e5510f0f6";
+    version = "1.3f";
+    sha512.run = "e1d59ae58285b27440edd267ee5a6ac02a7bbda02859d70aa5e93833c4674f97b8eb14c43ab5b69fec79f695b9d6cde74ed8c4127b8e85b1583a020f1766f1cc";
   };
   nehgs-register = {
     revision = 79938;
@@ -37747,13 +38691,13 @@
     sha512.run = "2e9c5e9d9327f1b0d42ac494e13a0433b05d9d56f5cbfa6714cbdbe6ed8bc5e948e6bcb748949c1eeb31ccc9fb5255b7a1fac46e07293452aaaaf546ad8fac94";
   };
   neoschool = {
-    revision = 80589;
+    revision = 80769;
     shortdesc = "LaTeX class for teachers";
     stripPrefix = 0;
-    sha512.doc = "9ac7fb9327eb0846e88b4ea0200fe32a058a30aee96ed1db27f5b409ddae9e26ce3c68f11228688fa33609448d42d281da74d071f035270d0b0083034476f94c";
+    sha512.doc = "ad376266f8dcaa5aeae4297eb253b96debe4fafc0701ad4c9bdc7e3a3968e97e3eacdb3f0dfd7a7b7a89778ed27e6d2b3b190741a361b7a06ed368cf64b846dc";
     license = [ "lppl13c" ];
-    version = "1.3.23";
-    sha512.run = "6aaf9507920490b5185ec4f689b22e03e85cfe22b148e3cc5e088de4f000179e6629a0376f3eb685fbc637fb1f717861c08971dc1e506d048285a4321e5dc53f";
+    version = "1.3.26";
+    sha512.run = "a341c331ef34f51bc54a3b48b9d1c20d720820613e2f090eac075018b917e856e32a00d55d5a1f39c14be281b25e49655e80181bb37640e306db736142950bde";
   };
   nestquot = {
     revision = 27323;
@@ -37821,14 +38765,14 @@
     sha512.run = "4ddcc24de158fb1a5b585c65adf769c3f92c4598355306e08257f4ef62718c6ca7f2dea80d742759601b37133a951d031445a39ed5d8062496459cc2f98a71b4";
   };
   newfile = {
-    revision = 79618;
+    revision = 81060;
     shortdesc = "User level management of LaTeX input and output";
     stripPrefix = 0;
-    sha512.doc = "51cd832055cb8612bb99063205a81df79e730f4a31e39e79096422d122ef0b6844f6d73c8166ea796b71454ca8e05b4956b8442dd8b6903b075079150edcb51d";
-    sha512.source = "af13bcec5409be48d1e407422accc430bc280855ecd2da286b934bc33527cb552088d9183fb672fc1280aaf62cfec29c07f26268afe0bf1a5df8f7631c3b41f8";
+    sha512.doc = "445ad2fd811859bddcc5028cd15f45334e590e3655a532eb38624b206a8e5838d20ec8eb4d10cd88de01bb74b31be298f1fb5538bb3210e7bcfe4b875fccdd6d";
+    sha512.source = "895a48eb62ac1dcd0b80205371dfd01f6c4a01e5b73f292ca93107423cdaaa58258c3988507474951d32a64582ec006d486ccf765c2db88f2a38c792521e3836";
     license = [ "lppl13c" ];
-    version = "1.0c";
-    sha512.run = "9324ece64ba25f24f97b1c20cac0c45a4dc2ee6961ab6e88f006e45e28186b967ad3a11ae3cf992358a053c8a19a7dbf4ffef920143bc6c8eb7a153c706284aa";
+    version = "1.0d";
+    sha512.run = "565fe7caffdd56b60cd423f354166f4abcbee09d6f15ed39f221e116d7f8f01aa1d263789c29195b449ff6142dfce268cdf774cbab68ada23205906692eaa4ec";
   };
   newfloat = {
     revision = 79618;
@@ -37925,19 +38869,19 @@
     sha512.run = "25e2e07632cc92a495f263d61d58916d07a28b420b32e7b36e73fcc9f13d1899702133cea8af3dc91d0f47fec85bc019669ae6307e510237d6925c61def4dbc5";
   };
   newtxtt = {
-    revision = 79618;
+    revision = 81250;
     shortdesc = "Enhancement of typewriter fonts from newtx";
     stripPrefix = 0;
     fontMaps = [
       "Map newtxtt.map"
     ];
-    sha512.doc = "c6d5bc902ae42f2598f59db3df4f8a9fd7c581b55d21ea88dddac78247c8bfbfbaa0d555c9acdcc204391ab15c9521bef7f042ba2e7c1b0bc6e0f0e086fcfce3";
+    sha512.doc = "991b5a6fc2cf5c28607f360fb23c5df4f34063d9cd7232f1d625c5c83caae91f9d2db392817e9ee0b728f742ba2eb8401ce3432b8250f245e7e6490dcf52274a";
     license = [
       "gpl3Only"
       "lppl13c"
     ];
-    version = "1.059";
-    sha512.run = "74c8aa62ec250b6ba241acbee4060bf4ef510f4c311d429bf69299cb3611067372632fce5d6aff60b8b3f84fcf73590bae888609d88add2accaf0504afce218e";
+    version = "1.062";
+    sha512.run = "6001e2385909a27c2a1d514bbb438de399b8a96080a61cc3a5d7cc7e3f79f7f6a64239d376022c0a80c3ca4b20b2e193079d24cb334c22623f52bf2ad72e4f6d";
   };
   newunicodechar = {
     revision = 77682;
@@ -37970,12 +38914,13 @@
     sha512.run = "1f77cc179d108046c3b7c6d61ed041dca4e350e4275d068c10579d543905d354d1a72cfa550922154df311de82b5ecdfc9b7d165bcbe308ab6d74d1a259aa36a";
   };
   nextpage = {
-    revision = 79618;
+    revision = 81085;
     shortdesc = "Generalisations of the page advance commands";
     stripPrefix = 0;
-    license = [ "lppl11" ];
-    version = "1.1a";
-    sha512.run = "6e7d7ee54e885d04ecf08bb80ad74b1c738dd434a0b2ffe3bb256cde06789e6beb3588f5a85708d1085ae5ce002956e9126a9cfa0d57845ee0951a62921707c2";
+    sha512.doc = "a3382aed0716448360b9d9e12bab163a748e5137ab0651dc6d2c27b0ebbb09560c4a658bbd00ab3c84f48b1d113a7b3ba3272fba17406c6512f79adbdd403a8f";
+    license = [ "lppl13c" ];
+    version = "1.1b";
+    sha512.run = "eaf5da61b9a131acb9c7d9e8c6a6feb111a821ce0620ca04960d9d448de95587f36d3167bfd7d5fd3ade044de76e3985e34afad17d929679d46dc7a502bf993f";
   };
   nfssext-cfr = {
     revision = 79461;
@@ -38019,14 +38964,14 @@
     sha512.run = "58f4595ad99b3d3558cb3d16afd4e76b9f9ccb736377997befe22f8ec30a0f0ad9364261c2db984a488da477c1727c2e872eb2126a62254830df2470cc9f0932";
   };
   nicematrix = {
-    revision = 80542;
+    revision = 81192;
     shortdesc = "Improve the typesetting of matrices and tabulars with PGF";
     stripPrefix = 0;
-    sha512.doc = "ec477ca0015f397b57312966f6ce6ec2040177aa80b297cf72019262f855be3f3bee0f0ef0321f97790cd3239976ecc684d7956e184440fdaade1af5b5703b82";
-    sha512.source = "5b318ba2448cc1071793b01e18765f5d928daeb126d63d3d5e2cd7741aa99545339752d9881fcb8e203266e5e68850640083996235ebc4caf1bef8d607d341c6";
+    sha512.doc = "9f9baddaefa6d2d15e09059798aea43a3735fc4c2e82d1614d4a28053ae794310be29a3ce9bdb32394299aa62436b19ecd39d9b1da67e3331d426b8c2fef7c9d";
+    sha512.source = "0557cd6a9a7b8fa9296caa157f83c219ae0848064000ff0c3760e1d922b79eb151029356895ece404e9a814e11d3c521e6b749da2161374ff4e94e1ab90ec529";
     license = [ "lppl13c" ];
-    version = "7.12";
-    sha512.run = "4de3dde39227765190c1c2288c7bbdccf436d7d1f897647fcce5535788d5468b6b4db5490abbafc31b03011f45ed2ff73c773b4ddbea3d68662359191e7e9bd2";
+    version = "7.13a";
+    sha512.run = "79e86632af8f3211247a73b618b443f19959a983e2fd7ad08aa392a54d9c7f3b3d324ad10862e64b895c0f8cf63834897b56a00396f09f50a03f3fc8735d4a4b";
   };
   nicetext = {
     revision = 79618;
@@ -38498,14 +39443,14 @@
     sha512.run = "2d93fc25d0305b8bee0e5e9ae61bba492bc265e023980a411ffa521f15746c6d73940e352c886ed5dbe08502f472a63559191aea44c3801518bca8b28d0b753a";
   };
   nstc-proposal = {
-    revision = 72795;
+    revision = 80717;
     shortdesc = "LaTeX classes for preparing grant proposals to National Science and Technology Council, Taiwan";
     stripPrefix = 0;
-    sha512.doc = "e4e2ec263e0da1e71c0964ec95fd0211cf2c414bf298a40b3cfbef0778fce64cb385769f00291551fd1ab94d88b436d526bedf5aeda33d291bd38b7f29e17f51";
-    sha512.source = "e124b7bc357ea3b21b13525a19ac6807927475600d439462879976dfa785ca9f71ed5f0b700e0895c07d216d9dc4bb0bdb3b2545c15e7fc0ce40584d1ebcfeb4";
+    sha512.doc = "e49049e5d43ab0fa9052b2d01dc4dcc5b04ba8af58549f4316a2f3bce139381a0825739ce39f50b45f8ac6f06f03b8a6f07a9d1eb4649f57e3a9fabd2d416b1a";
+    sha512.source = "26a13682065754e1602e769999be90779940b7b262b566c69eb119639c6e2d0b9fd612b66b66d73c64c3840e2959889e12cc926fc45d01638169da56b3c399f9";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "55dd03fcdf0f3bca7144aba6b9e172cae1c976e3d80867014a071d7a00b6710aed4d027834ab6305d45293ddf2dd32697006a3ffe15b5196a1636f17ff4991d7";
+    version = "1.1";
+    sha512.run = "06a43c41b0bbb3d5d69d9355afad4ba88a15985c8edf7cc8114ee901545c59f05ed0b1da971d80641c0ecde7a0031859a4dcb28b72c2f246da787d47daa905ad";
   };
   ntgclass = {
     revision = 77239;
@@ -38642,14 +39587,14 @@
     sha512.run = "c6f92a720fc5baf6f55c3bc18e22113de0f7cad8a051c2019360f5f3c64eaa450bb12d6c361c52a5a802f558ff8d2cbfaa35897682d6ad218e9adbbc788f3c57";
   };
   numodel-bundle = {
-    revision = 80584;
-    shortdesc = "Numerical physics models with Forrester diagrams and auto-sized plots";
+    revision = 81358;
+    shortdesc = "Numerical physics models with Forrester diagrams, auto-sized plots and Coach export";
     stripPrefix = 0;
-    sha512.doc = "fe041adef05ea12ecf43210fd371c41a610b1d6a50d79bf9a3c50edc80886c9a9f5bba53342f4d21170b55580f53a40ed9ead797065b7d1d7d433bdf6ba54134";
-    sha512.source = "1e3bb5758ab64ad88626d196672f1e4efdd6aba1908cfdaa8c5ae729ca9017128a2704add28cafdaa1ef5c195e55377e6ceb9243e0646298d480378a6a5d43bb";
+    sha512.doc = "6a338b20cf4c2695b67103a258f9427f977174c4262c3d435314e1773debaf35b9dcd5ea085345b2796bf1287b4545174442d348337e1958f0ad3313ed7282c9";
+    sha512.source = "4c731b4c16f1ac38dfff40cc3b852e1696fbc8484d7c3cf0ed558edcfc5ba7b83ae0b12aa75faa006aee02f99d11ac2ae606d438575e02bd577756150f0a38ea";
     license = [ "lppl13c" ];
-    version = "0.11.0";
-    sha512.run = "3ee1f93685c562f0d911610b7ad60de63d76d5b3d03bca43e2d56f1971679faf4531b73e903fd6315786ea4d35a4d10bc737a7cd5d63b879618b246e32470480";
+    version = "0.15.0";
+    sha512.run = "fec46759e3d32cc5902dd7670912fdc612e6cefb24885f10ec793a39dca2e5a11f67985e8d57e47f47c8702edee1744b465226b0caec31d81cfbf0726e383e11";
   };
   numprint = {
     revision = 79618;
@@ -39114,17 +40059,31 @@
     version = "1.0.3";
     sha512.run = "bfaa9e1ae8bce0da8040ebc77a0bfdac8b2c1880eea43d5b7231d714f065b02344ae3aa86a10c940bf4d19b8d32430dbe3fc57d37924ff3b04656b1bcc1336ae";
   };
+  openglyph = {
+    revision = 80846;
+    shortdesc = "Font-backed typesetting and component-based construction of historic Chinese";
+    stripPrefix = 0;
+    sha512.doc = "4c95061e39ed0d9d5ea732f60be2f2763c1b3de095faa30168870caa0f43cccc45c04ba72d62d616e880e2c4f7e50a911b0001aa9510cfbddb6a890913238130";
+    sha512.source = "91993e8dfeaf9ac30057d5ca9cc399610c509562f8cb1674f84b9fc92b117238d0460bccc47ffa17ac24b20de2fe46f0af7f64ac7849cc384f4d7b69c08e89c0";
+    license = [
+      "mit"
+      "gpl3Only"
+      "free"
+    ];
+    version = "0.2.1";
+    sha512.run = "01eba1a3b223e9b0cfcc088fd10fdfc7fed56ce135ea2f58d299cb2b91cb44aece889df907824742ce9e57d2947a46087cb1a85876b6257e21b624a617b9d730";
+  };
   openmoji = {
-    revision = 79605;
+    revision = 80810;
     shortdesc = "Use openmoji through LaTeX commands";
     stripPrefix = 0;
-    sha512.doc = "4d10eb7e6e575f4558e663eb9b43740491853d768e8f32054193f3319cc281a84db5715b9d40351595252e1fa9241e5125ce77fcb8691e5b1ce60531044a3133";
+    sha512.doc = "c82945200aeb7740962601277a189e20b080a1146180020b3368ee8df9a8316de0fa9cf3ac448adb942595445ec6ecf5bc4d200ff08d6842e55edf64a07c9fd5";
     license = [
       "lppl13c"
       "cc-by-sa-40"
     ];
-    version = "17.0.0";
-    sha512.run = "4e489c7af357d8d35c40646fa517a2b51ac04c025ca71f41e48cbafe0dd0fd4457e3df0a66e5cd8a47f9dbfca02d3775037bc4f61de2f067cf28b1cea96522cb";
+    version = "17.0.0a";
+    sha512.run = "957a305400c3e9a1b2c72786adfa181e8d07ba0f5ee9bdb1a99ac5c949d36e42dde9ed319536bf51d8eced73439171f5acb7dc918782896e00533df9b3d1558b";
   };
   opensans = {
     revision = 77682;
@@ -39277,13 +40236,13 @@
     sha512.run = "338daa3afb3e8591c6b0f25af393d38396690bda9092ccb5e73afd5b8254188136a701f197aa3c88daf2a0b43fc9a62995513176afc4cb054d0bb9ed511337db";
   };
   orientation = {
-    revision = 57390;
-    shortdesc = "Set page orientation with dvips/Ghostscript (ps2pdf)";
+    revision = 80768;
+    shortdesc = "Set page orientation";
     stripPrefix = 0;
-    sha512.doc = "75d3d1dd0a71d34429584dc1519b9ba26e329f58f468ae8548e7f9ec9f92e6877917bda790b61af9642e595d6b42370e8fc511b2e1d9b974617a6f5bddf96821";
+    sha512.doc = "b32f5ef678860dbc49a1f17535c2dd08fdd93a9952d9273c4263d37e9d9f72c748ffe2b1b4efd118dc8f8c8335fb0dfcfe5603370f3ef152265c47221aba2830";
     license = [ "cc0" ];
-    version = "1.0";
-    sha512.run = "729921d3152b76fc4c6c8385ce0b5a8ca2491670a7082133084c2e09774bd5c94b7c6c6b8ace1db787b4626f68a9b184550d43adace8dc6646ad36d2d9703f8d";
+    version = "2.0";
+    sha512.run = "7c994440505fdcb963f75216c0ecb3bbd15068c32c429f7b3bef8a9fec7d62761e7b7bd1322aec91e780443d84e370bed6bb73c72b08ccb9d1137126d6050743";
   };
   orkhun = {
     revision = 15878;
@@ -39361,14 +40320,14 @@
     sha512.run = "8fdc06f22bc9d25b61cb7b3b151919b7d2d6cf3d78f3cfe5a11284d9246acb858410ccab56996cd521eb98518be9c232a4c8e0f8ebbe52d7e93c510e3a0ac070";
   };
   ou-tma = {
-    revision = 76460;
-    shortdesc = "A package to aid in the writing of Tutor Marked Assessments for the Open University";
+    revision = 81166;
+    shortdesc = "Tutor Marked Assessments for the Open University";
     stripPrefix = 0;
-    sha512.doc = "ec605d89e1db51369322efdee0851c48f6256f53bef6ab57aec1c0368c8941c4f58b6f280a32a97e2d1d1b0a1ed01f0bced5abe55f5d207d0a1f1a7cb71b6b14";
-    sha512.source = "34b6dc6ea040671870e238a88caf67f36832d0cd898330199f302b1b3cdd1d7ca18aeccd4598710c6b3374f2c0a58b6d3defb6e8514d850ef0efb6e1dd6c8792";
+    sha512.doc = "fb10460438c0eabfa32934d1218e3b2c8232589f8f64aeb61cec9a5820710558cd71e306a2bc2e69d08387521b572d09f6f0153bc352ee429aacab31b22eed5c";
+    sha512.source = "6ce93d62cc7efed6406014eb6675055c172e2af6a34593719f8c8735bfe4ef36f945b0087590708fe8798863ff3bac2fc9795355683aa275adba8a15d6450eb0";
     license = [ "lppl13c" ];
-    version = "1.21";
-    sha512.run = "18afb57a2b853545c7fbbf86421dd7cffa94d8d57b8c6a445b164f33f15c486a84a24ab89d5289d31fe8b872d09121714275f748f510cc476806156dcf5d3c4c";
+    version = "1.22";
+    sha512.run = "28d22002b5945a919cfb4875776c4821a7fe90251f7d75a806bd81c2c9310d7fea4af12d49d5d2d732a60431d80a8fd989c927db0a2f27ab714cd915b2df368b";
   };
   oubraces = {
     revision = 77682;
@@ -39454,14 +40413,14 @@
     sha512.run = "89c7b6e045fb5981dcf76e3bb4f799923522bc24f3a90b621760c1eb087143536dba4e1bfae289561fa543c48d5eb44e5c9a587833394e0a95ab33a62afee3d7";
   };
   overarrows = {
-    revision = 76641;
+    revision = 81471;
     shortdesc = "Custom extensible arrows over math expressions";
     stripPrefix = 0;
-    sha512.doc = "c50405beb7da2567436af793d226e9bb6a1523cf371650273e4ba7ee115f32b764628ba6d2301895548275d7a4238e01ca3fc4e5265af6e127ad2a0241fadf73";
-    sha512.source = "e5be3f367bf3f16863b829cc72515f23822cb57b1aa2646248c4b7dc0f8edb9e81c61abb134eba5c7b117e9f424397deb134ae9f3821a22cc89c8755d7c5cfd3";
+    sha512.doc = "c1e874704b67570b16ca6355ad52609e1002b9743cd3d477262700b4cf2fcbb062f2a06b128ccbab36be6c9820af313c0515a4e525323cf87005526a6fc5095c";
+    sha512.source = "b187a59c70a440103790b90c934cb9a7db83d2a11010cd6e6e7f1410841bfb0a90eafb84209c5200fb68d9af6d80f025aa03fb1e3ef69220f6d7be12a4143352";
     license = [ "lppl13c" ];
-    version = "1.5";
-    sha512.run = "3c447e2a069be5b3be0030c8b88c4aa5f4e91a640a2cb3df1a717b96ae182a59b3a776025c80129176af4ec1f38b740b31ef43929fe18f505928bf7e52f651b0";
+    version = "1.6";
+    sha512.run = "51ea80f304a468e1a3b0182d79e9b09be31551063bfb3bb752ccb362f45e42322c7974dd401d6945cba4f4ba49c454687183e74659e11e044670988c3de5f83a";
   };
   overlays = {
     revision = 57866;
@@ -39597,14 +40556,14 @@
     sha512.run = "4155d883b6c25bfd9ccc9d3182ab742a60c8ec68d51aac1acb5aa481e89511e03f1b8ad1e9f4c3a5f958845c5dd5f7e66a2499f6bda58cc9ecbb365c189e7a9f";
   };
   pagenote = {
-    revision = 79461;
+    revision = 81059;
     shortdesc = "Notes at end of document";
     stripPrefix = 0;
-    sha512.doc = "061f00162649caca02a78c78e13aa6da578146309440d03aea36b0e2083547b5ab73f32ce8ea17ca1bb236e63bb25405c840115c3a81f34aa4756fe38f999f39";
-    sha512.source = "eb8c95b04d82b3905e68bf836a338351c1c5bc80b8e22d426191f991c1d923f7ee1ed93f4a6bdae33a60135808c19e061db31224e818775c2590a2cc1cc996e6";
+    sha512.doc = "c3477e646d8037bc821a23e3841b170aee8c40b86d91a39ad2e5c2054d148171030cd52fd63f01c7065debc621d1d176df706a81f3f526b370997cad1f4d7154";
+    sha512.source = "9230746aec9a33a50298289ac5a89efabb07509bbf372031e36a625251450c952f126cc4b3f10e50097e9939a2302182eb3034b1a408e78f64e6e51f0d7e3a6d";
     license = [ "lppl13c" ];
-    version = "1.1a";
-    sha512.run = "8e0c1dc632bd036f24325d8b1bc22c33851e5fd680e03974f831c23cfd7a77e09a76e986df43d13c4e4a74252fd393aa635275a640ee43db6567975f9b525e7a";
+    version = "1.1b";
+    sha512.run = "5969fbadac2494899086eb8c6f661399d729064d8a71c2a33de4987d39a4ff48ae50683a5bf45d162375c0d88754f78cca6fc2e553b77fe4d3aec745b7b742f4";
   };
   pagerange = {
     revision = 79618;
@@ -39923,13 +40882,13 @@
     sha512.run = "174d2b90af07b5c0446092d20dbc7a5e216d9cb486eaae38f39a8e71a3bd52aa035620e4ddd0c97c872e8db8e5e33a9288ae6ff7156a8d1c03883fbba0c8bed8";
   };
   pascaltriangle = {
-    revision = 76924;
+    revision = 80767;
     shortdesc = "Draw beautiful Pascal (Yanghui) triangles";
     stripPrefix = 0;
-    sha512.doc = "09d1e1dd949b4e7e4e5298b25104fa6a9f6ef1aa4e468c8a059266e5fbadf9e84e4649b2c5ba60e4460ef2d37f345eeb250ba3dd3e9145ab1c33eccdbac3ff23";
+    sha512.doc = "1254686c523c38170a0c755f0a6b5cf94f8b76a7cf7f1c2cec0eb4b041c20bdca91ffed453738e0f05ea51bc500959edd8fd35f1cda31dbfa511141ae1c8e517";
     license = [ "lppl13c" ];
-    version = "1.0.1";
-    sha512.run = "da4bafcb89380f55e91b40518e2baf83060c7c4ef8e60b2463b2ac8ced0ba492c91f9c03a3ecf74bca57c465d193aafb990ee6a8f069d33aea8d86eb7259e356";
+    version = "1.0.2";
+    sha512.run = "451bfcb8e2b43d93e2266d49c1370bac2f0fe1808f345cdb24d20fc07b190c9970d1dab89ee6c233fd200cf997cbc699225e0dd617b1d9d6c0cda5355ccab6ab";
   };
   passivetex = {
     revision = 69742;
@@ -40124,13 +41083,13 @@
     sha512.run = "22bf69647c957f3235fe1be6d90cb75e66188722e3308f80724dcccd9766a470fad09d0b6510fdf7d7e012d595726b5053ca727ca813a2771cd601f8761c97e6";
   };
   pdfarticle = {
-    revision = 51127;
+    revision = 80725;
     shortdesc = "Class for pdf publications";
     stripPrefix = 0;
-    sha512.doc = "d77754cf21565337f6db1b984dd3812798833f61fa263e39f9a929b25391a3b31a55df97a7f0db4fd379e4bf3855c51b61a719c30187865f67d7d37444e17de3";
+    sha512.doc = "e55ac85ff2e05ac088920bd9122e4f112bd01780f8cb1311d1c5a13234469ea23de893c733234d0a041f2538c54009491fbc3ae8d2b9859e936c34b29d79c3c3";
     license = [ "mit" ];
-    version = "1.0";
-    sha512.run = "50cabf25f9da7b9adee489fd0a01fd9e5da2115d1dd09111507143a99a605cbc7e2de5a40a0e963b68942a601b7f0b753fdaf9cc1eadcdfb1261730fff5b4875";
+    version = "1.1";
+    sha512.run = "c45b6fb602971a20ec9d07dde8150806d95ad926cc0645646b8166edec13c3c503d1f969a0ca2dcfaeb17e6b3297260c4f8900a2f75be0101b7ffa17d436ee19";
   };
   pdfbook2 = {
     revision = 76924;
@@ -40498,14 +41457,14 @@
     "simpdftex"
   ];
   pdftexcmds = {
-    revision = 79461;
+    revision = 81091;
     shortdesc = "LuaTeX support for pdfTeX utility functions";
     stripPrefix = 0;
-    sha512.doc = "7005fa376b10ac4146ea1b42504e51abbf01845dcf4371b71bcc9a583558b27d6e0fc67a92eb8d6ba5704585b4866498fc43863070814d16ae7fc1fd4724de18";
-    sha512.source = "aec11ec0c7ea8922793ff121660a8bc412c673c57e355d4243979a826abb5d8131d4509bc338fdfc40fcebc7098bc364f91ad2b5b99411a8458c8542aaec6a8c";
+    sha512.doc = "bef54cbd22f8ad858064b648ebc22343d9c6a034c22964a61e0e2b3e2dc92b80db1cf2b70069c6e25d8d9d13652e34aa80e36c87baf15c75ccf6d9c9a4d24b30";
+    sha512.source = "95c00e98294a5d2fc8842322801daccc1fff5a36c58ae8bedc113f26bb75f39fdbfda4f83b1ffe889d150409efac629a109157d8243089ba48e95c870ecc5d1e";
     license = [ "lppl13c" ];
-    version = "0.33";
-    sha512.run = "d4179f248170d08fffd6d4d80479c00bfe3cf27c9c2101db02c13a4ff07255a37627861288d6634fdc3bd13dcc2a126f393f279b5aa0a0ebc64bc665874ced92";
+    version = "0.34";
+    sha512.run = "1adec4f5faedd0d6af9051dcdfa2bde4f608159de3a2c33974dea2eef612fd7e32a4dca090ebe3aaeeec40df0faf024c9b8e90882c158b156d727a993829f73c";
   };
   pdftoolbox = {
     revision = 74832;
@@ -40543,6 +41502,16 @@
     license = [ "gpl2Only" ];
     version = "1.01";
     sha512.run = "e50406cd680e1d5cfabcfd8000b743fde61dcff7e3c686b06f58fd1fd36e414d53140b5d244ef65931aeec67dbf458e5e2d43266f26ee9de301babbc0f88853d";
+  };
+  pdfua-letter = {
+    revision = 81564;
+    shortdesc = "Business letters as tagged PDF/UA-2 documents, with LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "273f3246a0ad64def4d32a43372eae9b0aae5efc2e8fbe462f034ea5c43a5fb92e03d1221adf43fe1941c82af6bf9bb27696e824855b6092c7fbf464b4be0bd4";
+    sha512.source = "7a23d637d761162827ed2d9e6dfec50efb8ead7e644a74e6fe0167e01f9509b72d45048e413b9aa96084175a2c0b25563f2d5af0e46d309745c30eb963def0c4";
+    license = [ "lppl13c" ];
+    version = "0.2.0";
+    sha512.run = "ba7fb469a6e31c7910d9619ac08fd7d92b702d69ea2437be81d4393628fcaa6a11c5f34e832da0c8c535cbec4c1976e0aa0a86a9e94ca5338f4015cee5400e64";
   };
   pdfwin = {
     revision = 68667;
@@ -40681,6 +41650,15 @@
     version = "0.9";
     sha512.run = "c2f37f258809f5359658f4a2d5bf72bb9b48084591fea5dc8314ad82a0f649c34e7393ade732eba6104ceffd7448931ca8d830965fc82af7ffd45b7bf16632a4";
   };
+  persian-calendar = {
+    revision = 81150;
+    shortdesc = "Jalali (Persian) calendar: date conversion, calendars, and a year planner";
+    stripPrefix = 0;
+    sha512.doc = "c741f83560b5b6e9ccb329e5d313bad5fe7e36243d3b6d32afa87e48aeecabc1650094f853785111c75b142e7092234bb1bd796198afb00c768c64c20eeae0b2";
+    license = [ "lppl13c" ];
+    version = "0.80";
+    sha512.run = "788778f395075b30359fc96a9fd3251b5ca5f03ab55412dd2804216c4bcbb548dbb7301f2eb3966e5dc81fbc7e2c43eea62269556d0c6c4da837aa165bf6933c";
+  };
   petiteannonce = {
     revision = 25915;
     shortdesc = "A class for small advertisements";
@@ -40759,13 +41737,16 @@
     sha512.run = "95093365a79d7f8a2df134decbac172a080711bcf8e8f77267ea4520ccc9aa398f5fbedaaa5500fa189b3873d8897350dc2c99f142b6bed1a6e7705293a3b8b7";
   };
   pgf-go = {
-    revision = 78101;
+    revision = 81325;
     shortdesc = "Diagramming and commenting on Go games";
     stripPrefix = 0;
-    sha512.doc = "25a4d2bd7fd27fa844bd17f5eaff118e661fb2783bed639aae58975ee757621e8f01affbf5537ef6e3c84bfdda246734e2d86d47c3955d9ed1d1302553036801";
-    license = [ "lppl13c" ];
-    version = "0.2025.03.10";
-    sha512.run = "e576104ce9cecaf545b969309797f06fec96f0b660a5532f927c78bbec6d4520c7f45547098a067a670ae72878c5e1301ed67ad44439480cf9d1575d301fa16d";
+    sha512.doc = "16d6a9972323035921fa4cd2c431ad1e3259896ec8184c75c054449c1ce6d09efb4fa8263ab991f3ddb99c7e7d188771b7d547ac456406f2df315dfbd74f0067";
+    license = [
+      "lppl13c"
+      "fdl13Only"
+    ];
+    version = "0.2026.11.27";
+    sha512.run = "01529bd3bc8bf7e285bccf139fc189ad43625404635bdfb4f79cf845e7147eaf96022ed112c02cf687c6edff2fb2de33ad56dd24063d58989ae88d2c7d4153ec";
   };
   pgf-interference = {
     revision = 76924;
@@ -40863,16 +41844,16 @@
     sha512.run = "225325bdeb9876ded603d7f98c3fbda10f2e77a82f99efdcf0e3c86fed2dfd3bd9bf9915b567d774010e53b30a7ea11759b7758eef206aaef79efad6551ee251";
   };
   pgfkeysearch = {
-    revision = 77050;
-    shortdesc = "Find keys in a given path 'recursively'";
+    revision = 81486;
+    shortdesc = "Find keys in a given path recursively";
     stripPrefix = 0;
-    sha512.doc = "e33a2e642de909a7cbdcd5ed9ff33af77ba35280ccc2b704575dbaaef2d06806a5e29c9d90b6526ec35193df7db86f32b1adff68276ba76b2a5d0b8fb9b65535";
+    sha512.doc = "77c93cf09047b6f80f0204e4770a5fee4bb940acdfb872916acc2589a7b3689d3b7ca1a7ca25d2fe923988f499df652fe842032ca2903eb45b17b58178c08093";
     license = [
       "lppl13c"
       "agpl3Only"
     ];
-    version = "1.5";
-    sha512.run = "5eddb0cd0e83ba33f3fbc32f3307789fd7b1da0880e93a9665eec85487cf5913f3c6b0966da2a971861576f9dcbcf8e7c0dab9dca7494dddec1a6ab54ed236af";
+    version = "1.5a";
+    sha512.run = "d66152e4418141c080fa4862a59d34522bbc5ddc4a42b96b775aca9a0cc2b55dd02a47f7fba1f79a61665d9a7d5a4d75bc5bd282aab9c399bafcb9c1fefb1aec";
   };
   pgfkeyx = {
     revision = 26093;
@@ -40926,21 +41907,21 @@
     sha512.run = "72001c958cdc1287232905ad49db68592fc607bffba126f90176a7253935d9b067b78ddcdb8f7a902d9fb9e4eeb5e05c263e36a790d7ca3bf228af9c6790a33f";
   };
   pgfornament = {
-    revision = 79618;
-    shortdesc = "Drawing of Vectorian ornaments with PGF/TikZ";
+    revision = 80689;
+    shortdesc = "Draw vector ornaments with PGF/TikZ";
     stripPrefix = 0;
-    sha512.doc = "37cf1cc0b94bd1273c57761722d651a56821ca0ab26ad012352a4a7d3fdad2f9b25beaff6c8df88b9110a4e72d97346c3de9d84fb905aef012d6eeeda7bb74be";
+    sha512.doc = "218abcb3cda4964e6fa96c098811db46ecad35537243bd0a8744765b6ccc2779d74388ecd07aa48378f838d6cc8960cc5d394b3be177519c315d48a6616652c5";
     license = [ "lppl13c" ];
-    version = "1.3";
-    sha512.run = "045ddc8b5a113d1b131c0d56b9dfc00646bde2c4f57822cc6ab3577e2df5aeb4b181c5e628d06a9a7466255d4c70eb6f2ff91939e57fd4aa19c974a766484456";
+    version = "1.4";
+    sha512.run = "d6c84af20cfb6355b5e4367e3cc796a092023569f32b50e87d7e28270330213d1703d1a1b57d4bd13c991d61b8ff2a2e53bd5a8cdd9f4b0ccac504e98523afdb";
   };
   pgfornament-han = {
-    revision = 72640;
+    revision = 81093;
     shortdesc = "pgfornament library for Chinese traditional motifs and patterns";
     stripPrefix = 0;
-    sha512.doc = "a357286792f5135cdf7428470518d3d33132b6e2ef229c953fba9ced864cbaa8b11cb21e8fb4a9e18fdb921e72cd7e99f367de2b5703d93f9d58d211f868a84c";
+    sha512.doc = "fc3d3e33b280bcfc260ebaeb26eb13af38dacba62480658b4ad221605c7b694a86c4e3b3d94a29a0d8f3e7794103b0192c2cb8e113bb16fdb99b5293a939d777";
     license = [ "lppl13c" ];
-    sha512.run = "5cd220d0d25f11dcbd50b0762a3f5e6f0c7e5f9455190e5fbf5e302522c978076f75b726d27530c3510cd996c4bf495bc9ec0ee1790c1bdcfd766ac5ba9741d1";
+    sha512.run = "0e1919c898381c57af03c462a1d57249ca3c97331d590511ae27a9a16bb1354bffe33b91fa4a57f0eb21e945f1d1cd965f31f845dae0fec681cbb295eb711212";
   };
   pgfplots = {
     revision = 80105;
@@ -40956,13 +41937,13 @@
     sha512.run = "efb6dd1c6979e69518f0cd0300f43c19af9a1f5105c6e343b7dedc919734b435706fc4f1f6777ba093f96419ea7a2bf08776377d8dc4043801de9a5c0a40db16";
   };
   pgfplots-autonode = {
-    revision = 80328;
+    revision = 81247;
     shortdesc = "Collision-aware automatic labels for PGFPlots curves";
     stripPrefix = 0;
-    sha512.doc = "e5c759e07929fbee7f440ad2d3aa52fd6ba753f6acf79800ddb8ef7e5151d718111b9dbbc82f938cc4d7c49b882b91cd9a39ebff1899cd9c3b9325794fb1ce4e";
+    sha512.doc = "a6cb6c1f3a28e8df837697bb47e93d2aa6c3b540e4c444982ccbfe4c17210184ec9c35fcf21e5df2f5fc40cb27fc60d17ccc37f2c88c0fffc74b8534c9fdbde0";
     license = [ "lppl13c" ];
     version = "1.0.0";
-    sha512.run = "8cf3519adde614bd18f9c2e1086a1ad39f7d8014ed87dc8fd0396c25547a45b2b57b7408f1775e833ba500d407c666e6e2e74b56586245092c0351e563d21083";
+    sha512.run = "5a2e71b59eb65709823044253e6dddde285a16daece66e2351d8d8e38ae49c3f0589901f7ce1f0e229329c355d45da837cd4cfce064443990ac908014099c688";
   };
   pgfplotsthemebeamer = {
     revision = 71954;
@@ -41275,15 +42256,24 @@
     version = "0.2A";
     sha512.run = "978e4409ca60e6c203109d0c9a1cdb9a167bd5e55f08e3627f5a9d883ce1608bbbf75575a6dc70f879b0728344c4cb12cce4986532dabdc8662f8238a518bde8";
   };
+  physketch = {
+    revision = 81171;
+    shortdesc = "TikZ styles and pictures for physics drawings";
+    stripPrefix = 0;
+    sha512.doc = "1080c33ade3f8b17057baae645cc63e4e97c00a92f1b72fba02d9f674514aea6a0382cf04295e6407a2395f10f12dc3fdf9fa8208ba33214aa02fdb9d0caa52c";
+    license = [ "lppl13c" ];
+    version = "0.2";
+    sha512.run = "6b27c9ea1a017dc6f29cbb7e65b5afc0d053f05a8079a45c47eac426ffce9fbccbf7e68c3bb94d602765c646f1ea954da3cb07147766714a77e4f4915e9812f8";
+  };
   physunits = {
-    revision = 58728;
+    revision = 81377;
     shortdesc = "Macros for commonly used physical units";
     stripPrefix = 0;
-    sha512.doc = "e0a3fe337242d4da26153258f16dd8f71c2a704ed89fea8dc0f58b1fca7ecbf9fb168bc05adee988aca61883bf94272ec2f1ed841d99e47f0992b04f6c5bc371";
-    sha512.source = "59ebd20b6658b4f4082e56dbb2017b4f63fbf9d7a61dc6c5b91a1da1be4794b1e555f2c6e68cb19ee6bd4c0e860eab77905eadd7fd4f72ea83f4b251bc8fae14";
+    sha512.doc = "28619e48884ce7c3cc763ba220918b325179ca85b1d2b0f351ab4877c1eea2ec286ea67facca844af50b7961cf1f03dc3966f2ee295ac842935f0128493050b1";
+    sha512.source = "301d13883e1a369f32eb8fdaa0d1e6ad43d98ad9e85f28d451de63dc83471480aa6e6e69d2b421f6b6f3b88947cf4562d68e9baa389a1bd10b018f0f7181cb7a";
     license = [ "lppl13c" ];
-    version = "1.2.0";
-    sha512.run = "96f700e6dd103f768383a78645cb32e363b83c459a0c764a77d127bbf2aa7c143105752ef9910a2d9d6e659547931b01a2bb0683b41d8870c0fd850d7e01de3f";
+    version = "1.3.0";
+    sha512.run = "6720585dc6fc10e104f23ef5c8d26aee9e6be841100d8df7509490092fb0f3932aaeb7529f777f4c3bf786c484a2554b379b94fc880e8cad9c7285429f70b63e";
   };
   piano = {
     revision = 79662;
@@ -41365,12 +42355,12 @@
     sha512.run = "e4ef7bdc43280c4311a6e8abf2719815196fb0ed0a8450501061e0b3b0bb44cd60947d6d623ff753c5ad1384d98219df695865e6459eef02b2b96f00906d023a";
   };
   piff = {
-    revision = 79461;
+    revision = 80973;
     shortdesc = "Macro tools by Mike Piff";
     stripPrefix = 0;
-    sha512.doc = "69c820deff86a87394874121bcd4c138ba1650b0951d7da8fb6d44bced864b410ecfca09f9c2ab377f36b2a9f19b98bd53508aadc3998de00dbc936a1809a947";
+    sha512.doc = "855d885a087f533e7e0e172cf85f6ff29196be66d5e75f4059c011867880dab5c8d5b36e95bf9908e9f0c9a21e925f8417534a8ac987555f507263d49e3d8108";
     license = [ "publicDomain" ];
-    sha512.run = "b9645f203de5cef95ca437d91f01dcb577289ae6fd971d63c164120de280752dd19be0df1905055bc37a506b8910a4e11baf9a320df2e93ccf744be4f85d6637";
+    sha512.run = "6e1adb50a205e44cc51cc784745e28aae468ec1bbce006dcbfb23c0379a21f21fb3711574ae15293269bb8fcce84e6d0cbb1ddf737a567250bf2911feb8bb2d1";
   };
   pigpen = {
     revision = 77682;
@@ -41411,14 +42401,14 @@
     sha512.run = "dcc4280ef914ba66210ce471dc276042070b3246bc95ecb93b3d8af55393f49921a1d5e6851223299831344503dfc77fc2893f4cf1b78351dad40058979c20aa";
   };
   piton = {
-    revision = 80583;
+    revision = 81345;
     shortdesc = "Typeset computer listings with LPeg of LuaLaTeX";
     stripPrefix = 0;
-    sha512.doc = "eeecad38a803f3e497fff44d69f0c9ede57f9244631f11aa64da5f9e42aabcbf8cdb0cd197fba26a0a90683b02ebba2d3e36e49fd9035d483b4ec0d8486ec872";
-    sha512.source = "cd392fa3d8fa217ccf8d4f16c95b997c299ac722d96a2f55a713e50c55541311f67a65bf54dd2dfd1f9f0f21bf6110c884ca9aa3095cca2e3b101dd8437b8d00";
+    sha512.doc = "2ef3eb3cec362a899371a43a93e21f4232e54111f46f484096c17a05c87251411c59d40d231d9bab49db811ee6af94cb9194f8d86c4f3e07a4160fff41405f30";
+    sha512.source = "a26e809848fe09fcab9b5e7eca56d40e204018b1ce1e81df88aa86d9c563762458de3db14bec82dd10b5b020c889705fdb56cbf97efa4d4f445247910480c6a6";
     license = [ "lppl13c" ];
-    version = "4.14c";
-    sha512.run = "f6e3b85564ff2428b5dd92db86bd5109ded16124d75160082efdc538449329a9d8543b832b4b812a4cb61a09c996b13839d4cfc880f8c2cea012c6baa7b5c87f";
+    version = "4.14d";
+    sha512.run = "b8084407ecd5faf97858960da98e5b0461d7c3016667daf7adedf328d758124426fdd60ade051be46a22edc2fac004fbd48ee62da1dd4691d08bb35358f6d285";
   };
   pittetd = {
     revision = 79618;
@@ -41472,16 +42462,16 @@
     "pkfix"
   ];
   pkginfograb = {
-    revision = 77338;
+    revision = 81460;
     shortdesc = "Collect LaTeX package information in a regular way";
     stripPrefix = 0;
-    sha512.doc = "585be913ed25d0030e7b56dbcc5d66cf85d4602a0a7f1aa16ab576fc8a19d5ffa7cb27adbee4ff6a7667653b9b9b90f87abd59d5696a868d1883079920e4eacf";
+    sha512.doc = "2d0eb62abf3dffe119296184fe69413c5447df44e955889041bd0c0aef28699d7da2608549cd8b10a42a711fd1e477659688b6f90812f8065f6fcc829aba5aa0";
     license = [
       "lppl13c"
       "agpl3Only"
     ];
-    version = "1.2a";
-    sha512.run = "49be023855eecd42eb5a4ecc4a42fb8d59cf4c34e5ba54fe87b5aa25b7a540af7a6c43ce70b56b4cd77b470ea786fc23e74039cb0b8bf687c59dd1820b6ef18b";
+    version = "1.3";
+    sha512.run = "7a1c9319072531b5b70fc8bf292cf51437333cd4e541af262fa861811401bec65658cd3fce37bf0ff601204adf155e657e4c0fab94cb43dc331c56796599da55";
   };
   pkgloader = {
     revision = 76924;
@@ -41628,13 +42618,13 @@
     sha512.run = "7e1724b32035ee32325c491bce57ead23f40ad7377b4c1d5572499fef920b874bd57298e654429203cbea726b8d645a0899807547db80825be163538c1d91537";
   };
   plantuml = {
-    revision = 79512;
-    shortdesc = "Support for rendering UML diagrams using PlantUML";
+    revision = 80945;
+    shortdesc = "Embed PlantUML diagrams in LaTeX documents";
     stripPrefix = 0;
-    sha512.doc = "2b21ca76086379a68f4ec8dd307ac6d8625717ddbd033f106e41b13d3824dfde58df9f0fe71dbcd031ba145e29fb2ee4a28b75cc1903a8b62fb149170152085e";
+    sha512.doc = "7f410d500ad22b7fa049ae1bfaa0da7ee046947b2c87f73bc674707f160fdabfa94a31ede32932aab111e19bc7778dee6a3c56c0b6ea346c0785903cf38f71b1";
     license = [ "lppl13c" ];
-    version = "0.7.0";
-    sha512.run = "81cc5e3936c13bfa0247fa5a01d424641ce7f54a2c57b224cceee2d59be89d6809bed72a5c4f9fa8bd337b93481e7afa10c22fa0f85a8e6230671ae5d4cf4647";
+    version = "0.8.1";
+    sha512.run = "595cbe1b70bdca59ff25c162584ffb8656dc583758b58312277994f4546bc4b019b3c5dc20768def10a578706403a14c5eb8af9e2effa32ba53c80ffbc1ef778";
   };
   plari = {
     revision = 15878;
@@ -41939,6 +42929,15 @@
     version = "1.0";
     sha512.run = "73a3d8b381c585dddb8b40f0243987539c3101cb38f1d220985ac30a0c481bcc746e5f03932c1212896f3df788494212810f77e34fdc784476c28e655fa2b0f5";
   };
+  podium = {
+    revision = 81524;
+    shortdesc = "Speaker notes hidden inside the PDF";
+    stripPrefix = 0;
+    sha512.doc = "eeeca16099083ae59c4c9c4f36040cf389a5ba8310f69d3e6a853592bb3ca9dcabe925b2f0d6e8c5754ecbb1a65185e43682fc168a67a96e98fcefecdd1724f1";
+    license = [ "mit" ];
+    version = "1.0";
+    sha512.run = "68b9774ebf8bd12e6b7e6025cc69f6cb81931313292004a8b77125c4ac15417053564947a9645a55996b4665bc2255807ffc0cf9097f059eb7a6840662e9225e";
+  };
   poemscol = {
     revision = 56082;
     shortdesc = "Typesetting Critical Editions of Poetry";
@@ -41950,14 +42949,14 @@
     sha512.run = "e9bba80cd6fcd7b1e7b0e46fe594b3e25986dac5fe39d329ed4b8e15bc6b542e033a392abcad4e0c67d5401066703a1a89658ebc612d2adcf846de81b34fb78f";
   };
   poetry = {
-    revision = 77682;
+    revision = 81459;
     shortdesc = "Facilities for typesetting poetry and poetical structure";
     stripPrefix = 0;
-    sha512.doc = "b89abcb1d2fadb4ee2eb14c7b0ec469a610bbcd8868c1162b964456d00d7aaab3118f91a3bd5da4c6c8ffda707e0edf24d158d075b42c929109b4a2f15f19f05";
-    sha512.source = "cbab09fb56098ce28dae89468345c12dc3455a76d95dfab8725400382404cd54454e252a6893a2306ea3db75898d4f70ef766043f43b08d37364ae4c53f617f5";
+    sha512.doc = "6a5918d47e59a9d29d30b304b71997451a06253b8849c57ad465d39bfa8282b7a4cf9aaa87233c9160aa8a1af139544414d83d2d84af9bb875e7d47d3dc9fc3a";
+    sha512.source = "f6bdd358374209edbdf5f45a319e21ff41847ff04319c1662db3d21278b721c25eb51d3cd48ae838f0c185b249ff3cc40541284c10c2620d6ac159dd9ac06745";
     license = [ "lppl13c" ];
-    version = "2.2";
-    sha512.run = "eb9fb0ce2891008b639530bdc906b37ba7090f9a4b73d911a308e353882f992da6ff27af124d191283d75d5371adbf749d7813703f4962ae4141b7830f998fb4";
+    version = "2.3";
+    sha512.run = "4d71e5c95640b767c1131065d04731def61a1874dcca4209a3c41512944f9de06eee22867a3e06dab9f9671bae5986df8a5a847c86c321efc694b0a661c71f49";
   };
   poetrytex = {
     revision = 76924;
@@ -41984,13 +42983,13 @@
     sha512.run = "2b2a09b9f24a5a3eea20a22370158740b264daa6f36796c90d7f9335b5b9ca1004f684a3c69699a46c33710af6723c4592d287328ce51a404b0a237b449c5924";
   };
   polexpr = {
-    revision = 77682;
+    revision = 80986;
     shortdesc = "A parser for polynomial expressions";
     stripPrefix = 0;
-    sha512.doc = "b45aee86b800a5e06aaca4f29232020685c76a9d2ac1b04da980e35e9cbc6c8e27e17f2f98eee7de7a0db42d8f91642bb5a5d79330fcb486378ab54fb14d34a8";
+    sha512.doc = "423f247aaadb31409d424a79d98fed7aabf9b0049668c8eec4d91221681861aae4de99314e794399f83b82166f4b5299bb3d14e7e0674210e443f960c15e6fef";
     license = [ "lppl13c" ];
-    version = "0.8.7a";
-    sha512.run = "d2dedeebc0e00d204e5478b39758cb13f6802ae897f7fe5abd9809e688109cf486a787c796924d1d18c3a7a7bc625080b15266690b3945dbfcff58a977d733af";
+    version = "0.8.8";
+    sha512.run = "1b21d9f87bb6f495aa6d65894393860ec45e5a866999a82710eee70a9904e710ec17ab5bec0392de5a932cd2f8a232a76c47cb895195fd72b62147828bd0478b";
   };
   polski = {
     revision = 78101;
@@ -42088,23 +43087,13 @@
     sha512.run = "e3f4ad91505b6738ac9b6a893cc4a9c2d8f490305c66f718a1df22c78db60a281f137d302f36c4f87669a012f46ad5c0cbe7d522a36afaa05955aaebbf54f329";
   };
   poormanlog = {
-    revision = 77682;
+    revision = 80985;
     shortdesc = "Logarithms and powers with (almost) 9 digits";
     stripPrefix = 0;
-    sha512.doc = "d6fbcbaf32c4027e957a4c7d62ee765314ef33f4d0e98cea693d3fe8582a67d0c4c362fbd46337bc426f93b08ab45b67e7180f6b34ef4f1d3c1e913d08760547";
+    sha512.doc = "b1a23834b6cf0a85ef0bd26b02b6877b69bf26a75933aa6fe0bd0ddbac465caed1d5fd00eb65720683e9c22976f791255fb907c850a3fcbc885a94f7e7a2e79a";
     license = [ "lppl13c" ];
-    version = "0.07";
-    sha512.run = "5fc43f048bf0f598a2596662085eefa01b7f33a95fb6b9ae0f780a7bfafeb02c27bfccb18281fbc9484ab6eb470aeac7e1847e5144608bae0bce101e02bf692a";
-  };
-  postage = {
-    revision = 55920;
-    shortdesc = "Stamp letters with >>Deutsche Post<<'s service >>Internetmarke<<";
-    stripPrefix = 0;
-    sha512.doc = "5f0d2dc0a4986509862b17af55f590f110b3dbdc697ed4cc704d31215945e224a0029087e04cc8602b059455447fa9214bede0aa63509958972c9dbe2cc4a0e9";
-    sha512.source = "68d0ae1488f2288b7b5ae3aba79ca877ce6f97e1134e61859a81c77bbed47c9b79d3eae07a6ce0bb5fb3645078fc67d2c6cd4a5baaad1460e09b4b34d3d597a4";
-    license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "1b7ebc9b82ae1dc0a642892b6d74ef94ff0810ff3dda1628f741244dd17dc8d5013b42e2369c1dd6c27e65b965a1482814c62eaef582cd3bcb4c945fe0aa76da";
+    version = "0.08final";
+    sha512.run = "ce847687e2d2ad7320d5b6ac90d50a544a7732f7b81d787cebc7f1c3e6308b2950e23c6977e57b42f1e1d59c349012c822536a9d1ed561fd31cf2fbedfda01a6";
   };
   postcards = {
     revision = 75878;
@@ -42196,7 +43185,7 @@
     sha512.run = "c5ff159021b8e3c0fca5c1376052b5a879c6c8db4a577929598123178e97f16b478f5aa7b338b94afb93021ba5bc9377bba4584ac2417fb8ffe8f00800e564a5";
   };
   ppt-slides = {
-    revision = 80631;
+    revision = 81554;
     shortdesc = "Good-looking slide decks a la PowerPoint (PPT)";
     stripPrefix = 0;
     deps = [
@@ -42222,11 +43211,11 @@
       "varwidth"
       "xcolor"
     ];
-    sha512.doc = "0bf59acf3ca84369589a48251f4bcff89d05377d53d86067b9a6528d76e60b8bdc4d284e0e2942fa4ac6e023eb034e0e37441a0269b59df39bfde0454109c24f";
-    sha512.source = "f2e52e7122c333237dcee2607f7d46fee3f4e5424f1ecccffb75b6f839a29a19cb51e48e7cf00c3899a8b68e6ef2691958063f5153188d5d1807189edf437867";
+    sha512.doc = "e2671911ad678913e932e500cc852ea3bba268fc38904ca805db798691409ba2899f0ee798772ddbb24c21402383330d847843e2df215c4fa2aeb06941fb8c9d";
+    sha512.source = "6f6381131b2a548cebebe94a3403de5a4a8c8b7b3d4f50a769e2b55f3a573a93729b2d9f73b7d29b5b67a83b2cb1eeb9ffeef95a303a5936e173db784a393f69";
     license = [ "mit" ];
-    version = "0.8.2";
-    sha512.run = "55230ea5e9dfc1af6e1037f94474734d990f729fcb3aa0cb863245f3bf7c087f3d39f3de83d60f4a9ef714bbe9e7b8c87de0923ab4da92cb2a298f6ae9d29ce7";
+    version = "0.8.4";
+    sha512.run = "2bbb0e9c7ab0b5d8fd8a192a5a00aff3fcdade9ad805055842a8db0c10861cdb38e79974bf5e61fcd730bd0d70e96c357e2bf971a5732fdd0d6de1ffff256421";
   };
   pracjourn = {
     revision = 79618;
@@ -42369,23 +43358,23 @@
     sha512.run = "6878442596872236d4d5aebbcc3040decbcff87384ae1a30dcce718f0abe73d047db0f1942a29d55ac06dd262a57015243a86f8278f999e990e5fca9c4d0d08c";
   };
   printfilelist = {
-    revision = 79315;
+    revision = 80796;
     shortdesc = "Print a list of the files used by the current document";
     stripPrefix = 0;
-    sha512.doc = "000146fb3ea90a928b1927854684d9beb59d20ddf0bebbd7faae9144486e1f3653efb65c12e5e68d8329ec8c0efd2a3cb6036d260c455b871e1d25dec35e09eb";
-    sha512.source = "117fa72dfa66a36bb6f735465d7d89492e0f9004f2cdd8209db65f4355f263228432568947ac8260972a48c968c5362ef496fe0e9ee019c942178d88db8777ac";
+    sha512.doc = "8c309863afcd1f656ff99944f78487c06f6d7b83106aef5abec834bce996d4131b11a386a3bd98e91da89e92ffefd3ce4ea3a30f5221995b59eb85e55eaf494f";
+    sha512.source = "9d8807c481da6517587e30652f7934d2870f2559cc996a48a4937344e8df1d836f10625ccfa01b773452f7034ec80616127e6f4c0bea1b585344b57074edd785";
     license = [ "lppl13c" ];
-    version = "1.1.0";
-    sha512.run = "70d0534b0f1eb53fe319708829697ec54bdac7d11343f48749308203ee45dfd53c3e00a71d75e0c4002253bf185c514d3dd812e7b51ccf6c5925ea172c2a0608";
+    version = "1.1.1";
+    sha512.run = "25ec3f7216aaba678cd567d0070d0946831e1a08bf8287f256079def0e0a07999c1e77bd6d17908bb62012dce09fe70fc79d6e103f4d293c8f33ce1ebee9b782";
   };
   printlen = {
-    revision = 79461;
+    revision = 81101;
     shortdesc = "Print lengths using specified units";
     stripPrefix = 0;
-    sha512.doc = "c7c309eda70bca70abf31eec05e35b9cf164f8e1bdbd8d54447f80881eb74ed81f89e96b8600de0e91cb31bd12edda380c0d677e789112c94209dc0c89841de5";
+    sha512.doc = "86a973028e0959b8effc76f1b571ddf6a6a0ffa1d989fc9de4abe8163819a8b9b6dd4add47fac81425f543bcfd727f1b6b996fb2c165a7bf126e8ae4f2e933d3";
     license = [ "lppl13c" ];
-    version = "1.1a";
-    sha512.run = "ed180a4c3ae663b9ae1c402400d14e0f6a101bf97071ba7f20944a934c1bb588e824256ce2e7bbaaf9844dfc6e0781e681519980b80cc7bf6464c76a0c9d7acc";
+    version = "1.1b";
+    sha512.run = "c181881cc098bfb3f087ba6ecada4c4f90ae606277ad6c7cebf6025437616ffc0402a3f7dd33a286fc21eb3d93f051f8a3c7b0e72e5f60c6d012c5e173b52caf";
   };
   prisma-flow-diagram = {
     revision = 74874;
@@ -42456,13 +43445,13 @@
     sha512.run = "627ffabfac250ad6d29b4658dbb0633adb482a7e6debcfc15c908f9cf09e108cfddc1420ff0b1df701f3d4496b44c9cff7af0e332dd54e395e00f406f7fa020f";
   };
   profcollege = {
-    revision = 79384;
+    revision = 80930;
     shortdesc = "A LaTeX package for French maths teachers in college";
     stripPrefix = 0;
-    sha512.doc = "20ee48afcd1bde302dd5e4b0e3ff960d0aa56c4ba807287e6d910673a99fe58e8276d7a0b248bb35222238f6e342e37ff10abf142b5bd4c6023bd80bc41b7020";
+    sha512.doc = "43eb2b19e26987ffc7dfd451f5bbeb41807ab98cc84381873de663c28b22c95325e6b48086128f74ebfa87dc8a499fe9244ce91b9f7b8ea7af827f330e3ac0ec";
     license = [ "lppl13c" ];
-    version = "1.00-d";
-    sha512.run = "80dbc9b2d0face36a0cb1db5966a2c002391e4546ebf7f14506f52f1cf686f2c719edaa79bddce0fe3fa0ff3d661c9765bf75d1ffea5eb95c3d1783712827bff";
+    version = "1.00-g";
+    sha512.run = "51a8e4fe8b12d0895c4c7201d7ca5cdbf472c0820e5f3715d533e890711ffcb96b92efaa90ba58d815a554860749f7ed70b5abbbc800d67a5eb09f5b56b6201b";
   };
   proflabo = {
     revision = 63147;
@@ -42474,18 +43463,18 @@
     sha512.run = "7270b65b821c303e84eec760126ad421dd65fbb5ff81309142690f8820c4865c3b1ff39b22b2cf700a10920b973e18085a1e73ea3f6c9d90da984d48a19bbca7";
   };
   proflycee = {
-    revision = 80524;
+    revision = 81544;
     shortdesc = "A LaTeX package for French maths teachers in high school";
     stripPrefix = 0;
-    sha512.doc = "f6880cc035ca3623d32d33bdd9bfd3a6bd92120d77c1b9b505a98841d7626ece230c7ad59d61803df526f2033516125583044cbc33c97825878a76608be14584";
+    sha512.doc = "a2e0a1dda030478d7ab63299b48763eac3cbfb16002c4dee6c22b81ae72f3e25289051a696a416f3487468770fb6e4d5a379a19cda0c00245e20b70163b66752";
     license = [
       "lppl13c"
       "cc0"
       "mit"
       "cc-by-sa-30"
     ];
-    version = "4.02b";
-    sha512.run = "a4a2625e49b6e81ef1790035678c0fa84e64902fc4d18920e1c3dc09935e9a2a80f4708f98b4b06d9affccd8cef14352255664568cf256724207719335ed9145";
+    version = "4.02d";
+    sha512.run = "e3d23737a931d34d15be22668772ce98e2758b3c69f3d7c009db7c878c1dbdca6a88100bd49aa659687aed2dcd5cc2a5a70b3b38d1da2d7aa334b64ace50af67";
   };
   profmaquette = {
     revision = 77282;
@@ -42513,6 +43502,18 @@
     license = [ "gpl3Only" ];
     version = "3.3.14";
     sha512.run = "7cf3757847c79a8d1d3c3ec19a12d398dcf889bd76b7cd133553765cf76aa35d803aa6803772b06ce22427c8cb5537a11089119644ac7cda739ecfd279e35644";
+  };
+  programmes-cpge = {
+    revision = 80729;
+    shortdesc = "Official French CPGE physics syllabi as LaTeX data";
+    stripPrefix = 0;
+    sha512.doc = "1dd5636cb3ccc87d32a9352b3f8e76b2e2ca277a9d722365f094a97b6cb3647737db59f6c96be4b102565501ed52c216d0cf85bc950719f552d4e519145c6835";
+    license = [
+      "lppl13c"
+      "free"
+    ];
+    version = "0.2";
+    sha512.run = "70f863df3feab9358e4ad3e5fa89f0613e71524048bd71b7d04b8aadce8cf5b4c558b45c6f4ff97fda5dd4be01078f6ae971043f5fe692ec799149faf68fdb11";
   };
   progress = {
     revision = 79618;
@@ -42572,14 +43573,14 @@
     sha512.run = "395b0f76d31080409692db13d53c9f90e35d456e6f6f5d18ff0072dc546b95a2f9562ac3aaafb8ddf00841e07b83b1a74a6c16e7be9db0b98666e21bd361c072";
   };
   proofgraph = {
-    revision = 80523;
+    revision = 80912;
     shortdesc = "Dependency graphs of the results of mathematical articles";
     stripPrefix = 0;
-    sha512.doc = "34a720ab460cd86828d88d53ca6c6514ae0cf8866f4b332317c609077082457fb990ba698d94f40718820cb0fea44b0b07653a16ba774fbb9677bc59ced07ef9";
-    sha512.source = "6c149921c6c1c6fb2e67c7cf91a0c0e023a030f95f90ba832b14af0d9578c121ad5dfd6dd88e512b819a834f8e732f6e93db62f1a85d48752b612374977b97f0";
+    sha512.doc = "253b8a89a916207835809584a2e90af7eb80cae4b0413854b114ce0082020737ecf70b6dab987f09d132f8db4d26f5699a680a3b16fe3caf67acb7d1a7eb46d2";
+    sha512.source = "32849136e55979ea7071ef11e1fbeff860ded5101e004d090c22eace64ef309e08647c4c16b4d066fa8a05d2e58ce41cda7204e0675406a1095c7a5dfb737135";
     license = [ "lppl13c" ];
-    version = "1.2.0";
-    sha512.run = "3eb88ca9b459d8200cefb0fffd05e351200b58daf30503004ddb60981a5453c4c8e589164af3e7ec5fc122e643a1e03ffe58fa81b406ebf155cd7447b898666a";
+    version = "1.2.1";
+    sha512.run = "6bca21cc325384082890718bf3bb7daf385723e8361024c4a9f3347a2b48f735afa9bc995a260ac3599e6d53375aca45b4d5adb739dab93e1c4afc0aa3352baf";
   };
   proofread = {
     revision = 61719;
@@ -42674,13 +43675,13 @@
     sha512.run = "18b9546576957553b477a1c5a90e6780770f18d6aced92b17017c44770b6bfa9c3cf928500a9e56c6c67f45d375bc12ad8ebc97eb1589f3cf7b5b3ed2f7b55c6";
   };
   ps2eps = {
-    revision = 80452;
+    revision = 81014;
     shortdesc = "Produce Encapsulated PostScript from PostScript";
-    sha512.doc = "c518ff72334f5e7f887fd140084c1e49960a8fb3f07ab7f8a615ac6096f7c688bf8e4ef06d9b5c37e9c9665fdbf9661e166679a19786d3c64bf176c9e5b4471a";
+    sha512.doc = "a946b5556af2c50ff61cc14021a17abb3041d18d44e4abaf10e386232f7fba753389c60d9beefefe120b7e5b57884e3c4e2ace2b23f0e07cc63954e833c4458c";
     hasManpages = true;
     license = [ "gpl1Only" ];
-    version = "1.70";
-    sha512.run = "e2efd8bf579eb9d2229c144f6a0f48f0fbdf98f368de77254877b960c8d787ec0966bed9469d1d4a2a87fcbddd34c1d7ab173f7d4ca84c16e69b040e9f92a3a8";
+    version = "1.72";
+    sha512.run = "05f9cd4fe248fa50e207ed52fa91039fd6c1e7b1c591078c1dbe8b8da12a3246e86f06c010db48a7e9fd20faf599f889446f206b7a44279af141fe0805af4e99";
   };
   ps2eps.binfiles = [
     "bbox"
@@ -44217,6 +45218,18 @@
     version = "0.2";
     sha512.run = "c1fe34760e6f1c8e568bce2e439750d4cbff09bdec2659781c7fb7208ef29914e238703a8a1ea0ef4378b53aca41b935123e51d9816336670a99ddae61713c26";
   };
+  pxpgftate = {
+    revision = 80969;
+    shortdesc = "Support for PGF/TikZ in the vertical (tate) direction of (u)pLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "d661781a97a2b6e8335097539d5a70535e3864f7d461f0e87d2e84f9bc4f09410142e8c1f743816969e881687e2d134aff1e8e84e9daa191a5396eb89186ae89";
+    license = [
+      "lppl13c"
+      "gpl2Plus"
+    ];
+    version = "1.0";
+    sha512.run = "38da43ef8da14040767381ef88d5db79e6922391eeeaa7c098606342a1d907eadf647b5045b933d0512a65d81d8461ea73464a7dd36a48c0bf73727ac06feedb";
+  };
   pxpic = {
     revision = 77682;
     shortdesc = "Draw pixel pictures";
@@ -44631,13 +45644,13 @@
     sha512.run = "c721e86a4f7b33e8af8dba58a1e03b2f3ff8725de6c6dbd1aa4fc7da147b92fbd61aeeee0f2cde555b8fcba22566f08bbe80253bc0ee765dedd768b36508f22d";
   };
   quran = {
-    revision = 80406;
+    revision = 81230;
     shortdesc = "An easy way to typeset any part of The Holy Quran";
     stripPrefix = 0;
-    sha512.doc = "323fa498ef9c599a20aab2c82bc26d2605c6e7c3eeca77ec2b625f98b444d00038723c5f190c04bda0a9dc93612af32743314a470ab223895c5929ae59778c83";
+    sha512.doc = "3353e5d2e614c60d26327b4af0d8c5a26d8b276a36722db5c383a44f15ad6f01eb202d2c770894f3659c00a2d8c5b0f0b253fec18b66ac3871ec231650272d76";
     license = [ "lppl13c" ];
-    version = "2.5";
-    sha512.run = "3b72c116bbbbab1dc934cb44e31f02b0f5b897c49d5767a9efc9cb6814a1ad4bdc156949f3d1079b41ee95dda14357cbfb79dfad85a81570ab92de9c97f85c5e";
+    version = "2.8";
+    sha512.run = "5fbfaf9e0f0b29d2d600dfb1335a3f7a5c7d9225ca93d28c02d04f2a061cccaf87adc76d965b564a473108c42c750a8d485ca43680af468f999d6be316e94819";
   };
   quran-bn = {
     revision = 74830;
@@ -45047,13 +46060,13 @@
     sha512.run = "a3cf2f2dcea4641d19f96cee5631f3c218770f33eb4ffb9560f2c33e1e7911911039680c89aae98807f9509f2fdaa6c76ff8d2e240b1c7e99b99284b5628191c";
   };
   refenums = {
-    revision = 44131;
+    revision = 80728;
     shortdesc = "Define named items and provide back-references with that name";
     stripPrefix = 0;
-    sha512.doc = "3511419e6507d2c5a7b48679e9220e63643b38f803e8a5d7046a55ea6b6f4827fdfabb74336fe61ba35628868a7f042ad472567e73351d13ab9568c508468a97";
+    sha512.doc = "ac8135db532aaf07f97b905b4a07e9d320965e8e147cbcb5d36fcead11787e6020eadf64ac86babf8249acd082c0fc8fdf0c7fb5eaf5564e570b466620b28a49";
     license = [ "lppl13c" ];
-    version = "1.1.2";
-    sha512.run = "7113ba67dcaf3ca2a070e42b4fa9660889bdf7803401cc0f8c3f9f62c59e467d9f637c526712bf9aa9fc7ac3df3c550a41f419de9cff375e24e68d102207e8af";
+    version = "2.1.0";
+    sha512.run = "6386cae2d102befe5289237a3262b5821a0f05e3e8abd07619b78148c284b4b46a1242f50029ec4c7bef2c2e7b3d27d4b0bc9c0d15440fd3f2f0d8ac1870032a";
   };
   reflectgraphics = {
     revision = 40612;
@@ -45405,6 +46418,15 @@
     version = "1.3";
     sha512.run = "85b9166bb4408d3b1091b033455650fdf53b24c2fce821c872420191390a1bfbf457326a1a85aab1bf0d6c15765275337764f87adcb393464f2533e2462f10c3";
   };
+  rhode-island-thesis = {
+    revision = 80854;
+    shortdesc = "University of Rhode Island thesis template";
+    stripPrefix = 0;
+    sha512.doc = "81f2fd801ce917ec7de1fe77d020a89f1e512e3087596ceda57c56259fc04727352aa4b05269a9750178696ee911306b7d24f9a01db832ab6e9a23551b3a3c9e";
+    license = [ "lppl13c" ];
+    version = "3.1";
+    sha512.run = "75cd4f995ee5ac159e9bb85fb8ac02a6bc8f220d18754307d35fd77df9000d6eca71137ece809cb9e24e0c8ebbeb50384847b748952f521b7a15bc47d84cc597";
+  };
   ribbonproofs = {
     revision = 31137;
     shortdesc = "Drawing ribbon proofs";
@@ -45488,13 +46510,13 @@
     sha512.run = "fa60eb073a9a47690935403a13da3570a4aa44e9ee13c12c5a4ff93a1f02509ab35b5f64a03a67be74190420d0b174fbb4b9a34070a646ea557f03a584fd354e";
   };
   robotkarol = {
-    revision = 80481;
+    revision = 80874;
     shortdesc = "Worlds and block programs of the German teaching environment Robot Karol";
     stripPrefix = 0;
-    sha512.doc = "540b4b343fec35c898f30a3ecea7fc785c78772c9efa94bf60fd590c29cd5f46726dc68cbd15cbb21f25350baa8169d821bf683188fc6e8624ed06103995ba55";
+    sha512.doc = "7bcb3780a32593a0916509e2efa81c431a4b1e38d1a4546ecbd444eff0ace53d1b9500674c57c34d5d3365282fc1b69ee461a11fadba074408ff9d576c2a6dcf";
     license = [ "lppl13c" ];
-    version = "3.10";
-    sha512.run = "3ec3383125adb1442f632b5ad5657942194866fa07f2ca29ccda97a92b28024710e1c872265113e1ad3b9d5e81c9a1ad708c9de5626fb583c47fb21db94ca127";
+    version = "4.0";
+    sha512.run = "5c0b250f3aa7130d776b95a399cd180bf408a84ed67bf50037759ce5b84025f0c16c50c0f7d1de8e88ccc8a8fd98ac17f90949c278fc57eecd9c589c835d02ca";
   };
   roboto = {
     revision = 77682;
@@ -45580,20 +46602,20 @@
     sha512.run = "7c8fbfcd5e9ec9e306e7ac836fb4c82db3bc42179bf77502b5299c17c4d3ad515b9397016d600011eb24c5d9f2eda23a485634c5aca3a765653cce32d7bf82c5";
   };
   romandeadf = {
-    revision = 79618;
+    revision = 81011;
     shortdesc = "Romande ADF fonts and LaTeX support";
     stripPrefix = 0;
     fontMaps = [
       "Map yrd.map"
     ];
-    sha512.doc = "44bb5f8eb9b9d976ec99bbe9c31166c024758f2c7d309f78ca1c64e3787676bad55c013631072193d152b57a96a750cc9a7e46e8b31d3125ac656ebf58a57a6a";
-    sha512.source = "61e3d2d76eb74de502dba16f5d27941d0e20233c7d4ceee2cee0b432dc710b559ec35ab5554fe53becede5cb4e24df02d2eda747f4d4dff950309cf5f3f79697";
+    sha512.doc = "a825243397a37771e295b930a108f013fbb1894ebf5b2cea5961d85f8b318cf87dd83746d21945796e9a6fad5206f2e57e35e93e4c8524d72ca2afb7a332dcb4";
+    sha512.source = "74e22f68e51eba1fb4c706a8af1ecfaf8c337df3b6aeac5b0a04ae877439a31766eeff95503ccb0bcd7475ee4be5f9bc16d4d97846080e2fb482a2581b9541b3";
     license = [
       "lppl13c"
       "gpl2Only"
     ];
     version = "2.1";
-    sha512.run = "40eb3ed70045973111b0d9fd27bd21622c5e0092b655b722c1e9fd76fb38bad0e8faeb0de4448578d64e1c05d1746f8ce59d73b85d045711e205bfd05d56cebc";
+    sha512.run = "505dd2b75477170596d92811a832bb911be2fb9919781fcf1349c859923e73d063b364ab6640236c064c49654a1bc4457a65ca7e1953bec2df4a118149b88718";
   };
   romanneg = {
     revision = 20087;
@@ -45604,14 +46626,14 @@
     sha512.run = "4195303ca32b46d722bb148ce4079bbea7cec08fc74a7b0cb6232dcce517b7b5a10753be22fbaab62ec11d894955e1368f3a6dc2a2474cf9b9450e035bb73c11";
   };
   romannum = {
-    revision = 79618;
+    revision = 81058;
     shortdesc = "Generate roman numerals instead of arabic digits";
     stripPrefix = 0;
-    sha512.doc = "6000b6197ff288c28beba7604a5005ba1e70f6666bcd2516f6c0f8642536966caab0669b72ad1e5afa11a985e9a8242050d25d19e9784795703f5e22b4d704e7";
-    sha512.source = "b827a4c22f007ebeac928ec35c3d0f8e9ff2c0ee8d5669c5f68b8b5de666b413681b9fc7a17776a6d0ba094fecfcf99645f330297482cc69c047242e0396037b";
+    sha512.doc = "a154dc49e8fdf2ef757bb921af5eff14e33eb62e621335b284af3f2c80bf63761299564aa9315afb836a2b9ab8f666cfbd438b92dcaf790b6e6dacd1bd21e9dc";
+    sha512.source = "b149d7d8b93ca00f70684c1d1875fbdb34312664a047f2eeb364c056f8927f6742b627b051bb8017b414743fa5c4c58b86158617ce174cd5d4ac11bf2f55ce90";
     license = [ "lppl13c" ];
-    version = "1.0b";
-    sha512.run = "7955e738372b20882571552c8d0ac2589ba220b8ac35365043f53675185f163d319fe64e90d6e4b6c884db1cfe0d70feaff5281c7e2a5a4b5743f997ab32d7c5";
+    version = "1.0c";
+    sha512.run = "fcd8a5bea34a2eddb79ab79631f28bfd96aae69b27aa779c143ba7c38fc3652c4146f0519a0e8d09cd0f578d76c972c124cced2680280104863867c50353ac25";
   };
   rorlink = {
     revision = 79618;
@@ -45635,6 +46657,18 @@
     license = [ "lppl13c" ];
     version = "2.1";
     sha512.run = "27e0e089a8d0fc647f841d0ae15dd03006dca57a6cf2e5240f589332daace549227789ace00af2326175dadd832546497f6f806597a84c209af99ebdcee9fa9c";
+  };
+  rosmaryn-esoteric = {
+    revision = 81528;
+    shortdesc = "Astrological and Yijing symbols for XeLaTeX and LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "8c59e2901c451b9487566ae28bf69f2bd81e6cd23ac67c32c739e540e07a4fca7124e5762895d0d6c7051e3c4d23bf706fedba9ae41465435f7a34c7e972daaf";
+    license = [
+      "lppl13c"
+      "ofl"
+    ];
+    version = "0.1.0";
+    sha512.run = "ab2c2cf24ddcd3a7c228ded3885a0ea04f25f0cf70d771e4206dcc2ffe99c25e6d662a29166cd028d096228040b00f10646d7198d3c3f10e079a390addb1394c";
   };
   rotfloat = {
     revision = 79618;
@@ -45684,13 +46718,13 @@
     sha512.run = "01cdc4c8443c50a91dd408c52122e8ae65257344176227a508cb082f92d61bc02756d47e27f75d7862d3c87c26add2003604956ad00b448f63b4f6417c520ba6";
   };
   rpgicons = {
-    revision = 80274;
+    revision = 81392;
     shortdesc = "Icons for tabletop role-playing games";
     stripPrefix = 0;
-    sha512.doc = "ead939863476d01bd6f894b84f19588fe50dfbac6e8c8269a476254c32422b58c063ed2e3913964b9c74b09305ab6a04c696695ee27d4dd2e0a2b47c74706cbf";
+    sha512.doc = "da89cd41f7103c790596ad87826ac16a1e8c5deadace2a29344b67de8275882786106baf7b8b45172b01d06e4be1f3c2b3df5aaec3508ae597fffed9478b0c5b";
     license = [ "lppl13c" ];
-    version = "2.9.1";
-    sha512.run = "e3ee1a96ed6c4038d3d32a1774d1cd2f8604bb318f5e1a79cbd3fec2e57f49761bd33c7ef47c35682d5f6ed5688865c524cc47a51fc1e298efe62a716010b1c9";
+    version = "3.0.0";
+    sha512.run = "3387c7b5ea6c996eb44486b417b04d33043e0835f3e54df62d6fc92f6c1b4f758ac3fa2d22dedff2582d4733e6be528510e4cc0d83ebf4f135de25c18d2f2a94";
   };
   rrgtrees = {
     revision = 79618;
@@ -45846,15 +46880,15 @@
     "runtexfile"
   ];
   runtexshebang = {
-    revision = 68882;
+    revision = 80724;
     shortdesc = "A Lua script running LaTeX document files with TeX-style shebang";
-    sha512.doc = "4f2754641930105b1bd70a0a116e724e019c1930ec49e27c3ae895c35b7840c54082285cb6241554915234c16a59dbcea9ee07c509d09d5315ff6f04e0137168";
+    sha512.doc = "1ddf55379b48bc658a38f18328fddd9fedcb270dc978de588f1e6883586d37188b36167bbf2b0fd3906ba9e38f59d3ff5d5a5de82d9bf25c292c2a57797dc1fe";
     scriptExts = [
       "lua"
     ];
-    license = [ "mit" ];
-    version = "0.5";
-    sha512.run = "8e681e06b29e235d76b21370614c22ba57cf69debff19869f3589ac5a1342f368621083a17b7a1ddc1ddee37478bdb9b81f4050bb9a2f7d28a7d753909238233";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "a2e19dc001ca3faefefe11e99920ab3e90b4661a46b7163abc05bf0356f1560b109da6b1dc84376a2f2b0ed861ca7a24ee997aa5e1108b9b46f835f3b9eb59c9";
   };
   runtexshebang.binfiles = [
     "runtexshebang"
@@ -45971,17 +47005,17 @@
     sha512.run = "ea9febb1bc6dcc35e0030d3add400810981a4d8d9a9e7525d47d5cdc86a929d4a87ecba3f53676399eb9704ddcb075bb3a3017d8bafea9a99546ea4783f00817";
   };
   sankey = {
-    revision = 73396;
+    revision = 81349;
     shortdesc = "Draw Sankey diagrams with TikZ";
     stripPrefix = 0;
-    sha512.doc = "6c5c982213139c3437909bbecccb9d95d62c7218da4c84284e834c873e16b9ce18bfb7b9117bf0f73b65367051d5ed484e8cb91f24213b1fa347e87e9becc787";
-    sha512.source = "34e4dd38fc0c0f3dfed141db5f5f95c4a67d765aec71719da88d164f09409fc452cf24e58cdb39a53daa6cb4ae4ccae8281b7a5e1a6a2fde9678e82232db6e6c";
+    sha512.doc = "5daad8a9c3b2641a6ad182ce8f67430d086605053cb03214249895fe3fbc16cc2da1699e7b7fb4d97911b6cbb9676857e303ee82c2b6641c78c13f5afeb759a8";
+    sha512.source = "edbedfa81fa1af7e986efcb64f9027247cfeca9cbc9452becd2c8815e8754137ef71ce4da9cc544b158e10c8a08f0236c6239c42114ac440d72411c7322ccb8d";
     license = [
       "lppl13c"
       "gpl1Only"
     ];
-    version = "3.0.2";
-    sha512.run = "2e57e0a83c4b4c328fa1bebbb50e9ebf624bf1f5383a0b87b05ee6ae5ffda025975498c518db61bf48f18c3649d89f799088d4c6142abc3690b90e401c8cf24b";
+    version = "3.1.0";
+    sha512.run = "b241a0285c0767dd222f03b05500311d3b2973ade742d94814e8c357502c0d43022917cd61656db033890e9f4b505592b1f89333bb72c90133762395ae813d09";
   };
   sanskrit = {
     revision = 79618;
@@ -46120,24 +47154,24 @@
     sha512.run = "ea5575d3b14b908c84df70caaa710c7d91093d1ada83cce3fce945396f715987b9fd724b5eee668729412fb47eb0b85a89474b25c0682e71dfddff8d67bac62a";
   };
   sblarticle = {
-    revision = 79743;
+    revision = 80966;
     shortdesc = "A LaTeX class for SBL style articles and papers";
     stripPrefix = 0;
-    sha512.doc = "ae87be8d55368c9c2a42e9f528d7def913d4145012642ced6508d6ec3198beae889baa3ae36253f5882371c9f88416062545313e4fc02eb163a19ed535acc174";
-    sha512.source = "fd09a7c0476ba5eb07b9a3308721585aac9c2d5bc80a02f2eafddc52db50436e83459f8ab9b09305d96f57f677e61e75efedb2fa32da89ad38c0916901ec0fa1";
+    sha512.doc = "87f654ff2c50657a2176caf30efd7ac03384b875a330571b4539fd09d4db57d9556a2d49a4e3c87fff07d0074a47b4e59c9060fa09b730600bfd0318025aea95";
+    sha512.source = "9a38680c851143f5f8027a560ed9185ea4456147ded1e63638bdf25d3404c838452a5b25cbbcc211d914f8f8effc5c92fc19c02920d35c5fc86e5129429e6252";
     license = [ "lppl13c" ];
-    version = "1.1";
-    sha512.run = "9b45c1828006ed6cd4ff46f765dd8a6feece060a56702c21a2a004435a52f9ab99ce2fd8f63103c2f309b9c3ac73b44a9c953717e1dc85c61c789513ccab0735";
+    version = "1.1a";
+    sha512.run = "e4f92ad91b14f0c89f0e3539437d4553b14d9c1709b4430bced35d973002a95916285d55c5e2f59e48d7f7044b64fcdd871597b77d438f00d698d860e1006ce4";
   };
   sblbook = {
-    revision = 79742;
+    revision = 80964;
     shortdesc = "A LaTeX class for SBL style print ready books";
     stripPrefix = 0;
-    sha512.doc = "005c85018ee22cbb7aa4ce821cec151404eb061ad977a218028f81809941e662d72a14d8fb04091ffb954d6c9f9fc407dc4a47c127ee2be083fc698d3c7defd5";
-    sha512.source = "57468660c56f0f4b6972398d8656a4d7e332bc012d0b0bb5abaa8919abcea1eb03e7acbeebc4e1dc9b9d95a23d087dabdb0fe6ee2822140e81d3b81fe91c2751";
+    sha512.doc = "b4fcf727c3fbe0da2b7983cc7ed04afcafca339a19752eab83e9dfa4799ac7177cbd73a1cf2ea388470647a3389ac43be4d91b964194f78ba1952a173a359157";
+    sha512.source = "f53914009fc2f9031d0bb301073cdf22cfdaf8717278dd84c36e28c41cdd30278cd74ad942f7bb3c6db21e07f428d34f67e7e92bd65cf0a9d22094b34134c889";
     license = [ "lppl13c" ];
-    version = "1.1";
-    sha512.run = "00856f817f57c4d1797e8f35f5cb42fa08d489ca6cad2b2f50cc7a48f3c134623606965acab113a7fb625b23e8c7b5e1d7973383f7ac88cd2ae7c72be7f1920d";
+    version = "1.1a";
+    sha512.run = "e45d4ba3ce5fff7347e3f69233fa21f48017ebffaebc993537c391a4d0d5b67894d280b9d4cc280f593a03e5cae27277dd052648066e8c1f8fd87beae49d4ed5";
   };
   sblfonts = {
     revision = 78916;
@@ -46160,14 +47194,14 @@
     sha512.run = "7e96d43976b6617f514e7ad2c4fb54013fde3173db5b02270b5fe44c3490c66b98e175170b8207984407d0f10a9e951871ff35929033c3d58285b05b8c6330f9";
   };
   sblreport = {
-    revision = 79741;
+    revision = 80963;
     shortdesc = "A LaTeX class for SBL style theses";
     stripPrefix = 0;
-    sha512.doc = "9d30efee028880b50e445494aeaec237cc87840cb583591d9f76450986d6c08b1ace602bb3a3a2b74270ae93d63dea8187841bf975204b8db5a0e12f4149547e";
-    sha512.source = "589a3007de06f09966460a3cbba77d79b965089cb1630dcffc0d834a09e1e27bfc3728b8cfc99a53114783df471fb831f3c5b5736094e153940dc4bbec0c7b23";
+    sha512.doc = "99e1a5506c98100de6efc004bd614672f02ef6dd835af11e92eea9ae03c09cc3be1c55046b3909461b2a28b46d28e28544fed2a106b144b260c6805213dd1b1e";
+    sha512.source = "a0ea116d6bbf4505073730420ccf392e4d667f80839f7b21cdebd90ae93bb1cfb8349f56b7a366465f6ae95bcb2978e1ee19b165cc934adfa6d83055accdb42a";
     license = [ "lppl13c" ];
-    version = "1.1";
-    sha512.run = "d9a9774c549bda5cefe42fb45468ea103bff667c00991694f5a464d740743473853cdd42154b2085b783d86a9579be6932716e4ac523e746b81762a7f21bfefe";
+    version = "1.1a";
+    sha512.run = "2a871c5b3853d4a8286e534a542672829f7488fa5bce8bb6baa686aaa941cdb9c4a700d0f401527092ac792662f258f226e1089a09ebedc5ef1d2cd575c232da";
   };
   scale = {
     revision = 15878;
@@ -46675,14 +47709,14 @@
     sha512.run = "39e5da38b2e5804859493d90a1bf5560bdeeca88c6aaf0a9db676f85af9581fb0ff538746d8ce12eb4fa4e9acff5c1b452efba1d8a10d8dcc5508ca263fd13e6";
   };
   scientific-thesis-cover = {
-    revision = 79352;
+    revision = 81205;
     shortdesc = "Provides cover page and affirmation at the end of a thesis";
     stripPrefix = 0;
-    sha512.doc = "7cb1bb3a06ee46fa8ab072b06d0dc3e32b0b76a02ea279325a6de74842695333827bc5c7528b43b40a7153aa2c5f4c366be5a834b8cc6db6045cddaa7eaaeb1e";
-    sha512.source = "4e13842e6e09bc25e9a41df8c3709dcf9d7781f9b8ce31361a7f77a7444c381edc1a7980b9c37a055d752807e4d5277de5367ce3c93a618f7d9f4e6c6c25e26a";
+    sha512.doc = "02e1a17389ae883c6aa6f7d2ff7438dc272d3eaa40c22c0299f17fec21a5e51dc9463ee57ee5e4cdb7f965de0ff77bd48cab3628e56f6c624464208164512300";
+    sha512.source = "722a463568d8b40bc60078182224f765ba1ea9f0177bfc9de46e1bc10fae505b228e439c8aa6e372a13cacf66cf0f108c5194e5dd5f055e9362f37481c29c739";
     license = [ "lppl13c" ];
-    version = "4.1.0";
-    sha512.run = "8320db320fc4f80e0461d222aa83ddc119a3feb74530f6d8011101b722c8693a26d4db5ddd275e2d1c1591c005e63fb87f58bafb47c6f24e2a87a6060d369b80";
+    version = "5.3.0";
+    sha512.run = "235cb5a39c01ad65abb87a16953c9ed96431effa3a44cd865395da5c3325787792f8d837848a2a6a7ad155f426347dd9fe98fba44d4e83a465a7961ed416d3c7";
   };
   scikgtex = {
     revision = 66764;
@@ -46713,14 +47747,14 @@
     sha512.run = "77f8909b870fbaa4f1a0414f75f08ac602051d26c0c935be8661be8820a0b77734b614b9f5c8333b1f1fd12f57a6ee3c4c403f151bc60300e454673a2a4235c2";
   };
   scontents = {
-    revision = 79225;
+    revision = 81265;
     shortdesc = "Stores LaTeX contents in memory or files";
     stripPrefix = 0;
-    sha512.doc = "e67c873680aad4aaeee005e75dfb01ca71dd9b483f2b16a54b6534400869d7123f7302657a7594428ab1c5b40a1aa6f0ead652bd2449e24c8744e4278437cab4";
-    sha512.source = "52cad98757c63eb1a980189ef88bb6918cf64f9feeb4fe6999f48a95dc45e814fa2dc70f6f3a21f8b890c7fd1367a0925d34ed55afdb23cd331af01f16ec3ded";
+    sha512.doc = "eb8f3fdab5c1fb761816e572796b30cddc839d47afa39fd66bc1800045e6a0fe9a3cebf45b4ff08314e0b712e5787916bd842e9ccb7792bfcc389fa5306c0241";
+    sha512.source = "43dfabf1aec9af6cee5312f3af6586e31ac368f4297a502198e35274e53b0ffc2971f653b80373d9ba2206846a50de56bd90b8c570dbe1b130e94e2ed88cdcd2";
     license = [ "lppl13c" ];
-    version = "2.7";
-    sha512.run = "8511d8c83c4ab17c4017b9fa906a603b4e92347323e4f97a9dc1ca5802de813a155bc801eacbb01178ee28f465163edd33868f3c51042309b04b79d3c7570305";
+    version = "2.9";
+    sha512.run = "6cafe6b89506b602bd848229e719967b1c7704b7f5cad300a517e9d4ab0b9d7437d735aaf11d24b8ef2496fe86f1b1347fe8cce87a2072eaf96d1519b35fac41";
   };
   scrabble = {
     revision = 77114;
@@ -46768,6 +47802,16 @@
     version = "1.1";
     sha512.run = "793c4e96cedd97ca37b7906b6a9e78bb06f39572ddfb57d8e4b54dd9b2846b31bbdd835fe1a93517d1430448571a30d26fa8ad7cad0aa3fab6ca526bacb605b6";
   };
+  scrdate = {
+    revision = 80695;
+    shortdesc = "Calendar date operations";
+    stripPrefix = 0;
+    sha512.doc = "1deb042deaf85768fb028199bd18f3b08c116b916f4171aa7ec54d0812e14bf3c168024fd924f13461add214db72869764e9461ab1d91264eb0449d9d1bf6552";
+    sha512.source = "a54784e87156299a70cc4117dfd56d8797328a09a970d3d9a1c6a4d922c04c89612a532701ab1b73217b9bba02bf810407781d9da61c230528d9781c91d03b6c";
+    license = [ "lppl13c" ];
+    version = "3.50";
+    sha512.run = "255c7abd6963c55d84a98d62108810bd7b38e148dc83f6a6eb6bfe3554cf33ee9a0477b4abe7ec1a7a5cc6c1f599e09a1ac1ed901b495aef3346f5402f3fefe7";
+  };
   screenplay = {
     revision = 27223;
     shortdesc = "A class file to typeset screenplays";
@@ -46807,14 +47851,14 @@
     sha512.run = "d469ecc8a5e067b2e25e7e50c2ac3b602971939325c85389151426cb97da86d63d5e971f093458808195196070872fcf7cfc63e316ebfa6bf5595930d065e41f";
   };
   scripture = {
-    revision = 80069;
+    revision = 80910;
     shortdesc = "A LaTeX style for typesetting Bible quotations";
     stripPrefix = 0;
-    sha512.doc = "f26e9fa40dbe0455c8610b42d58ce9e484c623875ff1757ee027b46b75b6df4d58375176e35c226aa104012544a5ac073f3550aee74881ffda4caceadbc2a17c";
-    sha512.source = "79eb6532a89300bee7185af09b2e46d7c4d371aaebdd3748be68b4689760c7312a34c154a26496b9c91777bb2a5977dc2b17b56661f715f37be2e202ffc2a2d8";
+    sha512.doc = "02a5fb6f314416b0bd8f8750cbb371ee217eae8768c80d9a096700b059cf74f903cbba4e4b73351d387103f7321533fd38033cde57a4a3bbc380ae2205778298";
+    sha512.source = "d388b67549c4e29574cce9174c2c4ab3b6d9d97a525b5e82a74ff87fa056058fb7d5e0597707d661a18c9fe629af54eb6ec39a4b624c2b334f9db61d55ae8dbd";
     license = [ "lppl13c" ];
-    version = "2.5";
-    sha512.run = "1302583a9e04ec9a627fdb1f884523b3b2ac771a72ecac698fa5a91d169ec315df0a8c47e15ef50b613816c789fe16e64c8bf60226aa97e46a26e0382e82fe9a";
+    version = "2.5a";
+    sha512.run = "4fe57ae1724560eb7d0caaf8f035e16d0ee1294c920b15d3dd41ee0f6b6a5872b5589a11643fe6525a78091e11bf590fa99ebd2f44d5ca211e82626b5e47ae3a";
   };
   scrjrnl = {
     revision = 74998;
@@ -46844,6 +47888,16 @@
     license = [ "lppl13c" ];
     version = "0.3a";
     sha512.run = "7ad0839ff583991d323d098cd078fa0228708fce691f0bdd717d12308539287b2d559e78c3c479496362bc60d9e1499b075ed0f240aa5fd54bb87c37ac9bd985";
+  };
+  scrtime = {
+    revision = 80694;
+    shortdesc = "Show the time of a LaTeX run";
+    stripPrefix = 0;
+    sha512.doc = "071e8669445b5d8d8aaa081ce7dad4c8009de7bdb4ecce150637b8ae7916c8a93b88fddf0c4921330fc7ee4a2c0fce44762e82a7ff3355aa9fc4614619cac40a";
+    sha512.source = "3eded30bc8a1b5cceafdf58da9cc1d68a573243b2cd6019792b5fc3ad46064a60c265fb4f2e0adf6bca0dc3e62a3fa36615588f0a569c1b227bd3ce5833a094a";
+    license = [ "lppl13c" ];
+    version = "3.50";
+    sha512.run = "31b6adb7d6e6d58dbaa5c303ba064c07701bb44ca4c8a58ef29c1d9b3772058628e4fe868e32957e73ec5c6c4626c9b236b999087ad26dd039c948e98d7910ca";
   };
   scrwfile = {
     revision = 77682;
@@ -46902,14 +47956,23 @@
     sha512.run = "10f1c0a749b9b30dda0e1c7dce4ef2fdd29220b4d77d03b8e71d8c3a460a73c98f8d16e27e6bbab07a66bf7a23cc9d3bf2b12db523232df1142a8563e0068ed8";
   };
   se2thesis = {
-    revision = 78585;
+    revision = 81569;
     shortdesc = "A Thesis Class for the Chair of Software Engineering II at the University of Passau, Germany";
     stripPrefix = 0;
-    sha512.doc = "4361c77a7166291e9dae315cb88f971e68f6336cfc97e7287744bc36af99376c8efc71af6dfa7032e525cc0eb2e295286b28a1db21f379503df8a5ceba6b1490";
-    sha512.source = "46b8d4831515d9df7c06ae3558cff1c0378fa3bdde05dbc46084ff581dc9e73d97c9862175627255faae07c643cb3bdb3bac586ef00caefa01ec706cf3297cb6";
+    sha512.doc = "2e443a121d884865c655b72b310adffa0a10bfb8b2e977d01539046573c325fbeb28f28d64a91f55550faf0c548c41e46eec1752364e2aa6ca4c2e2c3ae381bc";
+    sha512.source = "6c712afe55a22c7a69db20011cdd6afc93a49925f92bb3ea78f3383459de53487223d21e3fc37ed412fdc2246ceeaa21cf540fa1e5bbf6bd4b388d4cde5bfbcf";
     license = [ "lppl13c" ];
-    version = "4.4.1";
-    sha512.run = "0f99fec9023d69ad3f7300622b4fe1c204b1f008e4528692d1765ce728df02ed28e4ef231327309d6e54c8d7035c13ee23a406438b5caa621ec878c888043793";
+    version = "4.5.0";
+    sha512.run = "a3a70501bed9ab032df89ff7b222dfbacbe6a7dea41045c95eb8b0969cb9320ff460562f26c88192b57049073bf395d4e85330ccc5053000957692a25778e65e";
+  };
+  seasonalletters = {
+    revision = 81036;
+    shortdesc = "Configurable seasonal stationery for personal letters";
+    stripPrefix = 0;
+    sha512.doc = "08d69fca7769c21882a5da0a5482165126f34c1e82e1232848accbbb6da9bf3f3f7d2fc14de8e8e975b06e03bdb88b79178a2bd5469c700ec19962f89023ac7c";
+    license = [ "mit" ];
+    version = "0.1.0";
+    sha512.run = "aa918f19bfca8b62c13de211de541788113a2863fda4c347585b4dc658c01818f077fe4aea5d2f95941a632f7d8e3804013c0de81b54f2875682c924da2b3e54";
   };
   seatingchart = {
     revision = 79764;
@@ -46922,13 +47985,13 @@
     sha512.run = "2a8da18092f8a01d8c0e5895f477abc66ebeb851da2ef36cc5e87c7029336a5b5b370c23506e99d4e3dcc013da60ae8716571db1b03d848bf02b1dad54a87262";
   };
   secdot = {
-    revision = 79618;
+    revision = 80779;
     shortdesc = "Section numbers with trailing dots";
     stripPrefix = 0;
-    sha512.doc = "7b86817a9bd513f1d8cff59d3e2a0e60a5cbefbd4b1e31cec0ea41a6ffa9e2f351fb1d0f33c6d1dde788520cafe5307fa829e684231eca9cafb4b456e019624e";
+    sha512.doc = "9178820deaeb47d6bb0e1baf6f97f010e0ec827f1a4577f895518af6f05c0a40284afc21116686157e6a27e1b00078d1140ac0703357ebfc9bcae0063209a530";
     license = [ "lppl11" ];
-    version = "1.2";
-    sha512.run = "969b7bd991a80ed4b31a2a0be57455bc3d91309b9cf24bc48588c74e4d4bcbf47aa64a11e9aa841793ff688de50ff454e6349d18bb8c03c77a57521c7621ad7d";
+    version = "1.2a";
+    sha512.run = "0843fd250d39cf93ef46887b623c256b21974933878fc4daf6c16441d9fae025141dc5ac5898537a80e35237e99766fc18ee8808547006ba2588057539b1ae4f";
   };
   secnum = {
     revision = 76924;
@@ -47215,6 +48278,15 @@
     version = "0.6";
     sha512.run = "bb7b38ff9e6494fb3150602008a66df5fd8c35dcb52a2da196cd177bcffeb40e284fa493b296f01f22864a5bf25d89fb4c079ff4d9fffacdf37dfc9de9256518";
   };
+  sesameseeds = {
+    revision = 80957;
+    shortdesc = "Sprinkle roasted sesame seeds and simit crumbs over your pages";
+    stripPrefix = 0;
+    sha512.doc = "4401dc85706cf848009a45aa595f2ad2e0364be5891ab04fd9d77a9e21d2427f2bd77b696c30891a57670b1f4739b0b12709c947ac8d6f3fa0982d7168198b64";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "3a2173bde39996f76a2c6103ce2de00274067f3737b249e4f6e7470c47824ec3bb3b7eb8968808ed2986509c65f4b14a852b3392b769f31fc4b8d3660f00a209";
+  };
   sesstime = {
     revision = 78482;
     shortdesc = "Session and timing information in lecture notes";
@@ -47475,16 +48547,16 @@
     sha512.run = "9aadc3d2108f34a808af2ec32fc70c12759f3f4d91a14151d72a9ae00661c4d1fc55b4629bc374d7362661b5412f4391b356fb48117af1e31f0b60a9ed26e42b";
   };
   show-pdf-tags = {
-    revision = 80399;
+    revision = 81296;
     shortdesc = "Extract PDF tags from tagged PDF files";
-    sha512.doc = "54394f327172ee580591f951b638924183f88fc2b05012377d4e7b0d4361647e38250f164fe076532f1656a03b09fa94cd660fa458b9fca20a6779d0a6b66224";
+    sha512.doc = "59ab3b2ef49eb05e000e5cbfd6f126d3aee205caccf3280d4d44e00d2a4212fa27f3191b7b00a26a161fcde55117042b3467541c905d93b3e6ea8bbb3d8e7f31";
     hasManpages = true;
     scriptExts = [
       "lua"
     ];
     license = [ "mit" ];
-    version = "1.7";
-    sha512.run = "f4e2003eb520dad02f9067b26593267487c129d78cfa0b8668397ae402b7bdf1e5ffedc3b57ba71cae1ab99db7534bbdc53d1e6164d1a5f1de86b7a4dbcae783";
+    version = "1.8";
+    sha512.run = "a78cebc2f7ba949ebf1bc16adf803b210d805b1b2cdf5eb203ed107d5e9530d22c5014334c10dfb50419e81a4357a18678fc75032a65646c34aba6bc6df39ec2";
   };
   show-pdf-tags.binfiles = [
     "show-pdf-tags"
@@ -47527,6 +48599,13 @@
     license = [ "lppl12" ];
     version = "0.3s";
     sha512.run = "f66f7a396337bd2971833136f9607e5306dac7be51dea64df67390f143a6d4314df03f972d24a25a0628995f635c417f13822e5aff6240abffa0cbbf415847ba";
+  };
+  showhanmengrid = {
+    revision = 80795;
+    stripPrefix = 0;
+    sha512.doc = "f8659b0efc1cedb68c597dfc2e62def9356de4100aa6a7f106657c695c0b608fde7bb85057413c9d437bd7d0eec3e08e2cc66d28b24cefd8da3c78dad4796500";
+    hasCatalogue = false;
+    sha512.run = "f4c74355b3011015fa4975f96a137dea4ba02f0b6e016348d68859f13b3bde283851e3fd07182b3add6d99e42b8f0172f1a8ed591364dd32e55ec03a46b30841";
   };
   showhyphenation = {
     revision = 77682;
@@ -47748,16 +48827,16 @@
     sha512.run = "7b1e2075f1b9d80d68603bf401b50ddc5a3335fb7eed66830474433cbd52ed67183df1069f32a2cf6d272dc336d3bba409f6b88a768cb63d82c60329c61bdfab";
   };
   simpleicons = {
-    revision = 80566;
-    shortdesc = "Simple Icons for LaTeX";
+    revision = 81527;
+    shortdesc = "The Simple Icons font with LaTeX support";
     stripPrefix = 0;
     fontMaps = [
       "Map simpleicons.map"
     ];
-    sha512.doc = "2835fa4df7db718d4d8919f992a78be7cc33837d1208624ce7ca83432ccd376ae40c24a88c87167e726f64767cb32df81a91fbf0326c0b099152dc40e5c610cf";
+    sha512.doc = "eb2b2c5a38744774c1ac38e91c3b1f6b5ba5dfdb4d5356ed214d80ca0c3f5e782443f8238214e7dd9bbc9182e01d4b1814b512befcadccc3c42233c8a5c690cb";
     license = [ "cc0" ];
-    version = "16.34.0";
-    sha512.run = "1936a16a9d20c50159e3994f5b2611be52544fad12eda4abdda1deab28f38550f71a8072b939e191cf0c6732750c02dfff9c8a71ab460f776e5d507b8e7db751";
+    version = "16.40.0";
+    sha512.run = "e08857eadab2849497e0c7a3c281a15b820b0150b6807aee8ddd94c255f9211d1a229a4b979d5b2138d72b60becdb6a29df709e8149d2695c8d9b022106871e4";
   };
   simpleinvoice = {
     revision = 45673;
@@ -47898,14 +48977,14 @@
     sha512.run = "01b2b83edba4482a6d0434efd4590b3b0fbbb596da6075632a215d60a16cc48d66f0f47d3ca61a0e73290e933952cac15fa2048f6ac12112dc603956f123f5b2";
   };
   siunitx = {
-    revision = 80609;
+    revision = 81391;
     shortdesc = "A comprehensive (SI) units package";
     stripPrefix = 0;
-    sha512.doc = "c35b56d10fed8fdc2ef59e3fa4c98ec1d7f96cd4e0f79b157eed22317462b8f454ce3a774a17cd19f433505295b43d6fa5cefaffb5dc8f4519b09cf16a2e92c0";
-    sha512.source = "9ed5e346c6a0472abd1ba2a93428e48392b49327d24f75a2c123abd376310c01eb010d29bd6e8a04f8d958bce06252c59baddae0ce55bafc59bd94bc300da80e";
+    sha512.doc = "a19ba5f1ef72666ccde7f1719e2bf52264c21e9adcbfb26320d45c102a4febd9c53e78f37cd9bca5178b6d928039165fa29f1408acb97e6d54cec864c7dc38b2";
+    sha512.source = "3c50a20d50c7fc01ec95fdd6e730ba425c37329614316870c30faaf01a0e769f4781af056760ba8f6e5c811ad6d73565fce9ca47919f220419cd89674ab3fa39";
     license = [ "lppl13c" ];
-    version = "3.6.4";
-    sha512.run = "56583598d23f06f12b3ef7611319bb1423b0009ede528621ce1976875c37e0ba154fd9e5cb1a7e7bcc61ffbd97b6834a165efa06f26380de5ac709d4aebe3d05";
+    version = "3.6.8";
+    sha512.run = "4a83e4e1d19f6db811e7eae37e0f26e47bffa99c717779188f7ebe0bd030b824820d0ebbe93c67e7e39762bb275c2242c5d93795c01162496fea044442d08307";
   };
   sjtutex = {
     revision = 78164;
@@ -48255,19 +49334,19 @@
     sha512.run = "cfba46149ff534dda4f9fc22a54e81ae36f9979af3d385d8fe29d2daec68a1aade1b63c6f8978c23bfd017bb7d8b74279be3a537ad94ccf6db9714f1ca90d6de";
   };
   sourcesans = {
-    revision = 79618;
+    revision = 80972;
     shortdesc = "Use Source Sans with TeX(-alike) systems";
     stripPrefix = 0;
     fontMaps = [
       "Map SourceSansThree.map"
     ];
-    sha512.doc = "cc600eb8e51d3c970baf5af05f815f7f2144fa4b5d1b848e6c1a8a8268c97bd4e297ab97df8d5dd51183b1b6e6b20434fbdc482371d76afeaedb89bb7bb3fcb0";
+    sha512.doc = "58c414f89b460eb8f88c44dbbd6653d7278612d1e1c9ee5ae165a220681b59eead5aa8d699d7e0a62815f46b44d41d8375605f55761994078dfa4d09b97e818b";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "3.1";
-    sha512.run = "e3316f949ff17777a1a5b23fc3a1e546076607061ee8d09fb17f9ec29be9cbc8752eae4c867f2123360f5e1ef758d774aa393be0d75b20bdba70e672a102562e";
+    version = "3.2";
+    sha512.run = "2c57022e0070723784c07e8ca220c544ea6b07b97a0111e53adfbe71eefcffd28a59ef7fad1c8f10f5f3c2d56419877acc8a832a7455f5b6e0058dc75471f64c";
   };
   sourceserif = {
     revision = 79618;
@@ -48312,6 +49391,22 @@
     license = [ "lppl13c" ];
     sha512.run = "9b52cb377af21ad11e38fd3889136b532eb509f6e8fba703317bec483af1c101e7c4cbca90514ed96e82457a96ee77a7129db6e16677c0516f80dc2000ea0343";
   };
+  spanish-mathml-intent = {
+    revision = 80906;
+    shortdesc = "Spanish MathML intent for accessible (tagged) PDF with LuaLaTeX";
+    sha512.doc = "97178dc6d8aba8ce0293feea2eccd46c9a82d5cb3edd7c12e4dc7ca236d9fd244f72ba82150a038ce4e01ae40e3a4a3997296ca3d32c72c93efe741a805dab03";
+    hasManpages = true;
+    sha512.source = "0e202fd5e155dc56ec78ca5c2b8fe613107626df0af1a1385a1e3e7fb4d182680831c133ef3abdf3e545eda86cb66ea9f3758479b1e417d6aabfd7600860ddc2";
+    scriptExts = [
+      "lua"
+    ];
+    license = [ "lppl13c" ];
+    version = "1.4";
+    sha512.run = "14104123c0bb13581a49911cb4855e491ad223e32e7b9c75cc9ed587c8db981578f1b3bf193d15860ea7950c20a690cf75bc8e07350fa4c88f4d9bd8b3e256be";
+  };
+  spanish-mathml-intent.binfiles = [
+    "spmmli-tool"
+  ];
   spark-otf = {
     revision = 77682;
     shortdesc = "Support OpenType Spark fonts";
@@ -48421,13 +49516,13 @@
     sha512.run = "7fa7cc1875dff41277fa6d2a7d643e7fa014fd7d2fc306856a853109f08062c1d4031f6a21878a96e4dbf71329915021b2d90a0c861511a8ad7864736a5d4023";
   };
   spim-phdthesisthemes = {
-    revision = 79121;
+    revision = 80778;
     shortdesc = "Classes, styles and configuration files for writing PhD dissertations";
     stripPrefix = 0;
-    sha512.doc = "9fa19c75491db7b78f423ddb675cce986e6b3e054111c59237c820ae711be73b88e2b37c30960575169ea049532651163f95c27110587bacb4370f6fb025397b";
+    sha512.doc = "8128886e908d2174ef8222bbd364dadcba0069550b964c729c9af1ba291e3f5e98fb62b97ea9a0e9d8b074df7725911cd9b9080c46eb18e4d7dfb22e12820d0c";
     license = [ "lgpl3" ];
-    version = "20260508";
-    sha512.run = "c655bbffd84d520b56e8e6a2d01ba1eb3a675c3a0ea56290a9fbca01ad963c1850770e985650a44b940208357fff9978c48e574b566d733e2d6076f4c837cad9";
+    version = "20261023";
+    sha512.run = "b11604c695b6e6f2cdcd4fea3b9ffe1c96dfdcfd77f5c84d14fee7ce04bd917622e902d3b43b4d08e030c1c61989e0442791301c02485bf04f50873e38f088b2";
   };
   spix = {
     revision = 65050;
@@ -48512,13 +49607,13 @@
     sha512.run = "6748982e7007323414dd8ca5f1ede105bb2bfd0b0f8d2f83c8731926628c094c8c08f0cf4ddadbaa209e182f8af83ed6fb761142ecbb97371752473b33c44ffa";
   };
   spotxcolor = {
-    revision = 78546;
+    revision = 80662;
     shortdesc = "Modern spot color support for the xcolor package";
     stripPrefix = 0;
-    sha512.doc = "c9f70a859133060f7a29ee0abc81d196e04f8987a063d164c15553fb7e67b259a79fcee7758e6c0f58a5325ef1ee73e23058a2f6f9e1027f2a96161005a66bf3";
+    sha512.doc = "20f8d4d83fe129e500205874f5c84ca0960eb99a636273a0f6e47094358e82cc4b26bd8c73bf6f5b4c36bbbde3fba5afb1e37175b9ac0aaec31e50736781537a";
     license = [ "lppl13c" ];
-    version = "1.7";
-    sha512.run = "d35f7f584ee932a59c813e4e94bd731103b73933f38847c51b14eaf6695be86350e1b477fbde23f1d350dfbe4deee48d0d948e6fffba4f543d2d52006c3df0e3";
+    version = "1.8";
+    sha512.run = "2ba8cc7a60510286ace81de5760b9e0f5b6d0f29f3c35eeb8fb47e02b0aba7e162d2905139e614629b1f51fd0eaf580aff4e3848040ca672e8b74c1e93624ec0";
   };
   spreadtab = {
     revision = 77682;
@@ -48828,14 +49923,14 @@
     sha512.run = "520b525fbd03fade44b44adce99d11beb583b404437ed2d7b9b5ff4dd81e59389ada57a90b4317355d927d1dd0eef0209e758fd232812b77a7ee5ea69fcb6168";
   };
   stdclsdv = {
-    revision = 79618;
+    revision = 81057;
     shortdesc = "Provide sectioning information for package writers";
     stripPrefix = 0;
-    sha512.doc = "a7dba7986e8d559a060e8d7f1c1f479784a5b8de762a19160ba5f90e79193025de2d2b50a16865a8e5a34e03bcc2f931df33305fa19dca87d7e6d00f324b8a30";
-    sha512.source = "1b976df204e353e6389209b33ef4c04ab2666fb011719e054d1db95b813cfb820eee48a543cf9ad3236d2d7d3a4a0251062a8ddcc31ddcaf17cecbb4bed67062";
+    sha512.doc = "ea37c37e1cc68cee8333f29b4e1513f6ba9e76e887e2ee2d453b06dc8766e3f205d63a7ff6a88d9f25fbf2502210187a9d84bb72f22774a421742aacee7bf770";
+    sha512.source = "2d45359398b02e949eba662bbd4c4edd493d357aa9100670d1ffcfec037600403aa22c36bbce45c5fca36a3f8cb1c0fbfa30c5d986a0883f628da35ea17f5918";
     license = [ "lppl13c" ];
-    version = "1.1a";
-    sha512.run = "17235e2a7cbeed033fb023b77207dde75c29043cc8483ae21594dd74b1b475e8c87b41a1432455967092317d569dc1d27253639ff68f4461885ba16592671046";
+    version = "1.1b";
+    sha512.run = "57bf484545f8b9d1203d442601f1e618de321dd24a08b45c4e12e37bb61e47d6d6ec437b712c9158d55244eb9551640ff8a4341259ac8505fa2e8774849137d9";
   };
   stdpage = {
     revision = 79121;
@@ -48935,6 +50030,15 @@
     ];
     version = "1.036";
     sha512.run = "9a46b68694cc294ecbbdfe8f73ae864506bc97c059f31ad5c0089b2804620bb5950a3d827303f0dd499903f229f78d5cc1a41a7212552dcdd737fccbe9aae60e";
+  };
+  stickyflow = {
+    revision = 81563;
+    shortdesc = "Draw figures written in SFL with LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "60bc4363683da40fae2451387dda23b97ce30ee81d634734ae76e23f2549f5c0a8c5cd72d16483bbbffc09d908cc9ba14d31a256d07c1d4316b590fa3160d6ed";
+    license = [ "asl20" ];
+    version = "0.3.0";
+    sha512.run = "d6cc36d4f98bc843291adab3df8d296637cb70a952537579331f45abdcdf013b26909c4d807b090126731c153a124cd6a9dbadf6e2a5880dc1dfcf9690f2d484";
   };
   stix = {
     revision = 79618;
@@ -49046,14 +50150,14 @@
     sha512.run = "5e823dde4f0b902f59327be2f41dabbe19f569d5d05941deda33b44664b736c9ec687e98a04635c6f2af2a0f894ad162bcc4b866e52b88e5db55228d4a35538a";
   };
   string-diagrams = {
-    revision = 67363;
+    revision = 81303;
     shortdesc = "Create string diagrams with LaTeX and TikZ";
     stripPrefix = 0;
-    sha512.doc = "3c692dbd5835abd3bb87cdc8b3abbfdcc63d233cd3275d92d5073772979349c759c391f254bab3f670d65ebb55b50b4d7024b748b538349428033971beb09bbc";
-    sha512.source = "632a1fa22b3bef38b708169aecf1b9c3b9bdcf4cd07843a2b12893a996a98d41d397e3614e242d6021a385dde4e563aaa011e38400c216e76bf221548996d2cb";
+    sha512.doc = "3323e221ff2262cb06e611d8173d1c3a8f36951b051904761bb373fb8f319b27544a2dae613fdba03768789fafe4783602a0514a564870f523d65cc5034abf62";
+    sha512.source = "c8f8ae92ff10a33fc328f03f0596a725a091895cc7906c7561c6bc7123d2199c3bf3cf77b120f895a0d2a68d175fb34e0e52c3b21d6f1ebd216b6d6445138ac5";
     license = [ "lppl13c" ];
-    version = "0.2.1";
-    sha512.run = "9f05bf09bb74ab07ecf1a4e6aa1bb16db06961b1caf87c73f48fe33e8174081c38eab30b0249e219a936499a533d441b092e642c88a996193900fb0000708c35";
+    version = "0.5.0";
+    sha512.run = "fd6fab9358b3b1d6dc3db535935d9848eba39b2c79158098bd7685b05f14b8020eeaca4d8d06003358a57bd47b4de7efc28e9bdbcfb3459ecb4285c1ee3cd2a0";
   };
   stringenc = {
     revision = 79461;
@@ -49095,14 +50199,14 @@
     sha512.run = "cd85b883d51856622d5df839ee5602393300de934af40560a60bb9ec61aa2815b26c07628a1fefe5ae88c46e9127a6e6f243919ab7371842788e6d955b7461b8";
   };
   sttools = {
-    revision = 77682;
+    revision = 81204;
     shortdesc = "Various macros";
     stripPrefix = 0;
-    sha512.doc = "f50ca8a6022ee2344eaecc8c266bd126b8ddbc2516790ec3679d367d6ef539c496cb299d050c6af4b62d91224849caaffd57ba328f812763a349b597e0e28ae0";
-    sha512.source = "9e8f811aab43df0a9131e3171fb9c2b3daac1e9e167881e56295537ac7ccd99aa6b5118283100d9d13a7bfeb4027caceada77b3cf79d279402730a66f91aa406";
+    sha512.doc = "b1abc60aa024a882bed86554e93762b2233a99a442a2c9fbf806dfd71c1efa604f83c3ce62cb1e39d21a8bbce2bfca0228447b2f2333cce28acdcf756dc3e86b";
+    sha512.source = "4753b6a7af8260a1437a6dadc3fc91d388a10e8e2720830c63975481e7cbc7a361a4c5f9407c620c0689ef29e5054c7aa1953ae434f4f746b3375e79dbb435e5";
     license = [ "lppl13c" ];
-    version = "3.5";
-    sha512.run = "1aec9639771d08f2c6af2112ee227e9c88a93e9325535c5a41272d67fb29383cb7d22938c1b2dd7c24dd961a333374b525f8ec4cfd69eb070f9985476b64a38c";
+    version = "3.6";
+    sha512.run = "1a88c238a08ee41811a45e29d06a3db79b6a35969252417757562bf9b103362d4d09dfc1bb86959ad3d9ee269ff30001b38b215ee81f5ef308f06b14582ff7b6";
   };
   stubs = {
     revision = 75437;
@@ -49178,6 +50282,15 @@
     license = [ "lppl13c" ];
     version = "2.2.1";
     sha512.run = "167f9e20fd8429cebbde79107d578d9015cb3da5b3001132602d5be0075002cc2dd7535618d218919c1a600027fba23fcb1d6329f0aa17c9d4901ea486b4eb41";
+  };
+  subcaptionlite = {
+    revision = 81126;
+    shortdesc = "Subfigures and subtables without the caption package";
+    stripPrefix = 0;
+    sha512.doc = "177a87f78eeba08803195d06e60840ac923c47e5323124a45eefc62347f17f506e4c8f56965736e520945e5faa4a3c3a164c68f1538fb3dce945b8803250e188";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "e6a8933c4d924ecadf4d3ad9814288ec1afdbf0ca315a71051a472dce38ec2d17540f06959ebcff9444ae1381369948e88528eb8928ffaddfef0822755deec09";
   };
   subdepth = {
     revision = 79618;
@@ -49525,16 +50638,16 @@
     sha512.run = "d4bd2097892db6467ae1c80032e4ff5f39e3da81f45ecf472d350297687609ff37b8498de9e44405ad9c7dd7b483599c844672233d289c6cc4ed1e2b9e2bb842";
   };
   switch = {
-    revision = 77050;
+    revision = 81458;
     shortdesc = "A constant time/expandable switch/case";
     stripPrefix = 0;
-    sha512.doc = "50a5f28e54263dd37d8e86f77c8f0e3cac23bd43280d42ab02f341633cee81704d32e19e3ff094365d82a69a3d17cae3e925a626705a13288ac3c10557f5294a";
+    sha512.doc = "49ec10343639d5c5aec2623241782194267b1f3c35ba7527e48be2e51966dd6de94ccd4202d1ea7e19bd184742b6371f3e9054578cf719fad26ee7bd84eab495";
     license = [
       "lppl13c"
       "agpl3Only"
     ];
-    version = "1.1b";
-    sha512.run = "7685fe9359de2215cb6aea8ebfe302ff020b612521a893121777810d9e6321d0cfa2f841bef2be04b46f6398f1ebfdefe4315c0d8c0037d872c59bfe0f4bdc79";
+    version = "1.2";
+    sha512.run = "d8aa2ec75df1860798dae8d7cd5508e1b501949d898b01f9c044b4e01c3becb3a8df8cbb1c64cc109a451802fc1ad717ea31a6487de433900f57d68572ec459e";
   };
   swrule = {
     revision = 54267;
@@ -49677,14 +50790,14 @@
     sha512.run = "eaea171a5b0185f4212db76d20f143bb38fbd14903f633dea7a15829c9c9356625cf479acd6acc1f69780de971f608852fcdd462532c6b030922488eb9fec0ca";
   };
   sysuthesis = {
-    revision = 77646;
+    revision = 81562;
     shortdesc = "LaTeX thesis template for Sun Yat-sen University";
     stripPrefix = 0;
-    sha512.doc = "4b04902174ab7d36b75c9d4ab1516ae9f234c53e1ad562d92d55fd8c421636d07378585731a27b595f4de002c9d73d43dd2f328bcbfccff9a5c1e7fc5b53b7b7";
-    sha512.source = "6f7ace426de72b304f307214821685a873dd597db4bbc3151a15d3f8cdad4833d8b714aadea0e219009af462e67c4a4dfbfcf8279107c5bbfccc6670f49b6498";
+    sha512.doc = "669e2189ad05efa301f39c2261f6d25d26098f4756886439fe20e550074e59ca6455264e46b9b94a49841aa6c386176725ee57586b5945e5e27f40ea1e7872fc";
+    sha512.source = "68237b3fc666bc47168f13fcf28d68e7eac611a0da29dee64e566a5763731e592fb404b88beaca779fcc1240f662e3af58fd0a3fae7f51cf3754000bd24761c1";
     license = [ "lppl13c" ];
-    version = "1.0.0";
-    sha512.run = "dde024d7271cc7a8d0410cf7057aa213bba6116b36b9884cabb442880e695894825d5102a94369ed61a5d7707f67b90d3a7ca19efe6192135fb953f9f7643e2a";
+    version = "1.1.0";
+    sha512.run = "ab6c386b9c02e245399c4e7cfdd1eb209c6db217a6ca3f092ca4bc1561862e9865808b3671fa427c9fe4195e883b81c4b5dfa28a55524265082272c849f4a53f";
   };
   t-angles = {
     revision = 71991;
@@ -49754,14 +50867,14 @@
     sha512.run = "1846fe9da749b92700be07c094556fd296d47123df3a5d6823570056e6ce2ca8ef365b70f6ab2a8577602d1be338867fd2610403f89729dd51632d404951f84f";
   };
   tablefootnote = {
-    revision = 77682;
+    revision = 81605;
     shortdesc = "Permit footnotes in tables";
     stripPrefix = 0;
-    sha512.doc = "15b763e8e11d9a9d564508d5441f4d22f6b8d3bc63ccfb416731be22e3d0ae6d1f1696acd01896532f66fbcc5270efe2f714b381c59c23388e0934d1c92057d5";
-    sha512.source = "e9e34a20e32e0b274d96f12492d39896526acd5229bf71745c506499f7c81158aeb31bd0a214e310e37e1028a5d18d2fe0624fd673089862a81b8f47e02208c9";
+    sha512.doc = "e43e2dcf4de68fc9537923bed06cc47f4bc3208406fdc29d69ff302c9146397eaa0975d9f3b5a8753fabaaaf7dbc66d99b96a3c4900a6097776c0db84fa28ae2";
+    sha512.source = "4dc9c45ec97ad441a9440177af13c6cfe7923ad669f6df3dec453104f3f003bcfceb37f1c5984db525e8de42a326163333ec6f36ba12517515f8b0ca08c35567";
     license = [ "lppl13c" ];
-    version = "1.1c";
-    sha512.run = "186238b8a3e6c3e88cb23ae0e6397d1ed84e7cc17f91109b587835467d638bc75b52f5d9fad2b5ddc3a2e4dc2f5abfdf927bd1e556c3704d6a4c06a8e1bdc680";
+    version = "2.0a";
+    sha512.run = "0d81a3fbcb4d81c54498f2effa0cb1b939305fb6d6cf043631b1e159b736f1b113871db16e4acd85652d20d06c27602e8724697dbce82d6b483e6d2e7e963d7a";
   };
   tableof = {
     revision = 77682;
@@ -49774,16 +50887,16 @@
     sha512.run = "b8bf7cc7680cde91789c985f11bf1e17c70c4ae7fc57172e58ab1f6647edce6cc9f7a6c50f6fd33fc8e9f87aa66ebd0c9dd990d6590a4b86f92b8146b4c361b4";
   };
   tablericons = {
-    revision = 79604;
+    revision = 81553;
     shortdesc = "Use tablerIcons through LaTeX commands";
     stripPrefix = 0;
-    sha512.doc = "f5b54df1759b49e2ec5b58ce78442e4e353611453c0550a428ab5fd784eaedc3aa1a0adbcffcaf1b319f54e9797f9df2417e41d64f558d01ababb5f3656351fd";
+    sha512.doc = "480015f2f75a1b2c6bdb899e9bbfaeb5c59928ff3617022242782905571b2f65f47ef25580c7c6037b5203b14c54df3e605791aba16787a21d93b178ad5cf979";
     license = [
       "lppl13c"
       "mit"
     ];
-    version = "3.44";
-    sha512.run = "f910540bf809f3f1bf4c8a869e301a6b565dd7663a1eb283ac6f539d41631716894bb172444da5ca99137af7cf7f3da5b2f610ba7dd1a41d25a7e3f04d743500";
+    version = "3.58";
+    sha512.run = "f51e73ebb75c5ccd1799ebf5f26a66d5ba754427faba8c1f678f13f94eeeea7f7b916b490d02ae3be1398c243b04077db1d1994c667eb6cad797693452898789";
   };
   tablists = {
     revision = 79461;
@@ -49931,12 +51044,13 @@
     sha512.run = "e5a43ee0bc74212539547282534f9a5a442c0bd68ab01082a350d9c82e6ff7bd5a20cb120d48f5267e03aa075b20b650a3df29dadec3825f2ed19cf1cf7f7883";
   };
   tabularray-abnt = {
-    revision = 76924;
+    revision = 81543;
     shortdesc = "An ABNT (Brazilian standard) theme for tabularray";
     stripPrefix = 0;
-    sha512.doc = "9650b539bb25457f0428db74607d8f6e91e336123615937cbc39b46fa274de3bd4e2b4bbd78951e78d94b9ce888f58805aec85629dc308972fd1b6f3f95a51e7";
+    sha512.doc = "d9488be57417b3f773d42ce4ff74a9b3e7c2915e8b5542593a06f0aeff1dad3bd94d486d213e3b564fa45ce3be4a3d1a45c9e9e316e4734382aee66c0e40ad8d";
     license = [ "lppl13c" ];
-    sha512.run = "d0f99c101be436a2017384e9cd4e2a176150d83b44079da2ecdf680873e2edfe931375daf6dde9023a268dbcf5a9df5a622968af0305034ebf1fc5d40d6ed191";
+    version = "2026A";
+    sha512.run = "765dac8b08ea8b19a011ec30a40d88b6bf9a9909bef03307b4034baa214a0780b32674d05165f4ed38a98ce262f582e2f22c178bc1277a48af326d0629590eb5";
   };
   tabulary = {
     revision = 77682;
@@ -49980,14 +51094,14 @@
     sha512.run = "146c2e957965fb7ad9976a4b3b6c40d28b8d0cdaf0c8b9627f51dd55ba88b32ad7490bf000bb853a416b5dcc091243b9d6e92999431327a05879adcf89809d7f";
   };
   tagpdf = {
-    revision = 80553;
+    revision = 81568;
     shortdesc = "Code for PDF tagging using pdfLaTeX and LuaLaTeX";
     stripPrefix = 0;
-    sha512.doc = "c2cd59313e5bd42edcd6bdff53152f3c9903ac85bcedfd36d2f1bc97a97da203e1e5c04a1075946e7c099af05d151be7809d8eea399c5fa4fb4d24c51c4ac135";
-    sha512.source = "12c0f158ae913f187e478a8f9a1ec42a091c81dcb593c0eae2cce81124aeb0af994cfcaf67e9840b0339c358c4cbd69b95e2973a96ac23b41874f3e358f08e8e";
+    sha512.doc = "3a41507fa418c5ed2b6a1e89b7baa4bf1ad9666e11c2447aa7cd0ba72c4a29dfa6b926e5ca38abd5f4539638a66f7d83b36d905c77e0bf8d7c5643908c38da72";
+    sha512.source = "51d6699949baa6e86b35ac3e084fbcccb70de4e34fccefb8a5d8aba231390edaca866f8178c0a7292dd0422a8edfb8809f19d27428632f7064bad122aba74cc2";
     license = [ "lppl13c" ];
-    version = "1.0h";
-    sha512.run = "5f42b9525cac71bb25757db26da8592e874a90ed1dd21c6bdb36d78538981be029c614b31495b10777044ce25e87b499739830faf340ab67ca987daec0d0a7ab";
+    version = "1.0k";
+    sha512.run = "5020a52d44fab237303a8f8014db384b27cc752cc321044a91f1ce3eb7e78bfc6ada0b7f5f765787d9e2646f415f410f255aa790a89eedb0a874a9eecdc24709";
   };
   talk = {
     revision = 79618;
@@ -50033,6 +51147,16 @@
     sha512.doc = "0df79f434714deefd60b9b9d32dfbd47ac7e560c26ec0d02465538eefbc779f0252aef235ae2e0a2d2d634d618bb52c73b31c229b5245866239776c742ebe69a";
     license = [ "lppl13c" ];
     version = "1.4";
+  };
+  tamu-talk = {
+    revision = 80794;
+    shortdesc = "An independently maintained Texas A&M theme for ltx-talk";
+    stripPrefix = 0;
+    sha512.doc = "a54753aa5f2560aac81522b6bf14f62f662bba804dc2850529b743867659655b43abd3be096f691177a66c0eed08f4be7860b70f19c2a7131c69f605634dd945";
+    sha512.source = "ac9830ed6cd2b32e4bced637f71fa9be2e094d39d6df441da86816a7c02ebfd4b3e2759cd5e8145f300987059018dce47c6e03f37ac231471b812b51c9b321cb";
+    license = [ "lppl13c" ];
+    version = "0.1.0";
+    sha512.run = "56ab26ed2714d453f201915f204d5ddec5cf25cd3f127cc8e923a3452fa0173fb3fd781013925ba8ddc4206c81199219753b59bb42044bad5a0c0eb6bef04dbc";
   };
   tango = {
     revision = 71825;
@@ -50092,6 +51216,15 @@
     version = "1.4a";
     sha512.run = "f39983c1145ddb00cdd030467c4afaf45ce00ac7da97eb73f3c5bf906ea41cf97e03d11a8ed3abf33591a576c87ca036fe3f293360a253ea64ed947117b02d03";
   };
+  tblnotes = {
+    revision = 81153;
+    shortdesc = "Footnotes in tables as table notes or page footnotes";
+    stripPrefix = 0;
+    sha512.doc = "e065824e3656da0729173689706ee72332a1a4dd10eb749c7d412971c3cd3d9beef0962d2e15d3b6768f1629d813756fd9e5ead5fb116616caf17098d5ac5f0b";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "0e1216cb813c99cbf28c86649bb9654857d94d22b8e9d54467b2dc1215b326ae16d78ae9c70b7bbe46b88960591e934f7fe567dbf1b90b4e9d48908bc956fea8";
+  };
   tblr-extras = {
     revision = 76924;
     shortdesc = "Extra libraries for tabularray for caption and babel compatibility";
@@ -50100,6 +51233,24 @@
     license = [ "lppl13c" ];
     version = "1.3";
     sha512.run = "b5dde4ccd45ac7301a81ab658a1705c255dc4821dc83647a28fe8da7a1f6d650259f058dd77f56a5b6b4d4c67d753bdef27fef1ad1639b1ee022459290fd4c42";
+  };
+  tcbnestbreak = {
+    revision = 81362;
+    shortdesc = "Breakable tcolorboxes inside breakable tcolorboxes";
+    stripPrefix = 0;
+    sha512.doc = "f816dec8084000ea71c4f9f2c96f5888cafe63c47927839735c8f51f95cedec91e4b84ad10e1cbd512c9e030ae9997941dd8d65636f175a2d367b761dbd0f02f";
+    license = [ "lppl13c" ];
+    version = "0.4";
+    sha512.run = "0e23cc04828f89d6ba36780b4667234c4c9fe2c418de044a1768a3ec06942e01b035866de085269d775273c5351614afdaef4cf2c4170bb6e00e3e4a25e14945";
+  };
+  tcbpagefootnote = {
+    revision = 81422;
+    shortdesc = "Page footnotes from inside tcolorbox";
+    stripPrefix = 0;
+    sha512.doc = "4ff47e7495702a22046716b6f3ed8a95c7e8cd3c336acbdc16bcf77a33a8a00ebe41ec6152a91e1a787f9f372b04c8e70f2a331c30b5442e3f7ce6eb9185080c";
+    license = [ "lppl13c" ];
+    version = "1.8";
+    sha512.run = "817e81cf640175d74ba456e0a2ec8ad7e36ced833f705410ead49d140e71c2b1789d846e4568933737420ecd8e5775e078a80539736c7ba3c9b363ec84de65bb";
   };
   tcldoc = {
     revision = 79618;
@@ -50113,7 +51264,7 @@
     sha512.run = "e7b9b1671470c937b4a61264e9c4498e49fedc7865ba2a949862ccb046332c70d636577a562835ed6d311407454757d91924e59dbc13ecb9d53bfe51beab8499";
   };
   tcolorbox = {
-    revision = 79191;
+    revision = 81421;
     shortdesc = "Coloured boxes, for LaTeX examples and theorems, etc.";
     stripPrefix = 0;
     deps = [
@@ -50121,10 +51272,10 @@
       "pgf"
       "tools"
     ];
-    sha512.doc = "428f56a2cd9cd548175603cdfec148eebd6f7362698510b16ca7f999a0dc5bfc2e8d36abcc177a81028fbba68a1c9399df7f11387dd500fd3ad629d34c8d68d9";
+    sha512.doc = "3f9df8240b8ccda69e24da991fdb82e6c23b7ea78c1e8c014067edfae40fd1972060888a890d519b8b3d338456c64ed2d9fad051404ce5ed0c5ff91aa7b468c3";
     license = [ "lppl13c" ];
-    version = "6.10.0";
-    sha512.run = "ba3fc6a6ccd7dfae91199f4bdc429d201178c2ce71f076fee4af2583896a0c86a7d8cc3368fc3f788fc08cd8c0a46638db023fe396c9cd08ec1d65f461395a9b";
+    version = "6.11.0";
+    sha512.run = "965cfe29f3e04bbe2aa64123afefc1005d1a030723af248e2cb29f77c39d7dc706db0ce8edd2fcd072e043c28b68a0e1a34dbc4acbdb471bd656a715837c3276";
   };
   tdclock = {
     revision = 33043;
@@ -50248,6 +51399,18 @@
     version = "1.3.1";
     sha512.run = "5c42b6e2c128bc0bb883a9c6792e05c327f60b6b900e41c4a5b0ae1337e14a011973600e292b9ddbe9784af2797d6989baea27b51e508b4aca9459f68e4d18ad";
   };
+  tenkana = {
+    revision = 81466;
+    shortdesc = "Faster repeated LaTeX builds by resuming from engine snapshots";
+    sha512.doc = "9c09835278a62964ef94c804bd3e154454b6a2f8fa8062e79f8a1ee78777a73c48b797de091253b0f8f5218fbc260975e1758c9d737240278ba27f6d391f2a1d";
+    hasManpages = true;
+    sha512.source = "eaee841fd0b375d766204a892e91ae4964dab5298ec404b0f9603517ca911722d45095787160647a1956711416c4a730d7a10cede816325c5c00ab87a29bf480";
+    license = [ "gpl3Plus" ];
+    version = "1.1.1";
+  };
+  tenkana.binfiles = [
+    "tenkana"
+  ];
   tensind = {
     revision = 79618;
     shortdesc = "Typeset tensors";
@@ -50325,13 +51488,13 @@
     sha512.run = "e72044b94e0dbbd1538633c92bb8657653cc6b73f210c41d31bdfb0ddc8e7641f9ae336747eba377f99c6724815826dd17452411be1a6a35c5816547244bc757";
   };
   terminaltrees = {
-    revision = 80594;
+    revision = 80920;
     shortdesc = "Evenly spaced leaves and rounded branches for Forest trees";
     stripPrefix = 0;
-    sha512.doc = "c4aaf0d8b079f0961ab1b3e3aadd38ce76e6e5747120dc42088322e0a8d5dc1defef1471b7747b16cb11cb86274821537fca8c1f2ef7fc663fb3eaf1d1800680";
+    sha512.doc = "beb56adc7697e343c95db320d13ff84b1acbe5c3f374b583ad01c5de8807afb0bc18fde7dd415684a7492ebbfe0f11a236f3b9b0a07a2314d37cbc408df334c8";
     license = [ "lppl13c" ];
-    version = "1.0.1";
-    sha512.run = "7528f593e8b0f498f9105acec7bb6360d8019583a23937355fd7a2c4a016b0788a477b224c4ad005b1ab20f20e24835df564bd16e6a7e138527cf4a3a98004e1";
+    version = "1.0.2";
+    sha512.run = "69e6dde2a163ea67237c64c7ac9bf867f6911a0895824802643f1a96864d371829a2f2c1a190d2d5de580caaa608f80659dcb5cd87054577ea70a4dd8bb1a01e";
   };
   termlist = {
     revision = 79618;
@@ -50563,12 +51726,12 @@
     "tex4ebook"
   ];
   tex4ht = {
-    revision = 80383;
+    revision = 81446;
     shortdesc = "Convert (La)TeX to HTML/XML";
-    sha512.doc = "1d10cd266da29421f6add8f6ff5f6f7cb4e902ff37c40e32cd261329fd0e8d2e439454bcb677551edbafd731110954d2dc9cd114eb2e208457b10c4a7765f45a";
-    sha512.source = "95d085fb966b89352b2868daebcac7fad2e5f524bea5342f14dce9a91cf6fb343bfa02dd8f1f3c116d65001517617414871fc65278ddc4a5b78efd35dbf5e079";
+    sha512.doc = "00c0a880b1ce5dde1511d0c3a9ae7530e4228401488e1ec8890945fec81407c56910613ff5b2d065a1482286b82913c321bc74d6f9eebb73352cb853b0e41f1d";
+    sha512.source = "9401fc7e789d74fb8bb1fe9a61fdc3f0e455def8b5bc806b960416a3136f611b77114d0cb7da565b29bcd5939d505c40707713eda1ed559b48fc9614197cbd7b";
     license = [ "lppl13c" ];
-    sha512.run = "0587de901b8a641ef5faf76fdee0a6b2351fb4ec8c79397b0705ae3fc68bf4505d342f2c1f27547be81ff75461faa381e3a601b200d810399470bf2d1da2b77e";
+    sha512.run = "ccf08a6aaa5241498519cc843e3db79d707fe6897cfdb819760b33eb47be650c60dbece2737315b2f9408ce755995bbbcb0e4b519ed66312a3ba8be5fea19e54";
     hasJar = true;
   };
   tex4ht.binfiles = [
@@ -50805,24 +51968,24 @@
     sha512.run = "fc73ce5601a10d638ea78fe815978d395001a73be75084539498644ac7f3fea0f3a57e95bd80e5f38659891adfd9c817e6068acfe04972a836938d733e0d4382";
   };
   texinfo = {
-    revision = 80601;
+    revision = 81136;
     shortdesc = "LaTeX macros for the GNU Texinfo documentation system";
     stripPrefix = 0;
     license = [ "gpl1Only" ];
-    sha512.run = "33ec1807fb3d805dcb15b6a22a06a2ac70000e0e7ede2a83ac9bdf60d0f7e0d113280147eda551a192c579048fdc6045524a47a2b936e2110000c31681dd41bf";
+    sha512.run = "8afa39fe5825305a85def18d1db6379e4c50baf7c8edd4b5e313604bb1d68b93f24692cab9eaafb47e4c5cead0f9aa7ba708359afc7acac0c8d391f991fff50c";
   };
   texlive-common = {
-    revision = 80601;
+    revision = 80691;
     shortdesc = "TeX Live documentation (common elements)";
     stripPrefix = 0;
-    sha512.doc = "ee4871e8ad2c5d8e2abe2aadb0c15154b1c50b4d321fc7555ea9e905215ef13fa10785b4f4ec902caf560e33a197a7f3c20dda2ee1d24e4e1ccc780211cc0885";
+    sha512.doc = "364b84421dae8803000ed219ad65c8fcb6aadbd27faf3c7265c8ec954e08b58a8312436b1b125fcb56d3766223f3d22eab4f1ab4274be4d1a4080a85f19e9acb";
     hasCatalogue = false;
   };
   texlive-cz = {
-    revision = 77067;
+    revision = 81599;
     shortdesc = "TeX Live manual (Czech/Slovak)";
     stripPrefix = 0;
-    sha512.doc = "fcfdf84d0d565511b8db4be1d73cef719364f842031d48cbd947117c7bb953f7b2a049849223540a4b2c512a6910635c540b9a629d4769cc43ff99b0ab04d1bf";
+    sha512.doc = "3db2ee06db34adaf5ecd91a62a206b31c1727440ef08842092e3cfa28e0e13aeea94144d74a927b3c5f8f144547d213542f4c317c3b3e9b9de71c106a5b8d11d";
     hasCatalogue = false;
   };
   texlive-de = {
@@ -50876,6 +52039,18 @@
     sha512.run = "fca3c9eb510036a1c9062b1ed40903786270f1a33bfc54d82b8a1a7301b10580c28c10433199cc3aaacbd27a21ac07331a2265689a6ec5bd6035c2c15bd676b6";
     hasTlpkg = true;
   };
+  texlive-pkgassist = {
+    revision = 81341;
+    shortdesc = "Install missing TeX Live packages while compiling LaTeX documents";
+    sha512.doc = "35c2ed3928c7326541acf43de61b880af0922792abc17446de49a51e689f19cf9b327a324dae805e8e30b080db61dcd6074acd67adb1ec3e4d71235bfe8d2be7";
+    hasManpages = true;
+    license = [ "mit" ];
+    version = "0.1.2";
+    sha512.run = "d14de863d36012047ae07f7f9005e7d9d3e91b890e1827f874540595c31d65134e0ca215ad86a9c0607593a00bd622ceb0c00b86ffd942c2adfe5b6e56f9b87d";
+  };
+  texlive-pkgassist.binfiles = [
+    "tlpkgassist"
+  ];
   texlive-pl = {
     revision = 78337;
     shortdesc = "TeX Live manual (Polish)";
@@ -50891,7 +52066,7 @@
     hasCatalogue = false;
   };
   texlive-scripts = {
-    revision = 80638;
+    revision = 81611;
     shortdesc = "TeX Live infrastructure programs";
     deps = [
       "texlive.infra"
@@ -50899,13 +52074,13 @@
     fontMaps = [
       "Map mathpple.map"
     ];
-    sha512.doc = "143db35b19c7bb24a437650ed98e5bb635dad4e02c3ce4e13865b1a9d4926c3f1dbdf497c3148be392001646f1adbe82331e4886ecd935d255f8c8f7718ff34d";
+    sha512.doc = "c14c104e020879be69efbe3e25b31576d5e254335dedc4fcc311d9c61b4750a4ed98a53756a448fe180437b4893d21b9a4339f8591cd8cd67d22e96fdd0471da";
     hasManpages = true;
     scriptExts = [
       "lua"
     ];
     hasCatalogue = false;
-    sha512.run = "1fc5816330cef3b7ca91e6616aebf153063780246517ce40afce4826238ee83f25e1d8bf516c59dca109bade966b56c5d2d7011245ed92a2e21b91e8490f6757";
+    sha512.run = "a52008ac427196c6156d4bd53729e03125c7b32d72c43e10c6c4dd23dc375f7f8e6970ff6d5ba9c37662e1f7e1732c56e5b11998774003d871409b08aafa2f22";
     hasTlpkg = true;
   };
   texlive-scripts-extra = {
@@ -50966,12 +52141,12 @@
     hasCatalogue = false;
   };
   "texlive.infra" = {
-    revision = 80630;
+    revision = 80721;
     shortdesc = "basic TeX Live infrastructure";
-    sha512.doc = "190f5e1f673f9cde2f7b0df54d32c665c2cd7faae4be0a69a0699e9b71dddfd9cde9d796d8a9330a0bb1c1f78342daf36686568622ed40dc852eaf82e0c9ce5f";
+    sha512.doc = "0ecd82894d9cd5c95c37fbaa5ce894e2d7aae5da459f9e19c0893845ffef8494c0d414b585cb7777f703e9724d03441b3d7d688c64390abf020fbf2ab9dac5d3";
     hasManpages = true;
     hasCatalogue = false;
-    sha512.run = "5273d721499260e053f3ac3787435f304028ca0cb764b0af3f2f2b62c764524bcb6bf7a85e31e415522ea4b1a9b4b5435c6e7e45257004473044eb1a26d553fa";
+    sha512.run = "c18cf095e6e65350138222112775ed19d13b353917a345fd4cb98108005679e33f88592f5dd763f8d527e210e4b75894acf34258338c0a18cea4c35fde7b2fc6";
     hasTlpkg = true;
   };
   "texlive.infra".binfiles = [
@@ -51003,13 +52178,13 @@
     "texloganalyser"
   ];
   texlogfilter = {
-    revision = 71525;
+    revision = 81375;
     shortdesc = "Filter LaTeX engines output or log file";
-    sha512.doc = "a96d8f1f0bab727aacc10317a7c830315eb9d57eba57f00e1e42470b09e3e7ac108553bc03d6ea67420694dfa083b5302e08cacb9aa25e0f0920229e5a7372c2";
+    sha512.doc = "9c12f0dc93dca582bf6cc57a14528c5249faaae67aa1eea08d10cc73ef286487567c782e1fbea1923825ad9491110588693bcebecb7b22f1f75d8cec79c1ef43";
     hasManpages = true;
     license = [ "lppl13c" ];
-    version = "1.4";
-    sha512.run = "c3d2300e8c0b4b9679853e48692118c85f728136f327face5566222493674ce968f8ec33bf13f2cc03061adfecb4ef5b6995a79395ee53bc532087496ee73ce8";
+    version = "1.5";
+    sha512.run = "3fd80d0d54c3bc5bd613686ccb0ac45d2081a8395ca0983c41faa6d1371c33a3a9021ea5cc4fff67000f2d034907314a4dad90b0af1e97e4670acb819d8e2d6e";
   };
   texlogfilter.binfiles = [
     "texlogfilter"
@@ -51023,13 +52198,13 @@
     sha512.run = "d3b5f5ea0dd90e925bffc1ac0f790848d1c2abe50003e2591c8efb219b4a205d48e4420d2000b3de15b1ff9d4d0bd9e083ba1694d4ee34febd68f8db0df16ea2";
   };
   texlogsieve = {
-    revision = 77351;
+    revision = 81561;
     shortdesc = "Filter and summarize LaTeX log files";
-    sha512.doc = "319bd2fb386b3ed1a39d7d6dbb53421bd89927ec0b8f21a2d46f8c9f3579e63ac7fbd0822e9f7b55d25fdd5c2305a33a05a26a6cef82d6450170bf295877a38f";
+    sha512.doc = "ec916a26959941641e88fbdb3cdbcd7cda375b88c54f65aafb5991c33cec8b30d84ede36cfbf5973396b7471887105c40f487dc1c5758620a85279ed9af8e2db";
     hasManpages = true;
     license = [ "gpl3Plus" ];
-    version = "1.6.1";
-    sha512.run = "0446c7c204dfa2f688042631606bc9a56e5feb78e456af19720735af9082ecbb57d6a9e6f6fc2eea1974c6ae02380ff6dee5df2c9f9e6d1e6d94a4657c7eabe2";
+    version = "1.8.0";
+    sha512.run = "31d6ac4ceba3fca4233b89f8664cc083d58b4bf21f11e5f19e66964e2418fe33892f130180abbc9d77db2ac38ee371ade83531e6c18816be409d6ba3c7342e7d";
   };
   texlogsieve.binfiles = [
     "texlogsieve"
@@ -51192,6 +52367,16 @@
     ];
     version = "1.2.0";
     sha512.run = "73eb72e366e2de6b0b293591c525aa92494b126e4b9be4b29699e8e1047b9db141872e7936d340cc753845699d08a63e3910db318f4c6a23290580905bf70fb5";
+  };
+  textdate = {
+    revision = 80822;
+    shortdesc = "Displaying dates in textual form";
+    stripPrefix = 0;
+    sha512.doc = "a5247729e01a87958fd6147fbd623a0d7b76003716b45f350e09bc9bd3664c539458be2157b6eaa8690f2b6288d2983f3d59922e1b5de868441ab05d8efaf67e";
+    sha512.source = "9aa9b5e1ccfb83906745526b5ba2e4d1d843ab7ab2cb29bfc308b3cb6ea45b8184280d653985b31b1a2da74133e4e9fb9247085825105ecac01a3aa2353deb9b";
+    license = [ "lppl13c" ];
+    version = "1.0";
+    sha512.run = "39ae4f3e4627c4be45aa1432ca2c1c027862edd12617709e689fa6ce3c851bca341f0ea0df482414b9d67da6249232fad9645f0ec4db9e70bafc02dd021c7b72";
   };
   textfit = {
     revision = 20591;
@@ -51414,24 +52599,24 @@
     sha512.run = "c512d9ff4f039f943ed278d5e4d909e3f4b2ad7cd18bd9f8b42b2aa87eacd56d9a9c6c48b88f02bab599c5d34ea29bf1a67d3f3bd5b15759224d8fc004a9b2e7";
   };
   thermodynamics = {
-    revision = 78482;
+    revision = 81390;
     shortdesc = "Macros for multicomponent thermodynamics documents";
     stripPrefix = 0;
-    sha512.doc = "d6b3d34f135824e116de5f67ba711f5a25a900c24bf7ee026f83578f75a778a1988595764fec522d56e2c92cd67e142f96bfa50d5ca7c001b264aa1d7b19e2a5";
-    sha512.source = "f607e23f21e97afa707a77959e16e72a12d89cd9badb52dbf8bf6ed1dee1ceabdb9d6aa408c7b70c8c7aeb87bfe7c3500d6a390a9b2ea5bca54f740fdc7a1d49";
+    sha512.doc = "40ae1263f957032a5c988cb598d309fbeb077cc3b5b99f0f620b2e1b0babe429a0b51694767f00233c9f22c7147bc49c0433526fc8ace71a0f552d645c8a4521";
+    sha512.source = "859819f6b525feafd5b04481cc633b33f0563250bf31547585378ae900f53061e0f833cab4d8ae6168ea018a868f97637a0909bdf127bcc65293312109bc65ee";
     license = [ "lppl13c" ];
-    version = "2.04";
-    sha512.run = "a6cdcf6f7f6b3901daf1891e5aa8dfd3cca92f160acf48c1f8e45aa22e2e3bbb04e7c5b324fc599b8717f93febeb30d2236a1106caf6fa4895d60c4da79664b6";
+    version = "2.06";
+    sha512.run = "7a6d8c957bc005171e47218937a55f12e7779cf7c0464527d31047a3d4dcfecb002d648e3c2e32d4cee82bbe913de1d18a12892418a41bd45dc9aaddb17c5e6b";
   };
   thesis-ekf = {
-    revision = 77332;
+    revision = 81378;
     shortdesc = "Thesis class for Eszterhazy Karoly Catholic University";
     stripPrefix = 0;
-    sha512.doc = "f49e1072a90b009ba71f24505c10453c578d2ae02a92d5f0bb24db9e06c6eeca5d7bc087e035700bdd8bab99789c5249b0c28c0bbfbe91db0518792245afc723";
-    sha512.source = "9e39b88310d7164cb6c1d5b15fe0b92efe6e9138f4219250eda9580f885aeb7d37a7c6af855be048366caba08a466c425473d4cf3d6922e6b470e7bdaa7de931";
+    sha512.doc = "1b481dbf3530740a2bc1edfd45086977c447e8c7fa6b8418788339b471f7da6c69c5e6f0907924a37137e37b320790f98f972d6760beef515d6925810cf420b5";
+    sha512.source = "82e033ddd9824aed23f0dd945cb08b5bfebfa8572ab2d805a52f19a650dbfa85951228e16d5ade9ae4af2be4c514adf0980e61040b6f090e935b2cd75edf0f46";
     license = [ "lppl12" ];
-    version = "5.0";
-    sha512.run = "05d95ba024e16f21ea348d417af452ce86ed55e660dfa7512c433491217a7e186ee8cf9958a8332aed4e397e59402b2a4b851f45be20528e9f0c721c9b2ea785";
+    version = "5.1";
+    sha512.run = "590af3b2af49e078ab592f7626d13a8b648c42a3b346227ef840559e84d9534dc3441fc3e398093cad09456a25703ad6f1cf288c76e0800a07092d8f4f82839b";
   };
   thesis-gwu = {
     revision = 54287;
@@ -52091,6 +53276,15 @@
     license = [ "mit" ];
     sha512.run = "74cc5a05cd9558c68cbb7987671fe1e02a9a076049aad96d4c95d7471ff04e48f03c500f58b85bd8eead46e1af592a54ffe1ef0b0ea0644f4479a332a63dec4a";
   };
+  tikz-umld = {
+    revision = 81116;
+    shortdesc = "Draw UML diagrams with TikZ";
+    stripPrefix = 0;
+    sha512.doc = "d7401ac0b72bbe79f489c7b6b34c6628927da144dc0f90e3052118ed330e798791fbca6ea1185912a768007fc38c66bc3b769176654be7c879eaee3b2eb41483";
+    license = [ "agpl3Only" ];
+    version = "1.0.1";
+    sha512.run = "3f6d33f41b5461b128330f2e6126abe25c6a85e3bf14ac194803c70e1d59e5847f746daa72ab9a0912247245825d492db3e01b9ae011540cba972a754d25a599";
+  };
   tikz2d-fr = {
     revision = 73069;
     shortdesc = "Work with some 2D TikZ commands (French)";
@@ -52167,7 +53361,7 @@
     sha512.run = "7768e77322ba17ef8c8984340aa6e00e582e691897b0ee37bf3f17284fd4d5566ebe3cdd077e2f094e5a0e202282fea5c8f313032407a8f0f07a9780bed0cdda";
   };
   tikzducks = {
-    revision = 77682;
+    revision = 81430;
     shortdesc = "A little fun package for using rubber ducks in TikZ";
     stripPrefix = 0;
     deps = [
@@ -52175,10 +53369,10 @@
       "iftex"
       "pgf"
     ];
-    sha512.doc = "fa61ad9dbf60377b4c42e4cce55512d26ca13b19020c03752bbee5258411ac70578cd3a3e6685e750e198446796a2d1b298833a2763d2f455c1f44fa07cf98f0";
+    sha512.doc = "9b18561c97aa7221e8c8cfe7d055561dc90a0771078a60323c6539b0359fa3652b8eafe81065080a72c72d6f1f8a35985484b020ff11442818bb536e6d2cd4b3";
     license = [ "lppl13c" ];
-    version = "2.2";
-    sha512.run = "9f51c9462a844d67fbe4df92d980015e76f11dafd6360eae6114dae924bf11a7c4150f8f29a4229b6a504f13b1cae462e8b1363a50699c4e383a52d9c17a2ad3";
+    version = "2.3";
+    sha512.run = "e68a7985404f1e0533778e71b2acb9f54e439d53757c75850839f4dc9544bab8c090f6ad5236559992872b3eedb12f12e098c7a581aefbb7fa960ae010357e54";
   };
   tikzfill = {
     revision = 78793;
@@ -52188,6 +53382,15 @@
     license = [ "lppl13c" ];
     version = "1.2.0";
     sha512.run = "d789e63670c5e13148af52d1fd7d151f9d07a350ba9b5b9f74c7067a8860d2826f0ccb8ac9080567fdb1c2b5ae5859f3dc9f7883ddf3859891cdc69a74bbf238";
+  };
+  tikzfins = {
+    revision = 80971;
+    shortdesc = "Aquarium fish, invertebrates and aquascapes drawn with TikZ";
+    stripPrefix = 0;
+    sha512.doc = "9ddc05da637f312d1f197f2225d981026819aa90c0604a87299f161223b169442f62a29d70c9b3e302b43fb097066e64db8aa4a933326fe14861aa4265937a6f";
+    license = [ "lppl13c" ];
+    version = "0.3";
+    sha512.run = "c8926a9ef48a41e3d991f7a339b580b97e56612085c1c6c60f2655231085b9e61f95f43e6fc3ba0bcbb545db5437881f4f6e1204c33fc41d521ef4847f3b15de";
   };
   tikzfxgraph = {
     revision = 77050;
@@ -52212,7 +53415,7 @@
     sha512.run = "1559c739ee5ce26c531ed1c989a2d986ee6da05880e6dcb8f14018c71c638028517d1c2374cb452421c92f5d430d4560ae4463732926c56ff33407941e70ffc3";
   };
   tikzlings = {
-    revision = 80034;
+    revision = 81576;
     shortdesc = "A collection of cute little animals and similar creatures";
     stripPrefix = 0;
     deps = [
@@ -52221,10 +53424,10 @@
       "pgf"
       "pgf-blur"
     ];
-    sha512.doc = "72bfce8567b5b6825bde8c37059602c96e3652f4f48ade242fa73a1b2e8526c8dad3e1a628f7d8a9868fc2ca79d60c31b67025e3b1c1b9742998557bbab187bc";
+    sha512.doc = "0560fd353a452f54ac4a0bb07ecebb288746e8acc4fa282db46dfffbbaf0b9bec9cdb3843fcb702704313377ce24e88ed2ad3f1681affbf9922a57795efe3885";
     license = [ "lppl13c" ];
-    version = "2.6";
-    sha512.run = "1ded4763a0e0beea7e7e634abf3cbe0872d8bff3384997de40705e3db678eeea4bad7476cee8b5750c76dc0c612e49ac40ffcb8dbbb7de788e9522887288db73";
+    version = "2.7";
+    sha512.run = "98d43a437fb619451e0443fcd1e2bee2f2c491116282c080f060353bb6a2f26ed9c0c2e4cd657dc75995301cbb41f7e89d9d854d212a72cdd79fcf756e0c1d08";
   };
   tikzmark = {
     revision = 79232;
@@ -52304,13 +53507,22 @@
     sha512.run = "2ef47a1f07ec8f4152b6d6f8893376c0641370422cf52d51a76caebad93d3eaef036c27887dd88e9f74d33d00ecdd61df0ec41785dd579ee519a4aac7c8a7bee";
   };
   tikzpingus = {
-    revision = 78219;
+    revision = 81555;
     shortdesc = "Penguins with TikZ";
     stripPrefix = 0;
-    sha512.doc = "fc8f84c424ac85d463b6256a87f623c441ee3865afcdc35ef207c7930cf7490a1d8c7b7f9742744d28f62dc883ec3fe80789d078057a9e6fb23565eadf183464";
+    sha512.doc = "65a49103ef1a5bd4952e81a1b5c8bbd165cc535292ce57f645cef1c0705f0dabb13b6dcf4c108ac3be9b668310d5b7c29c0b60b700280fb39956ecec9359854c";
     license = [ "lppl13c" ];
-    version = "1.4";
-    sha512.run = "26470d23e288637e7edbd906de0c8106efe71c5ad63457dee9cd1ffa774ff1f6de1337ed61e1730c33d17132dbfd2c8a787aa8f7bf1760423cb70b3912c7b3fe";
+    version = "1.5";
+    sha512.run = "b6018926e67046c989076eb7fbbdfac53939081ba4582cc24d70c9c13c7e67fe82d12f97cce94fce2cfc70689dc404b4e058a7e220565714d6adace4caf05dee";
+  };
+  tikzpizza = {
+    revision = 80970;
+    shortdesc = "Pizzas for fraction problems, drawn with TikZ";
+    stripPrefix = 0;
+    sha512.doc = "f086674c39873db929ce06e6ba1db9e740ecacaf4688ac7fa233d3289886d5f8914a092ff480fd8e2df491d9291c93251b915c8ef7063d2a339c28cd3ac3fc56";
+    license = [ "lppl13c" ];
+    version = "0.2";
+    sha512.run = "fb840b0b4f2eeb1ff85ee43cad5e2856c391338f214a713be0872699891115b07376b334526f556b4dcf4e0683d25e64c613b2f5537cbd559819236c50fa6e6a";
   };
   tikzposter = {
     revision = 32732;
@@ -52579,14 +53791,14 @@
     sha512.run = "28a8326efdce33ae5f957c19488db30c45d332be0c7f8912a3f98cf7025d5ec04eb52024ae18e825d98af7ddaffe985248f4974a0499e81be505945b262065b0";
   };
   titling = {
-    revision = 79618;
+    revision = 81056;
     shortdesc = "Control over the typesetting of the \\maketitle command";
     stripPrefix = 0;
-    sha512.doc = "93f0582aadbf5059c9fe95f7f6e7eca67fcb10fa479e03f7dd040cb33f1840d308db69749ef5c0b58acb8f5e44769b9a3f636eabec13b2faa9583b9dfe9d881a";
-    sha512.source = "a83398b9bd16ab501bbc067fbb4372557d07c28ac51ef31953d2f1866fe4634f51f03857c46df188c1ac6599e028a05da1d748737a6d0aaeb0efd5d147e112d5";
+    sha512.doc = "0a5e01f1f50d920039a504e2da3708483d052fbb61fdc9a3f3c5f69a274b0e48bb4e02205e6f227235d72f0824245961ccd8820712b038c8949620f4f65a2288";
+    sha512.source = "0f587554bddd9a5df3424b654a27f3bf913959aec48e4e591b5f59a6619d5737eb68610d023195cce5a35295422cb6c6e76d6c45596792a72e02434ce55e119c";
     license = [ "lppl13c" ];
-    version = "2.1d";
-    sha512.run = "519213153f52775864b11ecec8151d882d3857d0769cc26f1a173c55ebb63d7b1c43f937e0d700017a1ccb81707653d93318bdb45ef599dd1da0e067315051b7";
+    version = "2.1f";
+    sha512.run = "e3f93af582779d01ace9e8340753f7a7af94281af5dbbc9413ba4bc98ec2591ab84d1c7a90540f3e03f33cdff1354e043f6a448f18b3566e3f9ad4ec77e96e3e";
   };
   tkz-base = {
     revision = 79618;
@@ -52598,13 +53810,13 @@
     sha512.run = "ac32a12b62418ae400e6b8550d75e9ee376aa1c4a5078f39a497b71348c2280697a74620c62f005e66fade2ef82281ace6a6b2f843e2ac2ca5d27e97b27c2596";
   };
   tkz-berge = {
-    revision = 79618;
+    revision = 80939;
     shortdesc = "Macros for drawing graphs of graph theory";
     stripPrefix = 0;
-    sha512.doc = "069b563fae9331636b693a3828961a81515b255a9c287aba02a9eef6002d19710722e52b74143e71b9f93466cc570c930eee76682a3fff6a981029fd7e0cdb01";
+    sha512.doc = "b0e627504323ff75ddfd458d457cc71172d422d49e3fb757e312598403148dad4a629ff13c862297852c5ca6d098037a2c23dbbbbd79b2e7d947881a07a8e0d4";
     license = [ "lppl13c" ];
-    version = "2.0";
-    sha512.run = "3b6a00092f07a4cd7611934b2dca0d47a7a0112ff81b57d7a1574218411f828025b4879e6c192f5a4824edf645c47fd2c1796d00936ccb912e7d2bcbd0c39239";
+    version = "2.30c";
+    sha512.run = "d28a8f66577ec9f7cbcbad188dd5f91ccbc9f4260c5f14409713f856c7c1db5d09c635f6952ec04b885cc5cc974a823a95e51245b60e9f3ebe0a08869031a75f";
   };
   tkz-bernoulli = {
     revision = 73069;
@@ -52616,31 +53828,31 @@
     sha512.run = "dfabd7394ecaa4e6a3e892d6a6e78a78ba9ec256f50bf9e508700ffa76b6230a2054a7fa3bdd4ec3938121b9648b4a8b9da22da3e773f8e5e8982865a61ccdad";
   };
   tkz-doc = {
-    revision = 79618;
+    revision = 80716;
     shortdesc = "Documentation macros for the TKZ series of packages";
     stripPrefix = 0;
-    sha512.doc = "a6b642222554833f1cd7255f81be74e437e4fde8fb08bb64379b69f84bd7869f92a04288f1193f6df450c5f93089e4377abb52fd67e06793dc269fd04372bb92";
+    sha512.doc = "98e7b3b07b16adae689fa5e3c6e6d11752ce4189c0b9d69309ed1566e046df78a7b28578cbd07b356ddb8ba513e327ab78ab60e4ddb2e60995ead8c6d7b7ba96";
     license = [ "lppl13c" ];
-    version = "1.45c";
-    sha512.run = "a723698b195d04cc4e55cca623d4db273a950bc3e8975d99a0a17534fffd3456732b623272bd3df65ecc25aa3f51b5cf6cc3a4d2302fc6d81373fc46aa9dfb05";
+    version = "1.46c";
+    sha512.run = "29d02041a9ae8e85afbab7dccdfa9b4833992682fe2c8f1172a5e36bb6b7e380f547f4d921f32e0f7d3ee962ec359c59f72b4864653ea6b25b47a81efc2c3306";
   };
   tkz-elements = {
-    revision = 80608;
+    revision = 81304;
     shortdesc = "A Lua library for drawing Euclidean geometry with TikZ or tkz-euclide";
     stripPrefix = 0;
-    sha512.doc = "08844acb483ed3e72b1e2c68cf4d9d3cee34ac438f0b93bd7ce8fbd7ab7a757f856689cf4fae643245a53ad74077c4ff5a7012caea44f6c56765465d903bd508";
+    sha512.doc = "b3ba75f36c4ad4883b821dec57de571eed6238f31b4be8362ca44243cced5bf4d8c0dcbf3f6ef25f49412b68e3b84eab5a7ca1feb4c91a0d43f58b6ec4aabbf8";
     license = [ "lppl13c" ];
-    version = "6.00c";
-    sha512.run = "6876a5c3ee5b77efcb9805910e5bbcc20244fba7786295ac08d704221ecad59fe8640a07dbab32e2ce95fac5f81bc7dcdfa35d104f86b33a11dd51b32dc7fc17";
+    version = "6.12c";
+    sha512.run = "7abb33186c5b4ab04a1ee2f1121661cde90eea2e8feac730d52f3aba988ff9a881e00a0569a13d5edc4314469c5361b6e1ed413ee7a6b0d474245d49e4fc2afc";
   };
   tkz-euclide = {
-    revision = 77515;
+    revision = 81305;
     shortdesc = "Tools for drawing Euclidean geometry";
     stripPrefix = 0;
-    sha512.doc = "fd4ceba685b60b4d7359959e36f6d96c5b5fea2258353bbf0923478b0416eee79d089e0b97ad18a8d88be5ba5bca8e16a507e1da1a4ee366fde7e7b086e7fc2c";
+    sha512.doc = "1850d5eeedac334ed941fe3c2410d50ab8d1af432e950dd1477b33949fd1dfc0c9a64a467859d80a8d073c7cba37d9896ffa9ef194211d3da091dab49eb3d2ad";
     license = [ "lppl13c" ];
-    version = "5.13c";
-    sha512.run = "1832c3a747bd1e7f82503c07dd47fe9af0dc5cf9c136c4348d226463b703b933e62815ee139be6f07845d95e310ebb4f4319f7507b2347cc499641aebc367ff9";
+    version = "5.15c";
+    sha512.run = "d5169963950115598a016d02a880bdc8010c9fdee5773a178cf06fa754dea8d2427c04de40b856ddf84761de7030c2da7c0211d63107bf0fee4476065e49598b";
   };
   tkz-fct = {
     revision = 79618;
@@ -52651,23 +53863,32 @@
     version = "1.7c";
     sha512.run = "ac2754ca3d29139cc050a47e4783c6c367346ed39a6afbed311aabce51b896fc6642b72979d9ac302b229b3e5aacd5e406522f68584222421d6d9f841f2146c6";
   };
+  tkz-fn = {
+    revision = 81306;
+    shortdesc = "Draw graphs of functions in 2D, using TikZ and LuaLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "a93df47d1fc5b72773306b65bae22328a03065fa82ae64c50c1f3ac4d8b54a297d61e30dfb23331d0d540662002ccadb9f50301ca6acfd46116bf032545af828";
+    license = [ "lppl13c" ];
+    version = "1.02c";
+    sha512.run = "414926a6554a33adcb6fdecac1a371198836b36be579082742fb7eea38e851d71f2e28db155b9d618bf937add883a035cb3eef2ab6d6ba61883f5e389ecef3bc";
+  };
   tkz-graph = {
-    revision = 79618;
+    revision = 80937;
     shortdesc = "Draw graph-theory graphs";
     stripPrefix = 0;
-    sha512.doc = "ef05ae5e0f94d70544e917d197b0e3706ac7343d125e9dc40153f1393d8a2592f69a729e0683cbca16f099d40ed7bbb2fc81c70dad0e31433587fe81e6afe93d";
+    sha512.doc = "88d0a75adbbaf7c49a4edec140870e17c8e0479dd63be2e92b6009741f690365783ee956198f37ffb083dc2ca50f0f5bf2498bfdb156c8c27c5b9e03b644107b";
     license = [ "lppl13c" ];
-    version = "2.0";
-    sha512.run = "b940b4e0175265c4ea3562bcd06461190d5369a5079aa6fdaf59d44ae3858e73945d8133e42c912a350538d4bfaa7cab236770bb7cf39e98a29fe54c73dadd5e";
+    version = "2.30c";
+    sha512.run = "85c0da8cb0be470fd3191fd35ebcbbe0333b4ec2d275792fb2a60edfeb69bbcab18c2541e5162669eee734ba8f043be6b22a22e2e142b3a7cb3d4a82ad521611";
   };
   tkz-grapheur = {
-    revision = 80547;
+    revision = 81271;
     shortdesc = "A LaTeX package with tools for graph plotting (and TikZ)";
     stripPrefix = 0;
-    sha512.doc = "abd057049d3ea41eea057f43e9a725316681a068601b52a29c037aa36e25a0575ca8a5f5b7b1911c36b269d053816ba66f28d5854604ffa706c21a44b975643d";
+    sha512.doc = "8c9c3fc8cbfc33e9d0061ef3b57d1602535aacd4e9fc887217aa9b0f64abfe485c91e6407782d5feb36cfe172ac0639cc1f89742317b697b917fa5b7546df2d7";
     license = [ "lppl13c" ];
-    version = "0.32a";
-    sha512.run = "0787b14e1ced5a70b9e81fae99ab1a9f2de3be79ded5d2918c3e17bea130693aa8636ccb07572234d421d4d2ce432d6a05ce287d2083fd378fe9bc09d3f72199";
+    version = "0.32d";
+    sha512.run = "f37ef572b632a627b8dee70ece3e6a008baf8fa61f6da2df7277c5e2664f5749e5ffda1605568d32134bdc6ca8b3de4128f24e0aa958a88bb4e1ee723317157b";
   };
   tkz-interval = {
     revision = 76924;
@@ -52691,22 +53912,22 @@
     sha512.run = "41263c9ad122a3cfce3eca3cd4ba8798e61ef662ebf7f00be99dd16a25b50f5419fb6c04a84bae6bd0ce2b349d4b3216a1a88c6e3d081d8a064ff561536a7e71";
   };
   tkz-tab = {
-    revision = 79618;
+    revision = 80712;
     shortdesc = "Tables of signs and variations using PGF/TikZ";
     stripPrefix = 0;
-    sha512.doc = "a36c37c5d06ad720ac3f57f7be7d11e53c10d4cd57f32498359b667d336cfd7c5e528f05b23d0f501ec227a097db3f76302fe182062388e97a49d544ee9cb0ed";
+    sha512.doc = "dfbf4910f884e4bada37ff74a3c7832d3dad309093ed368ee6bd661d505528b1fe6ae197070d59a50ca2e3418b99909e93f5e11050f56cb2868798eae10b5488";
     license = [ "lppl13c" ];
-    version = "2.12c";
-    sha512.run = "2603061c545c7da0bd474ab7a34d0f0364b85341a390d3a30f6d084b5cb7ad96cd8ea2cd002ef9cb91b718f819a0157a79b96eb0135c7f3c46566239a5bc18fc";
+    version = "2.13c";
+    sha512.run = "b8df735c51d1a1626dbc5f08ce35f882d2f8e722d7ebd091bf13ee0f2c073aa8b870ab433bc0df333349d304035a4eadfdcfb27b8a2693089d1bdbb7db49a386";
   };
   tkzexample = {
-    revision = 63908;
+    revision = 80711;
     shortdesc = "Package for the documentation of all tkz-* packages";
     stripPrefix = 0;
-    sha512.doc = "30ad76a0efecf48067e2027eb713dc9af4ff1b0ac50e6c8dc2213a848a41e83d6f53aaf70f5db8654ac4d60b196dfa2ed465cc434010f5ad457bed8cad15f319";
+    sha512.doc = "a6e8f1ec699feee0d67076999c9a0f036b034b440d5f35d1952bcbb735ef7d53e96de7158b2415c9340446a3208e56a68e74a941542221589edf6688d4f2b3f9";
     license = [ "lppl13c" ];
-    version = "1.45c";
-    sha512.run = "d312aa7220166853d5960301b1aac7917969d6cc3859bff6766d366836255cf46fa24f66ad3401243a0cd63b719428b848969bf66d51e5946f56e672eb10b353";
+    version = "1.51c";
+    sha512.run = "fd251e5cea3294d8fa9678d6a4ae37a6c7ee384f49d123521661865465538098bc7f2843b589714d82ff6399ca0d9a3a8293ba6ae025162dd823edb41f7372f2";
   };
   tlc-article = {
     revision = 79935;
@@ -52792,44 +54013,44 @@
     sha512.run = "1af4c036f72babbfed54534272f067721bbdebb59827cd2445911fad35a60dff470c386c110e6db8d66a95aa1f7b176ab90db61811d513b5bf8024a3fc567e9e";
   };
   tocbibind = {
-    revision = 80563;
-    shortdesc = "Add bibliography/index/contents to Table of Contents";
+    revision = 81055;
+    shortdesc = "Automatically add bibliography/index/contents to Table of Contents";
     stripPrefix = 0;
-    sha512.doc = "73ecd581a8f06a5aba2f0040cd90c7b1da505c78c890793477c800eacee371d9ffee6a95b1a477cf2c481510077ba7ed71ffdaf9541c643120de8104b259e504";
-    sha512.source = "b86af5373abe30fb46a7f4b67d8d555770e21ef3e9c07cf1841c188a9947ae5162b9b686ab07c85f2e4bd39458e874e57dd6401f7f5a66348b417af4162dfb85";
+    sha512.doc = "0342dbc14478c3c7b7c9b102580f710ac28d8a18bbabd26d3fd7e510edd5a28a9bed87981c958c6c6b9b7003632430537b1a22cc158e3acafdeec34302ba0a42";
+    sha512.source = "28f2df931f93650cb2a821e23aac343e9dfd6993247d4c93f4d767c5a571016c3b7621c0707ae655f12fd209a8cb115d784c5f0e77954d764a47e4ad53dacf01";
     license = [ "lppl13c" ];
-    version = "1.5m";
-    sha512.run = "b274a5733a56201f8fb47d0c7db7a799d265f1935f82fa0814f83e6a898ed239262ebb47bd9c50b090a24b6e479801297ae94d44370bd07d94a4bc6110fcab2b";
+    version = "1.5n";
+    sha512.run = "a286b3524161621732d1fbb410b53d265af14df818c2696a3c046bf0d03cbb5a51a62539bd9853ac6023179deb122438613c51fe685449be693606240bdcb802";
   };
   tocdata = {
-    revision = 77682;
+    revision = 81590;
     shortdesc = "Adds names to chapters, sections, figures in the TOC and LOF";
     stripPrefix = 0;
-    sha512.doc = "628898555e6b8ac954465c366d9cae682cf1f1d4ad9138cad4ac55ecfa42fadd0292daab7b232cb631b7dcceb9d6fdafb8d043f1c4fa820dc4c8c85878c91e73";
-    sha512.source = "b7b592c49dab538b8deff9bef464a2a88dbe9ff94ab5bb12c9226bc775b23e44c0dcd6047da28c633dce741842d36d52f31849db9bbc5fa91185c89b2556cd76";
+    sha512.doc = "6721e5862622be1a41885196aa3d994c3d95f73bfe7211bfee9f1db29c519c791604b1486964f2f364b025d65cf23fca406c31fc058966a8cc66e314ce5c90b8";
+    sha512.source = "45b28525a6deabd1a5d3550d3ac6962b2d20d8d12555e59d94bcecbaa2c5f941ea4bebd51efebd37d93d1fe9870cae0da0cf14df5c26ad30ce56347c60243c84";
     license = [ "lppl13c" ];
-    version = "2.07";
-    sha512.run = "94907a17a86f710bdabbf1f838904500f16ef446b3b29beb52453f73acac6d2202c364567bfb5c602a88cf453b9d2ed2cf1f404b292899ceffe9290f49084de6";
+    version = "2.08";
+    sha512.run = "62769e34d7d0f83b8dc10466ecb02432e4756c39e740ef0c0520f59803fd60748c392bd3e41dcfad51d5f7d3cff9ab299208eb7d001d4d0442e0b44c8d69f66b";
   };
   tocloft = {
-    revision = 80246;
+    revision = 80909;
     shortdesc = "Control table of contents, figures, etc.";
     stripPrefix = 0;
-    sha512.doc = "308ac28ce0b0ddbf2c1bb2e5d825159cf35db81d6139389b7690a2fa9804afe1b3f5903b10e1660ec7c2800efd0a41176c35c486c44266425a8961deee101723";
-    sha512.source = "911b2a9a9a2318752c3f9a95140d78f903a63acba1ce991a8078d3679fe1d133ad7f1141d7538daee0a51f6e12aef5599a5487587cf5eab0f5140d2f8c8c31ab";
+    sha512.doc = "d4a996754a8073be87a5e9bb200a9c3fd2920069a8a13dd5c8d82fb4675398316789666b3f82fb9f42f51fd864ded3dbc9634c1e68f168a5b8bf5cfd5c7a036d";
+    sha512.source = "665aa5097cb89eed6da4bc376128bf48a0b72e4095da6e48745e71556c3f401633e2f1e3e54ba685fc2fe8295c90f8c7941a5b4312f487d315ea99469329ba5a";
     license = [ "lppl13c" ];
-    version = "3.0c";
-    sha512.run = "86dcbf765aeaf92a453dd3d457151f5144c55befb21aafcb461434a940ea19e6eef92cd975fc315df9911161b4ace21e8d835f67fe18c6650004beecc1b2b1d4";
+    version = "3.0d";
+    sha512.run = "fbb9ed3d271e0b8cf7df6dce7bcc9c7c1a78ac873c6d281e21bd3266856dd4955b3fca9f5dd754f0d0fc7d90fadbc7ab08fcb82fda3520de5cd6364ed41313d2";
   };
   tocvsec2 = {
-    revision = 77682;
+    revision = 81054;
     shortdesc = "Section numbering and table of contents control";
     stripPrefix = 0;
-    sha512.doc = "c31cb6bb9372cf34ecbee22e1cb7e6910794a84ce1cbdb00094bce2e74a682a79339c669abc6902c788cecbf3536171720060e9c0f8a4e7feaf24353e5ecdfb8";
-    sha512.source = "fa7628dff3b306be8e4cff52e234b54a9ced39dc3b5a800aef117d2d7027635c4e8aa7411784295d63aaa37c39a18daaf2c6c4a2b067d1c2d00c647ef7e6a731";
+    sha512.doc = "1ae9aca83e36d150644ea276f09da7e7fd1ab750b867a6a7b4fbe4d1110b288c1445d3b9b6d96ee1d0fc2452a4a8f7b4480483ff1dca4a556f7cf190af726b34";
+    sha512.source = "ea6ad39af2e3d416b326abd776ac540fdedf5686c7893b4a078127d7441f221eed8b6db0e8fe2c5a430a501e53d1f2d0bce8b50ed8791aa290dd1d70b9d6f573";
     license = [ "lppl13c" ];
-    version = "1.3a";
-    sha512.run = "0f4a81257702c1facedce68b2f49fdf020f17d1accdbb8c472d82023fa20b6e295c97fb73216e9aeb6539601ab3b0e73a61b988f87b7105135e2512fcda1a7d5";
+    version = "1.3b";
+    sha512.run = "b214f8b0a3374527fcda5d7f222f7508439ed59f769cea077327edeccc62a7c7e4d8b9e1d019608058f9ff01c13c3d9c6c353bbea5d940247901db5a18152d51";
   };
   todo = {
     revision = 17746;
@@ -52926,6 +54147,15 @@
     version = "1.0";
     sha512.run = "052216e492b58a5e8ad4cb3f346815924291f3d24c995d42f22f189e6601a7b4236d434684d5777ea10d50a3d77f033b02ab76ad1550c0ba1ec275a6d22bf4e4";
   };
+  tongjithesis = {
+    revision = 81356;
+    shortdesc = "LaTeX thesis template for Tongji University";
+    stripPrefix = 0;
+    sha512.doc = "92b0209ca2dec9ae85437e545e76d72aee6be25c88bd1ac51cb508758bbc43a79e9844372ab995f3141d24c2cd38f11c78bc692c836742d9ba474dc4367c83e5";
+    license = [ "lppl13c" ];
+    version = "1.8.0";
+    sha512.run = "e2238877fb68c1b06890f5b58b0dcdea0ce6f2203dbef54846735f8ca8ca197602cab5dfe29095048c588ff9defa661a55f74abd2a4c54d46bda393ae14e4b0e";
+  };
   toolbox = {
     revision = 79618;
     shortdesc = "Tool macros";
@@ -52937,14 +54167,14 @@
     sha512.run = "7b9f6c14dfad3061e614201ab947817c659720bb6aafa2f712a08b23952169a97a3c12b36d41b81779578a036b1d90c0de7cea320a1dc1eaf484a5bf448523b7";
   };
   tools = {
-    revision = 79234;
+    revision = 80868;
     catalogue = "latex-tools";
     shortdesc = "The LaTeX standard tools bundle";
     stripPrefix = 0;
-    sha512.doc = "147ee9fde90c207f07089c959e7ae3703f18029e719ec1037911b1e7cc9257d1f5e90f9cefdbe4684f0a86f1ca8e667f4b92bd691538fd3b23cbe98a9f6a2855";
-    sha512.source = "801c0fec8dc1bcdcaa37b08071bcfa86aaa30935180523d628746c4bd64200afbf3cda016ed9297dffb1bcb098d9630a9c67e2db8f2eaac940e9dbb0f07f1e12";
+    sha512.doc = "3ad4c2ada84617edd837a70725a0a0e75b97ab774a9cfce79fba7d4961212cb27fe0192f8f660b2eb9c3641055684d7ad51a2f2d8aa73f46955f8e062b15ee69";
+    sha512.source = "50f8d2aebede70bff9f4a929a6f790c59d578f65e58b42bb2334c204c8f91b15f597aac88367a7626e07802d8a858ad5be0dbfd839e7a18515ab6d7b2fda02dc";
     license = [ "lppl13c" ];
-    sha512.run = "9bcf59a34fda40574fedd88583787937d33601fc1f505f12ec30e6ddb2095a5d5c52dd431e6ca354fedcd09cd1311acaed35ea858b429ba631cef7e58262d221";
+    sha512.run = "3a9a104e254e20bb34413ed2e64d515d10ca01dc9e628a09ca792470eca687b60203da51ace2e7be11fe6a234cb866652f64b959b79bbddc7871558b71e27263";
   };
   topfloat = {
     revision = 19084;
@@ -53106,6 +54336,15 @@
     version = "1.1.1";
     sha512.run = "debc889a2fd4649e147196c5d2bb9dd8750d40f73b759839078c0c3bd74ff3d33ffeeb769e19af8310bea367fbee08cf44215f6b2bac48713d8dd56dc6eed56c";
   };
+  transcript = {
+    revision = 81589;
+    shortdesc = "Typesetting conversation transcripts";
+    stripPrefix = 0;
+    sha512.doc = "0aa4c5d5979f9658401a8007959300de2316cf99b19727e249aeda53358573a23cfeb6750c10ac746de032229367660ac74d5124404c3a34ae7fc71e2f357a59";
+    license = [ "lppl13c" ];
+    version = "1.2";
+    sha512.run = "d6e598c8603b5ca7496bb92789f6d1f1998eb15c932206d2f511764e28f09f2ef75398b4b01f63529152189b766b762ee58f4166a355b2dd043943ba63fc1741";
+  };
   transition-metals = {
     revision = 79082;
     shortdesc = "Hybridization diagrams for transition metal complexes";
@@ -53222,14 +54461,14 @@
     sha512.run = "c2449e35834a2b42a8c0af1561601abbd19cc30d631cc0d6faa3cdade6c64951d11a181917d5212978e06be11651e46533c8c9c28517414bdcc4718822ec1143";
   };
   transparent = {
-    revision = 79461;
+    revision = 81234;
     shortdesc = "Using a color stack for transparency with pdfTeX";
     stripPrefix = 0;
-    sha512.doc = "79f0968218cb4678b91a3959704600d49a7005bbf906ddf0f8a699e1de4787530bb74a3a1a4f0033b502d6031b60dad5a089d3e506c880778e8369e6b0984e2a";
-    sha512.source = "470d66f379631c4643ab19ca8ada9fbdb24777fabbfb231007a4c55e58589c6ab637e59719748a6c0169692187db24380d2104ee98f69165ffdf4d48710df412";
+    sha512.doc = "c89abe6c4ea7336c467999add53618e0327dddfc63dd888e94f197217dfd7752794574378002928ff4976ff1a0c9bfe404ad855c21ac9a6e63499dd7c114faf2";
+    sha512.source = "7ba0ffe66c513244491205fbf4d56533fcef230ba0e561599a8fb5ee390d2aa27d5e3b9bdd745610d855cbaaeb4917e8192ba5afcc01b7adfc82629721135c8c";
     license = [ "lppl13c" ];
-    version = "1.6";
-    sha512.run = "0336a9bcef7960cff2f24945da93fd06d46e8315727014f3db70046fd4f5f97a4eb582097c6e25448aaeb57ac895006ebdcbacbdcd9144ba2d5a568fa7a10a24";
+    version = "1.7";
+    sha512.run = "5d075bb2a3372830320d0552e2fc5778ceb17e3d018b61eae42c61af25d97fd1a926b7ebdc4f9ca991f79ba1ec0a42174595204cf864d91d095c4c4011eb7fbf";
   };
   transparent-io = {
     revision = 64113;
@@ -53445,13 +54684,13 @@
     sha512.run = "91c917fbd4824705d3d11295e724d2cdd29ae5f00d0fc209154d3d507782b78822043768c9f89c9ee4b39a6d1373018565e87a61b573c522376cc1150d31b807";
   };
   tugboat-plain = {
-    revision = 80251;
+    revision = 81149;
     shortdesc = "Plain TeX macros for TUGboat";
     stripPrefix = 0;
-    sha512.doc = "047a68bbfa312011e3c597ae65d88bd547a302f8f29a31ceb76836ae4313b73020dfe7aee895a1db62751d625df42b0fa89f05c9f30b1c5a78e8f8ff1b0e90b7";
+    sha512.doc = "821575adefdf791aa97830cb7d91d98f63d2b5e4adc306e0377bb13c6e7eb6c8bf147a20a03f992db86dc1f90fa10e72998cccd5bf8b174c5e38b871a868b0fa";
     license = [ "free" ];
-    version = "1.33";
-    sha512.run = "78466bd2f898a96e0ed08866f82b5e2206ed9ec0171654049ed7370291f5b34f254096e641bb28c4fe2f89d46efad9f709b0351db6573c42cd864a7f3c6ebe34";
+    version = "1.34";
+    sha512.run = "bca980407f74614e91c534e31f0a055dfffea268c965b334d3b441dd11834186456820c96ad0d28cd4274d5680f4118423a960031008db44478e74d938623a64";
   };
   tui = {
     revision = 27253;
@@ -53779,6 +55018,15 @@
     version = "2.2.1";
     sha512.run = "afda7ce59dd5f9d89a997c51333002b2f63e910012e2a07cc4395d92aea7bb972ded5198d10eeda113034ec675775f1f270a2ada7f305ec8090316783f12d0b3";
   };
+  ua-jecon = {
+    revision = 81476;
+    shortdesc = "Extended jecon BibTeX style for economics with amsrefs-like labels";
+    stripPrefix = 0;
+    sha512.doc = "221671e0cbf50d21df2480e30653c760459c67b7a9bd59595f0929010c2860e44ff63ff57ec47d8b1eb3256f55082beeaf5ff18d32ebe1f1b2812152c8924752";
+    license = [ "lppl13c" ];
+    version = "0.8.0";
+    sha512.run = "a37a10675189b9b4b0dedd111127a0f4eb3b8dfce859af5884517d094be3566207ceac08ec3e8e9ad3b583cc09e1254fc525121886d24979ea2c917b4ceffbd5";
+  };
   uaclasses = {
     revision = 15878;
     shortdesc = "University of Arizona thesis and dissertation format";
@@ -53920,14 +55168,21 @@
     sha512.run = "010172b3730b31b12a6f9e425203f9064b7c880e5abcfa0ed538ffaedf3517dd394030d55501b48c1582036bb78153d7d4f581cd2c396d658db58faaa00c0cef";
   };
   udes-genie-these = {
-    revision = 68141;
+    revision = 80992;
     shortdesc = "A thesis class file for the Faculte de genie at the Universite de Sherbrooke";
     stripPrefix = 0;
-    sha512.doc = "c962a955f1d618232196eab7c87b301dbf725f8ab08156ed98d4819ba3be5a6873b81dd7deae65c0a36eced5e42be6415b78b06c5fe945b4d4492e98487bb91b";
-    sha512.source = "77a91a01bc6e61de8d08048cd4d04ba6e6f2b2c082e14ea4100728bec3229f096089069188a523d3d213c3bc00d27065fb5949b622869fe419226705e357d802";
+    deps = [
+      "babel"
+      "caption"
+      "fancyhdr"
+      "geometry"
+      "setspace"
+    ];
+    sha512.doc = "0fced99ef78c3c43d084fc1208602094e4b51f250f3745582f269c282f5914acf12d64608398f76ac63b56202afa97f797b1836055532b1c4f9d9312a31a6b90";
+    sha512.source = "9299722720b539ea9f6e4591031ad5a8da3903ceaa108de026bfe2f7ba7cc802bcbe35f1f643d2e4af6bef8b9d83d670e30f86fa4d8f6c50d9945012a5724fa2";
     license = [ "lppl13c" ];
-    version = "3.1.0";
-    sha512.run = "01422998b27a84f3b892114fe468bd57ecfe37dfda68ff84f2cb95fc9ba589d74fa4874bb35419403269685c74607e647d98b1b443d8739c5b4c3335820f690b";
+    version = "3.2.0";
+    sha512.run = "ba3503d58970fb592d5bf7c7a1074deb8175c9b5986dbe0e7e89a7b65a54e59a516764225c85fa4ea60c0d97ddaca94f664e28395ae361fadabd6b7eda7870b2";
   };
   udesoftec = {
     revision = 57866;
@@ -53981,6 +55236,16 @@
     ];
     version = "2.13a";
     sha512.run = "cf05563e1bd52a694f37271fafd8281a02bccc6b8ef0cf571063fa1fbe6f23cc914b80d5377c68f26b92fbcca75e490d3592d91bd338be4db2ad68bf35cdb22f";
+  };
+  ugentdocs = {
+    revision = 81361;
+    shortdesc = "House style document classes for Ghent University";
+    stripPrefix = 0;
+    sha512.doc = "20c68a43603a3eb3513e594ef2d28064d541165d4d24e01c88f915fc5139e00a295b6364344d8736719f99d9b85fba6d86d5a667cd372dfcad754d8622861812";
+    sha512.source = "58bbb1bf7df122f1b8ea7760528f27a6cb88c7a68720c205b88a69e01fb4ac7a8201a866949a1afc924f3e6dcc47a3051e8d9adc24942dd6027f7f64bf23bb88";
+    license = [ "lppl13c" ];
+    version = "1.2.0";
+    sha512.run = "9a2f8e91deabaedd85add682705443e50eae7c75b5532edb8283991e331e769de7957628f578b38897f5751e78fc547956077142088e36bcc8996f531e39d474";
   };
   uhc = {
     revision = 16791;
@@ -54374,6 +55639,16 @@
     version = "1.0k";
     sha512.run = "ab2fdd9c967f08756b6938d374eed80d0a136a725f10abd884b8594893aa78f5825025b294934162efc8d7fc58183eadc7a3a7837c9d9a2757d36d757da2bb46";
   };
+  unicodehat = {
+    revision = 81152;
+    shortdesc = "Unicode circumflex letters as hatted letters in mathematics";
+    stripPrefix = 0;
+    sha512.doc = "c0028f2a32c4173421459148a3f60a1c502ad20466a8a07ab8f39589258ae5fb253b13093674ec9f4e1d271db74896ef037545121a59110cfc1cab4909b7090e";
+    sha512.source = "e2bbc77909dcda9d5aeed7294008065ca6d9d880078cc1bacd7ad3d1e60205ad82fbd2acc6a760e16a86da3528b196ad4bbcfb45d9ca364787536c93b2560abb";
+    license = [ "lppl13c" ];
+    version = "v1.0.0";
+    sha512.run = "c3c819b2dd75ab1df7d8705c9f691c58ca3f363529ee8cb64c8b244ef7dcaa46eafa315976f5fde6bbe33fc0161bf4799ef770a3b84622cfde9589bc11e90cbe";
+  };
   unifith = {
     revision = 60698;
     shortdesc = "Typeset theses for University of Florence (Italy)";
@@ -54421,13 +55696,13 @@
     sha512.run = "91a8edf4ee0416146ba6c29b6338e02082cfa2a635c20614e63746d27bc4b3e15d95b568bdf2e2dba48ce10fa7a6d9283d9bcdb2d5faaac11df6e70e4c2be821";
   };
   unipersian = {
-    revision = 80361;
-    shortdesc = "Persian language support for LaTeX, LuaLaTeX, and XeLaTeX using Babel";
+    revision = 81429;
+    shortdesc = "Persian typesetting for LaTeX, LuaLaTeX, and XeLaTeX using BabelBidi";
     stripPrefix = 0;
-    sha512.doc = "937f8b89d0ec11a8004fc35aad077bfc1e0dd3903a5dc50c0397c5c15ba3b5c39dc5992df33b874beac75cc068c38e83847e47e00cbec29b4121f5cbd42dbed3";
+    sha512.doc = "443b44ce8b3127beec564b62334128eb076493f91f8dfb5a751abe95c1da4f0a341efec3b9cf013fdb540092efb9a7908dcd2d0afdf14821a9fe7bb6b8a6e7d9";
     license = [ "lppl13c" ];
-    version = "0.2.0";
-    sha512.run = "b5615eeae3e7e65d7dffa8a196ff1d2e59409dbbd18f311c6412f4782efea0527ecafc951d8383d63c80c8ebdbcf6799bdcac29166f9713ffb8ecbc1ca32d3f9";
+    version = "1.0.0";
+    sha512.run = "1a33342ed814d68ae3ea3c19cf044262584858083bccfa6887d1c0dc690fb0bade3daee0a1bec324b3100b44b73954da5f8aa564aaa3831701799286e63412f1";
   };
   uniquecounter = {
     revision = 79461;
@@ -54523,13 +55798,13 @@
     sha512.run = "89221b3e3e1612d04a37a5e5602db5f247b0e352453b5fc990fc96f82680a440e5b658129c30edecc7ee00fa836b4da6549131e22d52d61366e094465618de9f";
   };
   univie-ling = {
-    revision = 77682;
+    revision = 81588;
     shortdesc = "Papers, theses and research proposals in (Applied) Linguistics at Vienna University";
     stripPrefix = 0;
-    sha512.doc = "93bdb4999cf7c2376382867b347fe836cd379fa61297acb50fa55c1f809ff81b152b1e533f1e14b00e5dd6f6f276c80a0ccb7b2e28a870aa00255b7decb4780f";
+    sha512.doc = "479177233b1084f50689d0b74f6931f3e9fe82f8b620d3165c821ccede8d99b08440e93137b6a701df846273a1cb9695b6f4904101f2c03c7b6952368ec3fef9";
     license = [ "lppl13c" ];
-    version = "2.9";
-    sha512.run = "0afb9066791104cf9e5f41f565f1773a8a1a75e4445bf8fcff50e170db34db122b91bbb080394fccf98d7705a902f33515ebcf7a637515a41c4c3fab81df2814";
+    version = "2.12";
+    sha512.run = "ab039b9421caab1f6c8190554b1a4cf447f22e87343610287120a05496411f5e6ed06ab6727750db47a13e221bcd389752a29cf52c523800c9df28050cdc6146";
   };
   unizgklasa = {
     revision = 51647;
@@ -54702,13 +55977,13 @@
     "upmendex"
   ];
   upmethodology = {
-    revision = 78632;
+    revision = 80766;
     shortdesc = "Writing specifications such as for UP-based methodologies";
     stripPrefix = 0;
-    sha512.doc = "ea989b03a683bd4a496531c05e6b214c34e2ffb806bb8528c3ce20110c41a943fa31da0737447bc9a1ae7e188b210d187d47e44204d8d4ed1a3276bc93759755";
+    sha512.doc = "afb93fade3afdffd1fc20739bb806dbb65420965529097c79638c7a00031592fbd5703a0b7e02ad7ce85e2e5812e8944a4d0f6abf6e302845c15c9fd7d9fa3b5";
     license = [ "lgpl3" ];
-    version = "20260406";
-    sha512.run = "ffc3d009c90d6c6b62fc09ef3e5833ec0c024a368865cac421f94b98981cfa324324dd4e11e726ccef7ef034327b0dc84e2263e6d8a750705595d41f1bf564ee";
+    version = "20261022";
+    sha512.run = "e5b6b3b877cd4ea4f5fed72e9560a417c50efb41b75cd188fed85ec6884bcef04f1a12113e296fabf93dfb81c9ad83bca6b514f5226561321d510c59f3cd3f03";
   };
   uppunctlm = {
     revision = 42334;
@@ -54728,6 +56003,31 @@
     license = [ "lppl12" ];
     version = "1.3";
     sha512.run = "61b68a05012a7f32a8452cb658b29f54d7322d1046118a9f42e8aa9ea6e3cff49f1a72cb2305ee9467bfaf859aabc7838e4799a83705a78717b83a8a2bc13fa4";
+  };
+  uprightpi = {
+    revision = 81578;
+    shortdesc = "An optically adjusted upright p for Computer Modern mathematics";
+    stripPrefix = 0;
+    fontMaps = [
+      "Map uprightpi.map"
+    ];
+    sha512.doc = "f062c8614374c6b69b20ba8b4559050748fba821a2f0de4c40ab1248796dc430d156a8762f6678402bf5b1c996be3264bce57701806cf947d3802ded1af398ab";
+    license = [
+      "lppl13c"
+      "lppl13c"
+    ];
+    version = "1.0.0";
+    sha512.run = "adbe7607204247d1ce137fc567002426e75ba1a2e9a0caaa1912d337452740e96e3001e7ade019c8eafdb80096c4002ceb4d328434798ad90f2ca67284b6505f";
+  };
+  uprightsubs = {
+    revision = 81140;
+    shortdesc = "Eases the input of upright descriptive subscripts";
+    stripPrefix = 0;
+    sha512.doc = "b302f43e50800bdf7245e330896767113ceb46697b58f390138f2ecb297201825e90a0e43beaa2f6aa0d29201deb35eb379a7760b28fe3ebf5c41faeb02fa6cb";
+    sha512.source = "6f2a48b21a02d33bc8d41da3809139885d4128648b9f39f26d510bc0ed4f30e0470c7aff316380b495d671acb5da5c8eb64401ac3d4b453e0c9a80dc7ed2018d";
+    license = [ "lppl13c" ];
+    version = "0.1.0";
+    sha512.run = "da1b2f840b4b67c7a65cc5b85decb97fa5265da7dec4b0407e45575dcfe07dcebd2dc86251ace6be6d0f45d03bafb3a073f491751d41b1fccc3cd3d1b7204978";
   };
   uptex = {
     revision = 77830;
@@ -54893,13 +56193,13 @@
     sha512.run = "53496583d092628941e95959f069df16f8bea73f862991f7fe08aa393e59c9fd4e7e3be50e8ff4366d0978c410fbd3deef407db82ff158fd21fd7d3c6f7fb5e5";
   };
   user-persona = {
-    revision = 78798;
+    revision = 80838;
     shortdesc = "Typesetting User Persona sheets for UX and HCI (Human-Computer Interaction)";
     stripPrefix = 0;
-    sha512.doc = "c42ddec78964e14e24023fcbb347c75c6ae252368f6a39c3d9a9002c230fdd5992fe6753de257325e057f50f60e6bc74e415d59e52fdfa88ac0f2d7405896964";
+    sha512.doc = "514c95e80ee47bed2b9473d33f30280252348a958fda1464a606d2b7e0b760070d6192d75ee539be083aa32a6677679c33bd7c696023f4869ca631ff8b4afffa";
     license = [ "lppl13c" ];
-    version = "1.0.0";
-    sha512.run = "68e92f997391cad698f118a4360d0e262648f2d764c79b407cf5765803e775618bb1728847e89154d2403c363249e0cee04029079aa7953792814b6d7131b6f4";
+    version = "2.0";
+    sha512.run = "4277efa2b46ec7a292be42f4cb3048275d3db2f5198cdb4080bae318cebbd9e8f4a956d4f7cd4c3082d73169fb622a52380b534cae5a090346b3254c74b2ce03";
   };
   ushort = {
     revision = 79618;
@@ -54940,13 +56240,13 @@
     sha512.run = "d299352221ebfc4c7e8fb4ca6cf586e1d1aba0e3b2f89a470856aa3c8c3d5e794ac1deb6e1e97570099ac1fca3e41ad757d236c06010ef10b37200c10effe627";
   };
   utbmciad-report = {
-    revision = 79121;
+    revision = 80777;
     shortdesc = "A class and configuration file for writing high quality scientific or technical reports";
     stripPrefix = 0;
-    sha512.doc = "70f372459c0b6c58b002921ccd01b779a4781741e8d3ceb006c0a9f51ad865a66d8e92b2d51d81f5109efc8a63e0604b2bef506416ed218f945c5f4c470d8ff7";
+    sha512.doc = "068b7808655ffbc27b8cdd4a3485d4c98c8318505a2784ae67499f66834fdc54ef45e7b7721666527f244bab61eb2d1b9fbc904f85e910df582341b58ed4625f";
     license = [ "lgpl3" ];
-    version = "20260508";
-    sha512.run = "50267f234eab5121a816926df6c5ed168e477372bcc561b10a7923facc77d1e1a5df066dacf2da85f4f4f71890a54bb6accbc1b79615e2cc53f5de3855c9adf8";
+    version = "20261023";
+    sha512.run = "bf47fca92037a32e1cb65b1a1f77eefd32aac9bf0a5af1b93d18b3cacfd8189240e3bea5f8904db9fc89c31923582a9a023a9893173a5bd619b8d08db038675d";
   };
   utexasthesis = {
     revision = 48648;
@@ -55082,6 +56382,15 @@
     version = "1.0";
     sha512.run = "4f9a8d514bfd25a4f6b35d5768d1457a743ff881a287ea28dcb4032419d9a1176714117a63e02bb062e8525a32cb736e1a5efdbad8ce570aa98f50fbba7325d3";
   };
+  vardadieniai = {
+    revision = 81053;
+    shortdesc = "Lithuanian name days for every day of the year";
+    stripPrefix = 0;
+    sha512.doc = "48866c80d9b4ce22d501d68a7c88f19eb56389e2a0eb87541f262f2b93db75db41fe6295dd24b4b2a0c86448b34760608aa85b5e8d4faf63860c9b5e0dc3d973";
+    license = [ "cc-by-sa-40" ];
+    version = "1.0";
+    sha512.run = "96fc74010ba75074c21270ecb24dd2dee8baf5667dafbebd2838fbc33cedba9038285b995c6ee1c878313b542311e7e8a9a8833bf212b8fb1fff3ac7de9a486a";
+  };
   variablelm = {
     revision = 60014;
     shortdesc = "Font definitions for the variable Latin Modern fonts";
@@ -55144,6 +56453,19 @@
     license = [ "lppl13c" ];
     version = "0.5";
     sha512.run = "ed8c6163f3fee2bd535718f8c86078436f6b6c5def65f87dd0d7021eb0f60f8ab53abbb136f1f911e13131cad966559d614d5979ebdb5d9afd34111d8b90dc9c";
+  };
+  vazirmatn = {
+    revision = 81491;
+    shortdesc = "The Vazirmatn typeface for multilingual typesetting with LuaLaTeX and XeLaTeX";
+    stripPrefix = 0;
+    sha512.doc = "26443684c1aaaa29e255985b55878fb019fb66a829a89d23540f220b9ca73e14c43c9221e9310d1ad972071938cc9db54da8226574af45a01ea3dd43e93fd51d";
+    license = [
+      "ofl"
+      "asl20"
+      "mit"
+    ];
+    version = "33.003-1";
+    sha512.run = "80612943d9260287062bb4f146815167de66972f890969aa29a060e8196c240b379aec885f5d6f9e1161f943c9532b553217f04e080233b35c02412aae04566a";
   };
   vcell = {
     revision = 77682;
@@ -55216,7 +56538,7 @@
     sha512.run = "557a1c8ed5518aa6309b32b2d85831314eb2fb609943f14c6fb1383992d93a086ec8299edcaf0d4ed416d91b8413e73aacb86ebd06d2b88028a73db9dad812da";
   };
   venturisadf = {
-    revision = 79618;
+    revision = 81011;
     shortdesc = "Venturis ADF fonts collection";
     stripPrefix = 0;
     fontMaps = [
@@ -55226,14 +56548,14 @@
       "Map yvo.map"
       "Map yvt.map"
     ];
-    sha512.doc = "24cb45397351e5915455a6fec67b7184ffd676002fdbdd2c225b141f0bb098d02265154bbc8beee70da811de1d037c2ddbc06c63f5370a584ff1d4084ab665ba";
-    sha512.source = "0e9442eef92059b9f3e123a87e86f78b5326e4b9bf7356b5a3521df10e9c693528a57c78b23a8cb63a16820f2f3f056bc0169dd9957e9b745a3619ae54798331";
+    sha512.doc = "395b6263290557c41a5b18b2fcd065d5081c511021b7ecb944f2ccbc8bd94552ab9386a9f2b2cd22c261477c08d19e46fab23a56cb470d01634a2830a90c1c4c";
+    sha512.source = "b817546fd4b75b77f46539d3da832f19338d8039cd3b334942f42436e4c179d548961657d4adbe5ccb1cdf4806f44f0d42c69e1bb70abe0b073f17ba087c98aa";
     license = [
       "lppl13c"
       "free"
     ];
     version = "2.0";
-    sha512.run = "dc70c01a7b09bf5fc7ce53a4fd094ebacf7c7dd284215e6db835e645c4f6167258352be47879246194fad6e8d3a0d2d54f0e41d81e9c889bd0cf796390a3970d";
+    sha512.run = "2388a97041aaa26d014fb3263558d134242830f98fc722ac2f19c7390dad10a5a2af8452dce1aab9dd53242619e344a3f91734baed655343cb044345575aa1da";
   };
   verbasef = {
     revision = 21922;
@@ -55263,13 +56585,13 @@
     sha512.run = "2cdcc8de73b98826130eecebb5a9b2fa21fd716fe1da3567c8d0fe5d911e0f5918ec58f457f8d5be34500163ab332d5ffe5a1f73e8a13983129767f771c08909";
   };
   verbdef = {
-    revision = 79618;
+    revision = 81520;
     shortdesc = "Define commands which expand to verbatim text";
     stripPrefix = 0;
-    sha512.doc = "bd386a94c87a2ef31919a0f8c9b08bf2e82e562ccdf185fae14727392d56e9b8a963f4fd4649d1fa32047f7446fc50a318b0e1a3c20ab076b9fc9066adf6cbff";
-    license = [ "lppl11" ];
-    version = "0.2";
-    sha512.run = "029dd5cc3bc995488d507d33fe18347b1794cf35493ef787ff2a6a50ea4482c1587d6037886806a0151db4bb1bfe11c067248b314221bc2066ac23e285d7fb98";
+    sha512.doc = "930abfc9c82e351384f5fe301f8bacb9b448545a51184b5ac91f5351c0b639008c6c29e6093860895a3aa377e31198e28c55ad7cb74920e834a0326287e7fed8";
+    license = [ "lppl13c" ];
+    version = "0.2c";
+    sha512.run = "bd99ec7cefab9e5d66e85271404f63285cb53170bed593ac4cf244698e88c39f6462544c7aa669d93a3ef17282838175faff56782f40e5459e5a374481ee4959";
   };
   verbments = {
     revision = 23670;
@@ -55311,14 +56633,14 @@
     sha512.run = "82746504733204f96b0e9703be3de79f6626ab790e4339746051866447976e4705122f00ec2c9318e9acca393c500708dcd76b21b4066a3ef145681030b2553a";
   };
   verse = {
-    revision = 79919;
+    revision = 81501;
     shortdesc = "Aids for typesetting simple verse";
     stripPrefix = 0;
-    sha512.doc = "77d537cd007e44c7663906ab474bf52a259e1e6da4e539fb92c5779b83844ded4af4ffb9a052475ee6b932df6bd886d89de944dea468dcef105f6a58c32fb772";
-    sha512.source = "e072f37c47d0b28a14e47a9a480648f589f0ba98ef661a2738bbf9b8e7f5436584ebb254ba9412000be2b4c7ffee227f39df8656a54807df9c6d168891216a74";
+    sha512.doc = "136a78c012a1d74501e3ab85a2c23ebe6e51d04f1925d1448c954ef9ac10eb5d91ed9e0c7e016f74d3cd0a32d53a4c1050d02a3ad8bf1ce47bda321487a3ce33";
+    sha512.source = "c51a60b7c8ce9043ef2f3656211e1e885e1506e9d5e34e53ba47045bd8596c4407f3e5e7872a9d8db3a156c2a9e2d5b228a795f7f9d3f02223fcdd0507403efc";
     license = [ "lppl13c" ];
-    version = "2.5";
-    sha512.run = "d15e3a433549b27d590a7630f80a92872dd3e1693b45516dba488c19e7285a5c5f520fe052767e4665767f613c08e05d20e2696c0e57c2751ec3f29fa6ed85a0";
+    version = "2.6";
+    sha512.run = "ac59cafe5640326d3bf03623977bafc9216aaff60904dde90e3e303e33ed0b5e714018b6fba591c00304988f2a5d103d25338073e163936fa276abd29e2107d0";
   };
   version = {
     revision = 77682;
@@ -55349,13 +56671,13 @@
     sha512.run = "ef43aa7a764902cccf4cb48d7f2d4c20f6ab398d3affa52197061a63b3db279db4d96f74be5f7bd8936d68d77e0416fca3fa7d90cbff2bb0e0d784bd5d5bcd33";
   };
   vertbars = {
-    revision = 79461;
+    revision = 81051;
     shortdesc = "Mark vertical rules in margin of text";
     stripPrefix = 0;
-    sha512.doc = "c97b315216bcdef946c65d4038a4c092783299985635d0268032fe4bcc0cdafb54affe0aa2b13dc1cf1183bc9ba4d93282c1b205b2f67c64d6d4c8b499a9d67b";
+    sha512.doc = "197a1faa19ff3dab47f9c8193d1b1eafd32f5ac8f592baff884712adf3548077393c84b8312ab3cee6213233831dcae3af570ea39cdc7117018d471f6ddad95d";
     license = [ "lppl13c" ];
-    version = "1.0c";
-    sha512.run = "82eb442f351dc81a46b661aa5c2d735a42b238cc13b251171b1445ab5d58f950528538b540d6e5c574ca2b60b8bd09080eb9e12ca55d97340d61d8e9b7cba126";
+    version = "1.0d";
+    sha512.run = "b4b2d4c7cb3017d3a0632df84014332ed8b1b4fd6e8990a01361ebbfc808679e81c39c6222e5ba2aaef2bec6e303bfae4bf64d103937b7dace6b0208ef45d553";
   };
   vexillology = {
     revision = 77381;
@@ -55385,6 +56707,18 @@
     license = [ "lppl12" ];
     version = "1.8.0";
     sha512.run = "1e8bc961ce70a199403f548bc918efbfff57ae6514338d32928a670f1f381ccd0474f3e2e4bcb957e72ae0b74b959f9eb98b552e62dfdbcbea995549bd87ca70";
+  };
+  vicentino = {
+    revision = 81577;
+    shortdesc = "Calligraphic fonts in the Vicentine renaissance style";
+    stripPrefix = 0;
+    sha512.doc = "8452db04106362d86188901bc09c3e1601f786f48a56c94b442d6a592179826401dd6b7f5149aed04baa916ad5dc779be95e881d77cd54b1998e49cee23fbee8";
+    license = [
+      "ofl"
+      "mit"
+    ];
+    version = "2026";
+    sha512.run = "ec9ca442c97c76dca6707db8888d147c96735271dcbd63d7983f2cebc604487f4547a13f7c6f2de477286c09d209ea66dd4d132ad082990262f18f9c23d53426";
   };
   visualfaq = {
     revision = 79618;
@@ -55494,6 +56828,15 @@
     license = [ "lppl1" ];
     version = "0.1";
   };
+  vowelchart = {
+    revision = 81272;
+    shortdesc = "Vowel charts with TikZ";
+    stripPrefix = 0;
+    sha512.doc = "6e4cc5c686ebc7fae51467f0aa1a7453d0ca7b43073c20c0ba930027d62719008c34686d08293c969cd33694a71a89a79c81ffe54f9aa8416d3d6e9923a3b1eb";
+    license = [ "lppl13c" ];
+    version = "1.1";
+    sha512.run = "9816532790bd5d083c6976dd4251ca6f99ea15ef223efe70f4f299a8363645c7bfd99ab08349b9272975871e0dfedc0060d2494007ec687ed684b90e58e07153";
+  };
   vpe = {
     revision = 79618;
     shortdesc = "Source specials for PDF output";
@@ -55515,17 +56858,17 @@
     sha512.run = "7bf74a113a96af49e4bb825321955a345111fb0957186efb28228400e60665de5bba97a02bcab5da31b4c5d3f8c33728874fa1689e7fea6437b2448981fe7b4a";
   };
   vscodeicons = {
-    revision = 79603;
+    revision = 80821;
     shortdesc = "Use vscode icons through LaTeX commands";
     stripPrefix = 0;
-    sha512.doc = "373c82b67227b88a4488620846309f689c184e6365c68fffbab6282c8c1ae36f18de2f86cb0b60a2437893930552f49530cc4519f22f05e2ea0b70e691d66d68";
+    sha512.doc = "c3195034603c828243cd568a7eaeb8e7e68fa546823c07f433ff2a3213360f0c059837d6114d15b4a2fd118193afbf9eadef846a562abee24e98a92b9d746615";
     license = [
       "lppl13c"
       "cc-by-sa-40"
       "mit"
     ];
-    version = "12.19.0";
-    sha512.run = "70ee501ffbbcc3a7627b58305affba3df28606cc40365d1f03dfd437058f207966bcbf0da7f539f82414d513fc9ac25fac1172bd8a58e5a0cf8b280d667d8e3b";
+    version = "12.19.0a";
+    sha512.run = "348068990122925ceaf22b2b7c70e0dcc3f663a2bb91ad79d1ad5858604ad30e6ee76b1f1b7d674bbf1386be870fc77ef558514a2fc4fab21c99cbf807d3d5ec";
   };
   vtable = {
     revision = 51126;
@@ -55690,24 +57033,24 @@
     "webquiz"
   ];
   weiqi = {
-    revision = 78101;
+    revision = 81174;
     shortdesc = "Use LaTeX3 to typeset Weiqi (Go)";
     stripPrefix = 0;
-    sha512.doc = "0e3c9fe279366828244f84ca51f0d443d4091d549ed6ad58f5c11f75484e827bb78c236d27969686acea8443e88629059ebc27882d7fb82e492112bc5735a73f";
-    sha512.source = "2d5bde2dcdfa65dd2c7938784ef474ba53f36a31f0f68c6c0a36c7b8c4fb0317723051c992c8558ddfc485ae887c98012c3cc07e9dcfab86651d48a618c4a1e0";
+    sha512.doc = "b6d562114705dc66d961350e8bbc72f40761971172c179e13bfd16f85bb310f0e1495d542c964eb8eeb421de9dfca930ad965773707c3ed4095d8ee008b942e5";
+    sha512.source = "40539aa0ce27228df954ed91043640ff2d4551380159daa93d8d1fd072d5d1cc204514645e4ccaf086c89c5a557fbcdd6ffbeee0b47e4e07f2b5698db4983c32";
     license = [ "lppl13c" ];
-    version = "0.1";
-    sha512.run = "aad931dd85d0b6a210c7e88da397e8041033faeb9ca7916a440f89db8941d1aecd091f238e123431dcee96aec4bfe72a4ac3fc54797a4be8fbe93b4ae9e243f2";
+    version = "0.2";
+    sha512.run = "4200a20dfb1383124bb87d8df62e256f99d35ce43a1aa6e9936a3c339a1f8e23389f6024cae711d9c01a5035a72eb2243761ff49eb051e2d0fdea869f213e7d8";
   };
   westlakethesis = {
-    revision = 79618;
+    revision = 81500;
     shortdesc = "Westlake University template";
     stripPrefix = 0;
-    sha512.doc = "0192d2255934b6d4fe181a52d996a0065de36f01e4f74e63a6e1fdd3dfa55232a729a317d504269491016178ea3750398c27e916b9087161fae86d0c5c253c27";
-    sha512.source = "778ed13f2d7eff0bc0a6f363b0972e15e9e4c30d0d25a2edcb44b2988a9d1d9513f67aef3abffa864510d0f3382b9768986f00cbb7ac66e5bd0fcf66865c290d";
+    sha512.doc = "880d78486fa248c79d74abb74c25a4d0ffae9af4b0028f4dad0cd3c6a02aaf2195e9d53f5119522f5b8945db9abf681374c6fe83c48fefb81c71f27ad5120f67";
+    sha512.source = "59b5fe4becedf7a66b384fc222b485b4a98abc4d827e84fc4e38ed4405564cbbb282ce5c81b5e86e97105bd39cacd5dee01219d8d057b71b77c7af96d5477406";
     license = [ "lppl13c" ];
-    version = "0.0.2";
-    sha512.run = "1fb2716be80c6c46bc40afd7be6e6d3374c0a557f3f3da7ad68ca9acbfd4e4c2dc9f2898182a7ac1689ed395b97437d3cba39e4733b76f1a29cc8645f7e64565";
+    version = "0.2.0";
+    sha512.run = "7ade3aafb2adbc95faa867b56f45046e98aaea115a3ddaf6d0758b775345d4daee768eaf548da7ccb8f37c687e428ec60f17ba60bce241b16da8491df2637021";
   };
   whatsnote = {
     revision = 76836;
@@ -55876,6 +57219,15 @@
     license = [ "lppl13c" ];
     sha512.run = "662c7b2cafb1764a42a94707f350ffe0e4060120071d715c3c1cebd21b2c64f2ca0896ac3c9c1e629b2fe4b057bf0b890805747a668b6a8c04d501a4ac1ca1fd";
   };
+  wrapblock = {
+    revision = 81567;
+    shortdesc = "Wrap a closed block of text around an image";
+    stripPrefix = 0;
+    sha512.doc = "c6653756902235e83b0c682022b214ef62b27c406e14b0235307024e2cd2b1a8533a8f9ed9708f2c13eb5fe91a8bd18dacae48804ecfccd44599035214214fb5";
+    license = [ "lppl13c" ];
+    version = "0.1.6";
+    sha512.run = "3d88900cb401ba5e44afd423d740e2bd68287209c3d3bdb58e73ab82a16272306b300414eee04387851f621533e07299c08dea3914c788b18634a7ed9ebb7fec";
+  };
   wrapfig = {
     revision = 77682;
     shortdesc = "Produces figures which text can flow around";
@@ -55997,16 +57349,16 @@
     sha512.run = "5c89b4a43826d474bb1eb77c8332ab657f0139beecc6ae60e4a952751b753c66609a7ba7097d44589e1201f44b5877bc6ac164c9c14403ae0690bcc69585874b";
   };
   xcharter-math = {
-    revision = 80113;
+    revision = 80737;
     shortdesc = "XCharter-based OpenType Math font for LuaTeX and XeTeX";
     stripPrefix = 0;
-    sha512.doc = "a48872c57044462ddef841e39ec47cabe425c38c7a0fdc63de3b3c6a364acb676c06598f9112ce2852204af8b87176c0ab773f87f56f591fb9fa46f5a8129b83";
+    sha512.doc = "dcd185584fbb204dcc5e36db2212fe651319788b53066026c9b095da467af78628ec889ce57cd562ab99481f71e746b5ee6643a185ac78c374fee9c2d13d8696";
     license = [
       "ofl"
       "lppl13c"
     ];
-    version = "0.75";
-    sha512.run = "046cdd4848955c9e13a73423e555894928eae556c8220223a59fcbc2dfca72321328a8b9d35247bd5601142f8f3489eb3c077b92cabd6122826a16cfb5d30ac5";
+    version = "0.77";
+    sha512.run = "a6cf97ca6918294cbaa955517faed5ef1b401ff718c4a7e6caa56a4bb7850d1e8726f8856ad976687d55608d22bfc7dd93f49a262cf5269ac5c696b777d51665";
   };
   xcite = {
     revision = 77682;
@@ -56182,7 +57534,7 @@
     sha512.run = "6958f3924057f50da67e29cb928b3b46fe0062046321cfab433433d881d61e26f55c459a24e6e84fa3ca37f6d5114cba7bbfc9dda3e29663089165dda63b50e7";
   };
   xecjk = {
-    revision = 80059;
+    revision = 81597;
     shortdesc = "Typeset CJK in XeLaTeX";
     stripPrefix = 0;
     deps = [
@@ -56190,12 +57542,13 @@
       "fontspec"
       "l3kernel"
       "l3packages"
+      "yinshui"
     ];
-    sha512.doc = "bd810a93bcb3849456c28a28456db65e75a74921412d93f22564c8f87342f4dab8edfbd531a530374a678ad3624bc593736116736b387b5d43960e8143af4a73";
-    sha512.source = "a5b6c34b1266016a5b88f05becead7093638f693c07fe9259d56ff93f35d301513f77f064dc5a3dac5924852530a458a687cb38225304073a5fd7a6ab01cbb0b";
+    sha512.doc = "cc86cdbf02561d00daaff709493a2464541975b39f57bccee2014cd8dee146119dda1416cab57b89a8e2f935ca389cb8ab66af703089c93da09b0ebf5f287499";
+    sha512.source = "6dfbf9e24be7f2398bdf085f96b642309fa62992e3d88794972484477860c49df15e864f7b2de9466f002ea39b9d72f9593b575200d19ba8d057b67fc40a5d4e";
     license = [ "lppl13c" ];
-    version = "3.10.6";
-    sha512.run = "40e4c9c5f2195021cde4859da7b137de0cdf0c96b83f7ddbf724c682e1dd07276cb83bf4004b2b7cb5f90b6033da54940b3c58aeb2ca231b9ce449ee32d3a3d8";
+    version = "3.11.0";
+    sha512.run = "dd252f2119e799c0bfc16d40f2b90b77c1414f9cb5d1e1716563e4e8c54958473877fd86dc786b37c424ff50a1d09ab0d48a1a1c9f0653c975b7406f80629dcb";
   };
   xecolor = {
     revision = 77682;
@@ -56305,6 +57658,18 @@
     license = [ "lppl13c" ];
     version = "1.1a";
     sha512.run = "8f065560d955d98eb77726fdae7adc7d94138ca0ecdb847249e0e07bf2d520d3f2ebbdc523c5fadb57aa21223c5e4784abe740e6477e3010bc3d60ac2807b683";
+  };
+  xeroemoji = {
+    revision = 81507;
+    shortdesc = "Use Xero Emoji artwork in LaTeX via image inclusion (no emoji font needed)";
+    stripPrefix = 0;
+    sha512.doc = "1c86fb59ef8853e1a48bb3cdcc9a6d5ebbda88c1375f35d245d0f9a4970038506ee5c2e5c969df35419323c78643d3ab6dae900eaaf94527759358002a207a20";
+    license = [
+      "cc-by-40"
+      "lppl13c"
+    ];
+    version = "0.1.0";
+    sha512.run = "18dad6c31342fc187c7acb40745aaf8a612dc08571b8d3435dff326159c23dba9d6ba08504fb8d4da027db1aacf8736f0765fd89b8071e098289ff68bf155a35";
   };
   xesearch = {
     revision = 77682;
@@ -56598,14 +57963,14 @@
     "xindy.run"
   ];
   xint = {
-    revision = 76255;
+    revision = 81574;
     shortdesc = "Expandable arbitrary precision floating point and integer operations";
     stripPrefix = 0;
-    sha512.doc = "6bde9438a8d0fca6394642510f9b7b09085ef681746d94c4d55b9a0450f35cda039ef0b8ed8ba3a19512b139bee3528bc134bbe311244add128b3b629b042bd3";
-    sha512.source = "4e6e4c941a81542a9278d700a1896cdb96d520953b41752a320f73851a6a2be8e701a9285f3c167897e2e2b3178ceca660760487deb76e9aad2a178657b6b84d";
+    sha512.doc = "e43739d40d6091a05973845f4bd3ce30d4b533447fd17ade70fa24d96c628cebf69424158074c6929e3e820ab0d4955b5c3426c96e377f97d1139bdb64e9c77c";
+    sha512.source = "b69ac70741017b714fc53812aec987f37225231a2899d4d6c8a087285cebc3b797651d67675ad6198e74c9331402663ff56e7d16e676096df74bececec225c0d";
     license = [ "lppl13c" ];
-    version = "1.4o";
-    sha512.run = "da0d6c71bb58350e45802620b64f032207744c82920990b2850cea747614b35bd9b776f888f9e5603b35da8d4bf6a881a89bccc9f894dab1764bbac98f94e2a2";
+    version = "2.1";
+    sha512.run = "7c63e76137db9c966b32613494ac098f6c17f1282017889c0632b91c27f701c6276cb082984a55de8e6fd60be9a485ab747d1f1adf628c1cdff32e2f60ac3ce1";
   };
   xint-regression = {
     revision = 80386;
@@ -56688,13 +58053,13 @@
     sha512.run = "e4f77650932e1ce95396fdf884dbda84ce3e95bb494825d231ab9e8441392efe3df5e1f5214e741ebf276619ab700fb313ea7304ab0be93121ec89a11377d8a8";
   };
   xlistings = {
-    revision = 80013;
+    revision = 81203;
     shortdesc = "Opinionated extensions to the listings package";
     stripPrefix = 0;
-    sha512.doc = "9b6aca5953bbf00f787353568abb5c46a4a12552d1e7977eb1cc47f0bf795e3f9d6dc48b24e1b3882f309ce0eb67693711ec2c09841174aa260e671c74f18e24";
+    sha512.doc = "91da2e65201d65f8da3b8348eaa7b43899b3e7a0591a360f3422b9f72e506c38145bbea939b8e4ff5f93fcf8016f43cb1c2afa5eeaa26f871ab40714cf67cdcd";
     license = [ "lppl13c" ];
-    version = "1.0.0";
-    sha512.run = "54bfc0efdc954181c40c8bc9993f2e80a2274017006f7149b377de74877b4503c3758ebcfc7c49c07ae078034ca230fdcd6db172fb4e48704924f92d60e5f000";
+    version = "1.2.0";
+    sha512.run = "19a8a74a1bc4ed96a76d141ffcddb0fe11982ec2b7fb189bb6cad26a764665b3d54e930c45e71cce4a0ee2d7536f1ec4c0f7fa72dd6da74859f7f3704eac987b";
   };
   xlop = {
     revision = 77682;
@@ -57044,14 +58409,14 @@
     sha512.run = "213f663184838c2113939b8c3bfbeb344ed37db5dd040e0f21834675136310ed7256cc50f827f29695feb758031b9c6f859e1696c15ac57a6d3e157b7c894dc5";
   };
   xtab = {
-    revision = 79618;
+    revision = 81050;
     shortdesc = "Break tables across pages";
     stripPrefix = 0;
-    sha512.doc = "da2e4e3f5f7f17205acb53bf66dcc5bedbf622e611b52ecb9dc3fcc9579b3ea68e14c1c0077d7e08e9980c496080d3c161933bf166d3d501e0426fa6e9a5c4c0";
-    sha512.source = "5a61ee1ae08a8aef4e781d9360d26bb7b5761916a98f95d9d0fd5a5f0a702db51ed2353399a4215030fd8ed6b395081c2886762a9fbb2071185715080c823345";
+    sha512.doc = "506d08775910e1d1ec0ccf51c87d1100d653b04d59ba041b92361e6e10e0c70bc1eb8c4ab2f61b8e2bafc40d1218d6db04c8c57f26f5a413b6930c21fea1bf78";
+    sha512.source = "d6b8fd80cb7393e05bae8c5fe3086b552d97caefc787ce1b3c233528f821fd08739cdc83b3db9845c8e6fb1e530a4f516e5d28caa9f293a21ae0b2f3d82ca95f";
     license = [ "lppl13c" ];
-    version = "2.3f";
-    sha512.run = "af8060647e3027bef656329b2c169fe906de01c23785a35b00d71f7861ebbbf1a0110a1a2d6b08c1a3a8b484e9293697ba887b0f83e2a4bbb9a541df1d98aebd";
+    version = "2.4";
+    sha512.run = "d3176287406d63849778e20e9d8f97487ec7ed36fcd2d6ecd5762c6c355fe5c1b699e26b58a515308ba13e8d8329836bba6a90412f49ef2097f87ce3bcf39f43";
   };
   xtufte = {
     revision = 76952;
@@ -57223,7 +58588,7 @@
     sha512.run = "d19e817cc925a0ea08e1b15f3a2b1d6ee4b7a8f9ac420dfa7b6db7cc55b5a24777125a0be7923707606b215ec95044fdf16a2f8a5e5682d8403cf6857dc3252e";
   };
   yb-book = {
-    revision = 79714;
+    revision = 81298;
     shortdesc = "Template for YB Branded Books";
     stripPrefix = 0;
     deps = [
@@ -57267,11 +58632,11 @@
       "xkeyval"
       "zref"
     ];
-    sha512.doc = "10afab5ff9520f7768e1318178952f2a952b7ad689ed65b8b75295ca412987ea5277cadd7218cf6fc8d0e09c39a3d2973959665f781a28306a345d5b6b1d1c82";
-    sha512.source = "bb5461a8b1f960bf2655e258920f53628d4a38a918ed1d45e3efbd5518e1433fb5c8bcce24f6aad61a010bb19b3a86a41206253bd636a0c6a8f19efb1ed2c2d3";
+    sha512.doc = "70836a5db79e2e0178efd8d567a52d8c92b1f7b20224556688ae1389d20505e9266ea05ee83fd6e7c4bf7d1bcec8773b4cf77511cc3912a0c3b79e9e4fd440df";
+    sha512.source = "396585ef242b91d77750a06d54e736e0388ba7f6d44d5b1c4aec04b0b6fa89d061563bd1896a960c836f2521451564ac76a8265c8b6b40e456d7fdbb90713d8b";
     license = [ "mit" ];
-    version = "0.12.0";
-    sha512.run = "1a04baa060b901b440dc6ca45ba2df374e4ca1e4fba639d6b876f3736f2890220cc6f67c3a37db00a336c0bbf04ab3c99161c341663e96b31bcf9670acfaa446";
+    version = "0.12.1";
+    sha512.run = "40ea53f0d08229973395681927a1b4f12e1330f25af63ef862aaaa6a8830c467c2ee16d1c92789e102dc93fc3a9557f1e33f3776ad6693763382473d22111fcc";
   };
   ycbook = {
     revision = 46201;
@@ -57366,6 +58731,18 @@
     license = [ "publicDomain" ];
     version = "1.0";
     sha512.run = "5ec9f9408c3188b2bf985e9c3f1f9f6a345557d08a167a9d02c07fe41bbb981a8889f580d6e38a97798bb5e891d978eb4ee70b77a344c684051b5644654d1cd1";
+  };
+  yinshui = {
+    revision = 81558;
+    shortdesc = "Chinese TrueType fonts in the styles Song, Hei, Kai and Fangsong";
+    stripPrefix = 0;
+    sha512.doc = "2d376572bdde811bfa758a88dc467376932e5f5b7af904cbe94c27b515e7d100b3d1dce9650ba07a9ceca46fdb681f663b74c5402f6bfa014894c0a8f26f4a3b";
+    license = [
+      "ofl"
+      "asl20"
+    ];
+    version = "0.150";
+    sha512.run = "56c3163c4013b8d83e878f30b5d00ee6a03726e597dbc935e9363282b6b89028d77a4fac38fa427770dec11e3510725998cc136689cf638a1137575e272168f4";
   };
   york-thesis = {
     revision = 23348;
@@ -57504,14 +58881,14 @@
     sha512.run = "55086f1cc9ec415b21af8b4d7162832e488cb4f6ce2d2257cd765021cf95a4513dabeefe4b3dbf33cd274ba7c928c73858c400a8bcadb885f11c7af3508c5244";
   };
   zhlineskip = {
-    revision = 79618;
+    revision = 81381;
     shortdesc = "Line spacing for CJK documents";
     stripPrefix = 0;
-    sha512.doc = "0feb9bcc8eb3ec377a478c6b24421e3fa94d3973f182d85cf1da941007d0c68ec0df74b5000508d856e54961d4d0a5e24c1df607f1d4e299a0dc24f63d82f55b";
-    sha512.source = "60dea0d5197260320c205e15a3f52cae857a40505911e41a9671d97cb6dd67b747439442f2a7921a4a6247299390250948a634a1556ac89ef47b5fbd086446cf";
+    sha512.doc = "ba15032533ff631c49a43cf25cc7ec842c398e164bcdcb29fc4bebbff41da8a75eac92adcee1d32685b6a0731df8380dbdd75ee693ac337d2feb5ff543fdce02";
+    sha512.source = "6856099809558f28abe8452bfc58d6d7b5f5ca147e7e32fbaa7e8c659c206e6435298bc1fc3f204bcc88384b38796c541edd76e090241e5599778b2ef69452d9";
     license = [ "lppl13c" ];
-    version = "1.0g";
-    sha512.run = "aced84aaaf593343c94048b8a7b5517564ece781c5e7227dee3d3bfa358283408474f30e269da4f0655b9b847a09d1a5456a73d918be07cee67f600368752fa0";
+    version = "1.1a";
+    sha512.run = "4d93266fa1e1b9aaa81cd10304cbacaa1763c06e9176a5a91c43f0e1aac1d93d8c84080b4835e4192dbd96fcb8a11954a92c7ea9a661c62b0ead8b4df60c45ec";
   };
   zhlipsum = {
     revision = 79461;
@@ -57534,13 +58911,13 @@
     sha512.run = "351dea4f4a8d09945d5bfac4abf605b06697a6666463bf968068dfc3b034c0cbd137a2856847ef692351162da88f3d9da07eae4b6d25c1930ebaed16c0c8a728";
   };
   zhmetrics-uptex = {
-    revision = 40728;
+    revision = 81609;
     shortdesc = "Chinese font metrics for upTeX";
     stripPrefix = 0;
-    sha512.doc = "f9ac2953877cd830e1cf3402f3f2bac1f8159d05a4a74e89047c494ae04dc8930f1c09701f83871b4361976572ae7d1c5fbdaf3af3d9e6db12347a207f1b82cb";
+    sha512.doc = "b93e4a1a2b640ea0ea4cc96b4fd5b05a5885ab425a8431362c4c629916f30bc0ef0ec1b7b2886b8018e72ac7f01833a9d50f0cb964d8b4cd6efe91acb0052f5e";
     license = [ "lppl13c" ];
-    version = "1.0";
-    sha512.run = "1e068a0b402a5c69b44a86d797cb24266b2883c698decd8b8464c99b131d292cc5ac44249ba8e89dc0a414d6f12d73d4c069ffc3081cfa4b9926ca412bfc3dd6";
+    version = "1.1";
+    sha512.run = "9b62ecb4ce911961dee185f9a60c2221e73cbdeb73314341fe2bdc28fef63d79c786ea8f66045bcaacf3ceed5b833d5ea77bdd79e6ff32ba7aea0291538647f4";
   };
   zhnumber = {
     revision = 80458;
