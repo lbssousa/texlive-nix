@@ -26,6 +26,8 @@ jobs:
           fi
       - uses: peter-evans/create-pull-request@v7
         with:
+          # a PAT, so that the PR triggers CI (GITHUB_TOKEN-made PRs do not)
+          token: ${{ secrets.PR_TOKEN || github.token }}
           branch: update/nixpkgs-sync
           title: "texlive: sync with nixpkgs${{ steps.sync.outputs.conflicts == 'true' && ' (CONFLICTS)' || '' }}"
           commit-message: "texlive: sync vendored files with nixpkgs"
@@ -75,4 +77,6 @@ jobs:
       - uses: cachix/install-nix-action@v31
       - uses: DeterminateSystems/update-flake-lock@v27
         with:
+          # a PAT, so that the PR triggers CI (GITHUB_TOKEN-made PRs do not)
+          token: ${{ secrets.PR_TOKEN || github.token }}
           pr-title: "flake.lock: update"
