@@ -263,6 +263,9 @@ lib.recursiveUpdate orig rec {
     if bin ? xindy then lib.subtractLists [ "xindy.mem" "xindy.run" ] orig.xindy.binfiles else [ ];
   # known bug that hilatex is not available: https://tug.org/texlive/bugs.html
   hitex.binfiles = lib.remove "hilatex" orig.hitex.binfiles;
+  # tenkana is built in bin.nix only for 64-bit GNU/Linux
+  tenkana.binfiles =
+    if lib.meta.availableOn stdenv.hostPlatform bin.tenkana then orig.tenkana.binfiles else [ ];
 
   #### additional symlinks
   cluttex.binlinks = {
