@@ -6,7 +6,7 @@
 {
   lib,
   stdenv,
-  fetchpatch,
+  fetchpatch2,
   fetchurl,
   runCommand,
   writeShellScript,
@@ -48,6 +48,7 @@
   texinfo,
   texlive,
   # for bin.nix
+  fetchpatch,
   gnum4,
   rustPlatform,
   jdk_headless,
@@ -107,7 +108,7 @@ let
         inherit
           stdenv
           lib
-          fetchpatch
+          fetchpatch2
           bin
           tlpdb
           tlpdbxz
@@ -132,6 +133,7 @@ let
           zip
           luajit
           texinfo
+          unzip
           ;
       };
     in
