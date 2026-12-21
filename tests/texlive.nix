@@ -507,6 +507,7 @@ rec {
         "yplan"
       ];
       shortHelp = [
+        "addbibinfo"
         "adhocfilelist"
         "authorindex"
         "bbl2bib"
@@ -667,6 +668,7 @@ rec {
         "bibexport"
 
         # crossrefware: require bibtexperllibs under TEXMFROOT
+        "addbibinfo"
         "bbl2bib"
         "bibdoiadd"
         "bibmradd"
