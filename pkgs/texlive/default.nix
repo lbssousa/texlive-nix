@@ -499,6 +499,7 @@ let
       cc0
       eupl12
       fdl13Only
+      fontException
       free
       gpl1Only
       gpl2Only
@@ -575,6 +576,7 @@ let
       cc0
       eupl12
       fdl13Only
+      fontException
       free
       gpl1Only
       gpl2Only

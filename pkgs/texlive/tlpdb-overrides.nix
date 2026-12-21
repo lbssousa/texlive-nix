@@ -272,6 +272,12 @@ lib.recursiveUpdate orig rec {
     cllualatex = "cluttex";
     clxelatex = "cluttex";
   };
+  # merged into addbibinfo.pl, which picks its database by the name it is called with
+  crossrefware.binlinks = {
+    bibdoiadd = "addbibinfo";
+    bibmradd = "addbibinfo";
+    bibzbladd = "addbibinfo";
+  };
 
   context.binlinks = {
     context = "luametatex";
