@@ -502,6 +502,13 @@ lib.recursiveUpdate orig rec {
     substituteInPlace "$out"/bin/latexminted --replace-fail "__file__" "\"$scriptsFolder/latexminted.py\""
   '';
 
+  # the Lua script is in tex/latex, where neither the wrapper's own folder nor
+  # `kpsewhich --format=texmfscripts` finds it
+  texlive-pkgassist.postFixup = ''
+    substituteInPlace "$out"/bin/tlpkgassist \
+      --replace-fail '$(dirname "$0")/texlive-pkgassist.lua' "${pkgs.texlive-pkgassist.tex}/tex/latex/texlive-pkgassist/texlive-pkgassist.lua"
+  '';
+
   # find files in source container, fix incompatibilities with snobol4
   texaccents.postFixup = ''
     sed -i '1s!$! -I${pkgs.texaccents.texsource}/source/support/texaccents!' "$out"/bin/*
