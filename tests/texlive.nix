@@ -528,7 +528,12 @@ rec {
       ];
       # (2) binaries that return non-zero exit code even if correctly asked for help
       ignoreExitCode = [
+        # crossrefware: addbibinfo exits with 25 after printing its usage for -h
+        "addbibinfo"
         "authorindex"
+        "bibdoiadd"
+        "bibmradd"
+        "bibzbladd"
         "bookshelf-listallfonts"
         "bookshelf-mkfontsel"
         "dvibook"
@@ -718,6 +723,7 @@ rec {
         "xhlatex"
 
         # misc luatex binaries searching for luatex in PATH
+        "cfflatexpand"
         "citeproc-lua"
         "context"
         "contextjit"
@@ -731,11 +737,13 @@ rec {
         "make4ht"
         "pmxchords"
         "runtexfile"
+        "spmmli-tool"
         "tex4ebook"
         "texblend"
         "texdoc"
         "texfindpkg"
         "texlogsieve"
+        "tlpkgassist"
         "xindex"
 
         # requires full TEXMFROOT (e.g. for config)
