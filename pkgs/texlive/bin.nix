@@ -845,6 +845,14 @@ rec {
     cargoLock.lockFile = ./tenkana-Cargo.lock;
     postPatch = ''
       cp ${./tenkana-Cargo.lock} Cargo.lock
+    ''
+    # build.rs copies the libraries next to the binary assuming that OUT_DIR is
+    # <profile>/build/<package>-<hash>/out, but its depth depends on the version
+    # of cargo: look for the build/ folder instead
+    + ''
+      substituteInPlace build.rs --replace-fail \
+        'Path::new(&out).ancestors().nth(3).unwrap()' \
+        'Path::new(&out).ancestors().find(|p| p.ends_with("build")).unwrap().parent().unwrap()'
     '';
 
     # build.rs puts the libraries next to the binary, and cargoInstallHook
