@@ -112,7 +112,7 @@ CI (`.github/workflows`):
 Secrets:
 
 - `CACHIX_AUTH_TOKEN` (required).
-- `PR_TOKEN` (recommended): a fine-grained personal access token for this repository with *Contents* and *Pull requests* read/write. The workflows open their PRs with it so that CI runs on them: GitHub does not start workflows for PRs opened with the default `GITHUB_TOKEN`. Without it they fall back to `GITHUB_TOKEN`, and the PRs must be closed and reopened to get CI. The repository must also allow GitHub Actions to create pull requests (*Settings → Actions → General*).
+- `PR_TOKEN` (recommended): a fine-grained personal access token for this repository with *Contents* and *Pull requests* read/write. The workflows open their PRs with it so that CI runs on them: GitHub does not start workflows for PRs opened with the default `GITHUB_TOKEN`. The commits themselves are made with `GITHUB_TOKEN`, because GitHub signs those (as `github-actions[bot]`) and `main` only accepts signed commits. Without `PR_TOKEN` they fall back to `GITHUB_TOKEN`, and the PRs must be closed and reopened to get CI. The repository must also allow GitHub Actions to create pull requests (*Settings → Actions → General*).
 
 ### Snapshots
 

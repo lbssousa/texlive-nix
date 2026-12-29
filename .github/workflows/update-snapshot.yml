@@ -42,13 +42,11 @@ jobs:
           [[ "${{ inputs.freeze }}" == true ]] && args+=(--freeze)
           scripts/update-snapshot.sh "${args[@]}" ${{ inputs.date }}
           echo "version=$(nix eval --raw --impure --expr 'let c = (import ./pkgs/texlive/tlpdb.nix)."00texlive.config"; in "${toString c.year}.r${toString c.revision}"')" >> "$GITHUB_OUTPUT"
-      - uses: peter-evans/create-pull-request@v7
+      - uses: ./.github/actions/create-pr
         with:
-          # a PAT, so that the PR triggers CI (GITHUB_TOKEN-made PRs do not)
-          token: ${{ secrets.PR_TOKEN || github.token }}
+          pr-token: ${{ secrets.PR_TOKEN }}
           branch: update/snapshot
           title: "texlive: update to ${{ steps.update.outputs.version }}"
           commit-message: "texlive: update to ${{ steps.update.outputs.version }}"
           body-path: NEW-PACKAGES.md
           labels: snapshot
-          delete-branch: true

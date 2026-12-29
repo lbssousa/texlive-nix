@@ -24,10 +24,9 @@ jobs:
           else
             echo "conflicts=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: peter-evans/create-pull-request@v7
+      - uses: ./.github/actions/create-pr
         with:
-          # a PAT, so that the PR triggers CI (GITHUB_TOKEN-made PRs do not)
-          token: ${{ secrets.PR_TOKEN || github.token }}
+          pr-token: ${{ secrets.PR_TOKEN }}
           branch: update/nixpkgs-sync
           title: "texlive: sync with nixpkgs${{ steps.sync.outputs.conflicts == 'true' && ' (CONFLICTS)' || '' }}"
           commit-message: "texlive: sync vendored files with nixpkgs"
@@ -35,7 +34,6 @@ jobs:
             Three-way merge of `pkgs/tools/typesetting/tex/texlive` from nixpkgs (see `pkgs/texlive/UPSTREAM`).
             ${{ steps.sync.outputs.conflicts == 'true' && 'There are merge conflicts: resolve the markers before merging.' || '' }}
           draft: ${{ steps.sync.outputs.conflicts == 'true' }}
-          delete-branch: true
 
   cycle:
     runs-on: ubuntu-latest
@@ -75,8 +73,21 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: cachix/install-nix-action@v31
-      - uses: DeterminateSystems/update-flake-lock@v27
+      - name: Update flake.lock
+        shell: bash # with pipefail
+        run: |
+          nix flake update 2>&1 | tee "$RUNNER_TEMP/update.log"
+          {
+            echo "Automated \`nix flake update\`."
+            echo
+            echo '```'
+            grep -v '^warning:' "$RUNNER_TEMP/update.log" || true
+            echo '```'
+          } > "$RUNNER_TEMP/body.md"
+      - uses: ./.github/actions/create-pr
         with:
-          # a PAT, so that the PR triggers CI (GITHUB_TOKEN-made PRs do not)
-          token: ${{ secrets.PR_TOKEN || github.token }}
-          pr-title: "flake.lock: update"
+          pr-token: ${{ secrets.PR_TOKEN }}
+          branch: update/flake-lock
+          title: "flake.lock: update"
+          commit-message: "flake.lock: update"
+          body-path: ${{ runner.temp }}/body.md
